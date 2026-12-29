@@ -1,0 +1,651 @@
+{
+  "date": "2026-12-29",
+  "displayDate": "2026.12.29 週二",
+  "title": "林昌興談「2027中美AI新方向：從追求成長走向掌握定價權」",
+  "subtitle": "第一段：陳鳳馨 金融市場財經新聞即時評析 × 第二段：期貨分析師 林昌興〈2027 中美 AI 新方向：從追求成長走向掌握定價權〉",
+  "host": "陳鳳馨",
+  "guest": "期貨分析師 林昌興",
+  "youtubeUrl": "https://www.youtube.com/watch?v=QJZyOg_zlPo",
+  "coachIntro": "今天聚焦四大外資關鍵字：pricing power（2027 AI 定價權）、CDS（科技債避險飆高）、trade deficit（美國貿易逆差創高）與 equal-weight（等權重配置）。打開網頁直接點擊下方任一音軌即可收聽自然流暢的錄音室真人語音。",
+  "snapshot": [
+    {
+      "label": "SOX Index 費半翻紅",
+      "value": "9,825",
+      "sub": "(+0.84% / ASML +4.28%)",
+      "color": "emerald"
+    },
+    {
+      "label": "美國貿易逆差 (歷史新高)",
+      "value": "$162.7B",
+      "sub": "(AI 資本財進口激增)",
+      "color": "amber"
+    },
+    {
+      "label": "科技巨頭 5Y CDS 飆高",
+      "value": "甲骨文 420 bps",
+      "sub": "/ 軟銀 600",
+      "color": "rose"
+    },
+    {
+      "label": "TAIEX 台股 / 夜盤",
+      "value": "37,870",
+      "sub": "/ +644",
+      "color": "sky"
+    }
+  ],
+  "audioDurations": {
+    "part1": "02:22",
+    "part2": "02:44",
+    "coach": "01:53"
+  },
+  "transcript": [
+    {
+      "id": "p1-1",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "全台轉雨體感濕冷",
+      "en": "Good morning! It is Tuesday, December 29. Grab an umbrella today: although temperatures are warming slightly, rain chances jump to 70%–90% in northern Taiwan and 70% in the east.",
+      "zh": "大家早安！今天是 12 月 29 日星期二。出門請務必攜帶雨具：雖然氣溫略回升，但北部降雨機率高達 70%–90%、東部達 70%，體感仍偏濕冷。",
+      "tip": "生活短語：Grab an umbrella（抓把傘）、rain chances jump to（降雨機率跳升至）"
+    },
+    {
+      "id": "p1-2",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "各地氣溫預報",
+      "en": "Highs reach 16 to 21 degrees in the north, 17 to 22 in central Taiwan, and 17 to 26 in the south, while Yilan stays chilly and rainy at 17 to 20 degrees.",
+      "zh": "白天高溫北部 16–21 度、中部 17–22 度、南部 17–26 度，宜蘭風雨濕冷僅 17–20 度，外島降雨機率也升至 50%–60%。",
+      "tip": "節奏順口：chilly and rainy（濕冷有雨）"
+    },
+    {
+      "id": "p1-3",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "美股三大微跌、費半逆勢翻紅",
+      "en": "On Monday, the Dow dipped 0.11% to 50,481, the S&P 500 eased 0.16% to 7,418, and the Nasdaq fell 0.38% to 25,090, while the SOX Index bucked the trend—opening lower before rallying 0.84% to 9,825.07.",
+      "zh": "週一美股三大指數小跌（道瓊 -0.11%、標普 -0.16%、那斯達克 -0.38%），唯獨費半（SOX Index）逆勢開低走高翻紅，收漲 0.84% 報 9,825.07 點。",
+      "tip": "華爾街神詞：bucked the trend（逆勢走強）、opening lower before rallying（開低走高）"
+    },
+    {
+      "id": "p1-4",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "ASML 大漲 4.28% 押注行政放寬",
+      "en": "Chip equipment leaders jumped—ASML surged 4.28%, Applied Materials rose 2.17%, and Broadcom added 1.44%—as investors bet Trump will use executive discretion to soften or delay the chip export law.",
+      "zh": "半導體設備股逆勢大漲：艾斯摩爾（ASML）漲 4.28%、應材漲 2.17%、博通漲 1.44%，市場預期川普政府將動用行政裁量權延後或放寬晶片法案的執行力度。",
+      "tip": "政經必背：executive discretion（行政裁量權）、soften or delay（放寬或延後）"
+    },
+    {
+      "id": "p1-5",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "長鑫存儲移出黑名單拖累記憶體",
+      "en": "Memory stocks lagged, with Micron down 1.81% and SK Hynix off 2.37%, after the Pentagon removed China’s CXMT from its Section 1260H military blacklist following an August 18 court ruling.",
+      "zh": "記憶體族群走弱（美光跌 1.81%、SK 海力士跌 2.37%），因美國五角大廈依 8 月 18 日聯邦上訴法院判決，將中國長鑫存儲移出 1260H 中國軍事企業黑名單（但保留重列可能）。",
+      "tip": "簡潔表達：lagged（表現落後）、following a court ruling（依法院裁決）"
+    },
+    {
+      "id": "p1-6",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "美伊直接談判訊號壓低油價",
+      "en": "WTI crude fell 1.29% to $79.89 and Brent slipped 0.72% to $90.15 after reports that Vice President JD Vance and Treasury Secretary Scott Bessent offered direct talks with Tehran.",
+      "zh": "傳美國副總統范斯與財長貝森特聯名致函伊朗提議直接談判，美伊談判機率升溫壓低油價：WTI 跌 1.29% 失守 80 美元收 79.89 美元，布蘭特跌 0.72% 收 90.15 美元。",
+      "tip": "新聞句型：offered direct talks with（提議直接談判）"
+    },
+    {
+      "id": "p1-7",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "攻打古巴推升美元、日圓逼近干預線",
+      "en": "A surprise U.S. strike on Cuba lifted the U.S. Dollar Index 0.25% to 106.42, pulling gold down 1.2% to $3,603 and pushing the yen to 162.64 per dollar—near July’s joint intervention zone.",
+      "zh": "美國突襲古巴推升避險美元（DXY 漲 0.25% 至 106.42），壓抑黃金跌 1.2% 收 3,603 美元，日圓更貶至 162.64 兌 1 美元，逼近 7 月美日聯手干預警戒區；歐股法德收紅。",
+      "tip": "匯市慣用：joint intervention zone（聯手干預區間）"
+    },
+    {
+      "id": "p1-8",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "美國貿易逆差創 1,627 億美元新高",
+      "en": "The U.S. trade deficit surged to a record $162.7 billion as exports fell 3% to $210.9 billion while AI-related capital-goods imports jumped, pushing total imports to $373.6 billion.",
+      "zh": "美國商務部公布貿易逆差暴增至 1,627 億美元創歷史新高（超越去年 3 月關稅搶進口高峰），主因出口月減 3% 至 2,109 億，而 AI 資本財進口激增至 3,736 億美元。",
+      "tip": "總經必背：trade deficit（貿易逆差）、capital-goods imports（資本財進口）"
+    },
+    {
+      "id": "p1-9",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "川普不簽不否決、法案 1/2 生效",
+      "en": "Trump slammed Congress’s chip bill and urged GOP lawmakers to block it, yet signaled he will neither sign nor veto it—meaning it takes effect January 2—since a 331–0 House majority could override a veto.",
+      "zh": "川普痛批晶片出口法案卻表態「不簽也不否決」（因眾院 331–0、參院全票通過，否決恐遭推翻傷聲望），法案將於 1 月 2 日生效。",
+      "tip": "憲政詞彙：neither sign nor veto（既不簽署也不否決）、override a veto（推翻否決）"
+    },
+    {
+      "id": "p1-10",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "打台海警告牌將責任甩給國會",
+      "en": "By warning the bill could spark World War III over Taiwan’s chip supply, Trump signaled goodwill to Beijing while shifting political blame onto Congress—preserving executive room to negotiate.",
+      "zh": "川普打出「恐因台灣晶片引發第三次世界大戰」的警告牌，一方面對北京釋善意留談判空間，同時將政治責任轉嫁給國會。",
+      "tip": "政經慣用：shifting political blame onto（將政治責任轉嫁給…）"
+    },
+    {
+      "id": "p1-11",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "ZeroHedge 四大低機率最壞情境",
+      "en": "ZeroHedge outlined four low-probability, high-impact worst cases: a total Chinese rare-earth cutoff, export licensing on rare-earth chip tools like ASML, a collapsed trade truce, or Taiwan Strait escalation.",
+      "zh": "財經網站 ZeroHedge 列出四種低機率高衝擊最壞情境：北京全面斷供稀土磁鐵、管制含稀土零件晶片設備（含 ASML）、中美貿易休戰破局，以及台海升溫。",
+      "tip": "風險分析詞：low-probability, high-impact（低機率、高衝擊）"
+    },
+    {
+      "id": "p1-12",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "科技巨頭 5 年期 CDS 飆天價",
+      "en": "Credit hedging for big tech debt has surged: five-year CDS jumped to record highs of 420 bps for Oracle and 300 bps for SpaceX, while SoftBank hit 600 bps, its highest since 2009.",
+      "zh": "AI 科技債避險需求暴增：甲骨文 5 年期信用違約交換（CDS）飆至 420 bps、SpaceX 觸及 300 bps 雙創歷史新高，軟銀更衝上 600 bps 創 2009 年來新高。",
+      "tip": "債市必背：five-year CDS jumped to 420 bps（五年期 CDS 飆至 420 個基點）"
+    },
+    {
+      "id": "p1-13",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "大型雲端債 CDS 成交量暴增逾四倍",
+      "en": "Trading volume in big tech CDS—including Oracle, SpaceX, Alphabet, Amazon, Meta, Broadcom, and NVIDIA—jumped from under $2 billion in July to more than $9 billion recently.",
+      "zh": "包括甲骨文、SpaceX、Alphabet、亞馬遜、Meta、博通與輝達等大型雲端科技債的 CDS 成交量，已從 7 月不到 20 億美元暴增至近期超過 90 億美元。",
+      "tip": "數據對比：jumped from under $2B to more than $9B"
+    },
+    {
+      "id": "p1-14",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "Arm 預測代理 AI 帶動 CPU 與能效",
+      "en": "Arm predicts AI is shifting from training and inference to agentic workflows, driving fresh demand for CPUs, memory, storage, and high-speed interconnects—with tasks per watt becoming the key chip metric.",
+      "zh": "安謀（Arm）預測 AI 正從訓練、推論邁向代理（Agentic AI），將催動 CPU、記憶體、儲存與高速傳輸需求，未來關鍵指標是「每瓦電力可執行任務數（tasks per watt）」。",
+      "tip": "科技新詞：agentic workflows（代理工作流）、tasks per watt（每瓦任務數）"
+    },
+    {
+      "id": "p1-15",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "全球股票基金單週淨流入 543 億美元",
+      "en": "Global equity funds drew $54.3 billion in the week ended December 23 as money exited money-market ($46.5B) and bond ($7.3B) funds—flowing into U.S. ($34.4B) and European ($18.5B) stocks while Asia saw selling in Taiwan and Korea and buying in India.",
+      "zh": "截至 12/23 當週全球股票基金大舉淨流入 543 億美元（自貨幣基金流出 465 億、債券基金流出 73 億），美股流入 344 億、歐股連五週流入 185 億，亞洲則賣台韓、買印度。",
+      "tip": "資金流慣用：drew $54.3B in inflows（吸引 543 億美元資金流入）"
+    },
+    {
+      "id": "p1-16",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "中芯坦言與台積電差距擴大",
+      "en": "SMIC’s co-founder admitted the gap with TSMC is widening due to equipment curbs, urging China to bypass TSMC’s path via compute-in-memory and 3D packaging.",
+      "zh": "中芯國際聯合創始人坦言，受設備進口限制影響，與台積電的差距正擴大而非縮小，未來須另闢蹊徑改走存算一體與 3D 封裝。",
+      "tip": "半導體術語：compute-in-memory（存算一體）、3D packaging（3D 封裝）"
+    },
+    {
+      "id": "p1-17",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "陸港股收黑、恆生跌 1.38%",
+      "en": "In Greater China on Monday, Shanghai dipped 0.11%, Shenzhen fell 0.34%, and Hong Kong’s Hang Seng dropped 1.38%, or 313 points.",
+      "zh": "週一陸港股全面收黑：上證微跌 0.11%、深證跌 0.34%、香港恆生指數大跌 313 點（-1.38%）。",
+      "tip": "精準簡潔：dipped / fell / dropped 輪換使用不單調！"
+    },
+    {
+      "id": "p1-18",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "台股盤中跌千點尾盤收斂",
+      "en": "Taipei’s TAIEX plunged as much as 1,000 points intraday before paring losses to close down 169 points, or 0.45%, at 37,870 on shrinking turnover of NT$546.7 billion, while OTC fell 0.47%.",
+      "zh": "台股週一開平後一度重挫千點，尾盤跌幅大幅收斂，終場僅跌 169 點（-0.45%）收 37,870 點，成交量再縮至 5,467 億元（OTC 跌 0.47%）。",
+      "tip": "必學盤面句：plunged 1,000 points intraday before paring losses（盤中暴跌千點後跌幅收斂）"
+    },
+    {
+      "id": "p1-19",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "台指期夜盤大漲 644 點",
+      "en": "Following the SOX Index’s overnight reversal, Taiwan index futures rallied 644 points in night trading to 38,627.",
+      "zh": "隨著凌晨美股費半開低走高翻紅，台指期夜盤同步大漲 644 點，收在 38,627 點。",
+      "tip": "夜盤表達：in night trading（夜盤交易中）"
+    },
+    {
+      "id": "p1-20",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "川普拋新議題避免淪為跛腳鴨",
+      "en": "Politically, Trump hates being a lame-duck president and keeps throwing out bold new headlines—shifting attention away from chip curbs, which ironically helps markets avoid getting stuck on NVIDIA.",
+      "zh": "政治上川普不願成為跛腳鴨總統，持續拋出新議題主導版面，反而讓資本市場不至於一直卡在晶片管制與輝達的單一恐慌上。",
+      "tip": "政經詞彙：lame-duck president（跛腳鴨總統）"
+    },
+    {
+      "id": "p2-1",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "台股深 V 縮量與夜盤大漲能安心嗎？",
+      "en": "Taipei plunged 1,000 points intraday yesterday before closing down just 169 on thin volume of NT$546.7 billion, and night futures jumped 644 points. Can investors breathe easier now?",
+      "zh": "昨天台股一度跌千點最後只跌 169 點、量縮到 5,467 億，加上夜盤大漲 644 點，市場可以稍微安心了嗎？",
+      "tip": "自然提問：Can investors breathe easier now?（投資人可以稍微鬆口氣了嗎？）"
+    },
+    {
+      "id": "p2-2",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "利空測底、籌碼明顯換手",
+      "en": "Shrinking volume shows trapped holders refusing to sell and new money staying sidelined, yet we are seeing a classic bad-news bottom test with a major shift in positioning.",
+      "zh": "量能極度萎縮反映套牢賣壓惜售、新資金觀望，但盤面已出現「利空測底、籌碼換手」的重要訊號。",
+      "tip": "籌碼術語：trapped holders（套牢籌碼）、bad-news bottom test（利空測底）"
+    },
+    {
+      "id": "p2-3",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "外資低檔撿籌碼 vs 投信被迫停損",
+      "en": "Foreign investors have been net buyers over the past five sessions—rare since October—quietly scooping up shares dumped by margin deleveraging and domestic investment trusts’ forced stop-losses.",
+      "zh": "外資近五個交易日買超多於賣超（10 月以來罕見），專接融資持續減肥，以及投信從「作帳變結帳、結帳變被迫停損」倒出來的籌碼。",
+      "tip": "超有畫面：scooping up shares（低檔大舉撿籌碼）、forced stop-losses（被迫停損）"
+    },
+    {
+      "id": "p2-4",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "美國貿易逆差與「Buy America＋電力」",
+      "en": "America’s record $162.7 billion trade deficit stems from its AI hardware arms race. Commerce Secretary Howard Lutnick essentially flagged two core themes: Buy America and power infrastructure.",
+      "zh": "美國貿易逆差創 1,627 億美元新高正是因為 AI 軍備競賽大舉進口硬體；美國商務部長盧特尼克受訪幾乎直接明牌：買美國（Buy America）與電力基礎建設。",
+      "tip": "商務表達：arms race（軍備競賽）、flagged two core themes（點名兩大核心主題）"
+    },
+    {
+      "id": "p2-5",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "美股雲端巨頭優先看三強",
+      "en": "Cloud spending will not lift every player equally—focus on cash-rich giants with deep pockets: Google’s TPUs, Amazon’s custom silicon, and Microsoft.",
+      "zh": "雲端基礎建設投資不會雨露均霑，優先看本錢雄厚的三大巨頭：Google（TPU）、Amazon（自研晶片）與 Microsoft。",
+      "tip": "道地慣用：lift every player equally（雨露均霑）、deep pockets（口袋深／本錢雄厚）"
+    },
+    {
+      "id": "p2-6",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "台股 AI 硬體會反彈但難回前高",
+      "en": "In Taiwan, oversold AI hardware—PCBs, ABF substrates, and memory—can stage a sharp 25% to 30% bounce once foreign buyers step in, yet reclaiming prior highs is tough without renewed CapEx surges.",
+      "zh": "台股 AI 硬體股（PCB、ABF、記憶體）短線不必亂砍，外資低接後很容易出現 25%–30% 的反彈；但因面臨殺估值與成長放緩，想回到前高並不容易。",
+      "tip": "技術說法：reclaiming prior highs（重返前波高點）"
+    },
+    {
+      "id": "p2-7",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "2027 趨勢轉向 AI 應用與整併潮",
+      "en": "The real 2027 shift is from hardware to AI applications and agents—Anthropic keeps hitting highs, and enterprise AI software spending could grow tenfold from 1% to 11% of corporate budgets, triggering consolidation among smaller clouds.",
+      "zh": "2027 年真正大趨勢在 AI 應用與代理：Anthropic 持續創高，企業 AI 軟體預算占比估從 1% 跳升至 11%（十倍空間），同時小型新雲端與小模型將面臨整併潮。",
+      "tip": "精準表達：grow tenfold（成長十倍）、consolidation（整併潮）"
+    },
+    {
+      "id": "p2-8",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "中長線鎖定資安、機器人與智慧感測",
+      "en": "For medium-term positioning, rotate on pullbacks into AI applications, cybersecurity, robotics, and smart sensing—don’t chase rallies, since hardware bounces and application dips will alternate.",
+      "zh": "中長線鎖定 AI 應用、資安、機器人與智慧感測（說聽想的終端感測），但切忌追高，趁 AI 硬體反彈、應用股拉回整理時交錯換股布局。",
+      "tip": "操作紀律：rotate on pullbacks（趁拉回換股輪動）、don’t chase rallies（別追漲）"
+    },
+    {
+      "id": "p2-9",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "陸股走弱但恆生近五日相對有撐",
+      "en": "Over the past five sessions, Shanghai fell 1.37% and Shenzhen dropped 3.26%, while Hong Kong’s Hang Seng edged up 0.76% despite yesterday’s tech slump. How do you read Greater China?",
+      "zh": "近五個交易日陸股偏弱（上證 -1.37%、深證 -3.26%），恆生整體雖微漲 0.76% 但昨天科技股重挫，陸港股該如何解讀？",
+      "tip": "對比連接：despite yesterday’s tech slump（儘管昨天科技股重挫）"
+    },
+    {
+      "id": "p2-10",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "A 股資金先躲基礎建設與紅利股",
+      "en": "With U.S.-China tech curbs expanding into robotics, A-share money is leaving high-valuation AI hardware like Luxshare and SMIC to park in defensive “six networks” infrastructure, banks, and oil.",
+      "zh": "在中美管制延伸至人形機器人下，A 股資金正撤出立訊精密、中芯等高估值 AI 硬體，先停靠在「六張網」（水／電／通信／物流）基礎建設、銀行與石油股避險。",
+      "tip": "資金動向：park in defensive ...（停泊在防禦型…）"
+    },
+    {
+      "id": "p2-11",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "工信部出手控管產能、終結內捲",
+      "en": "Crucially, bad news is hitting at low valuations—and China’s MIIT is now curbing overcapacity in solar and lithium batteries to end destructive price wars and protect profit margins.",
+      "zh": "關鍵是這波利空出現在低位階，且中國工信部已出手調控太陽能光電與鋰電池產能，不再盲目補貼擴產，要終結毀滅性殺價競爭、守住企業毛利。",
+      "tip": "產業關鍵詞：curbing overcapacity（控管產能過剩）、destructive price wars（毀滅性價格戰）"
+    },
+    {
+      "id": "p2-12",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "寧德時代成毛利率保衛戰風向球",
+      "en": "Strong manufacturing alone doesn’t guarantee profits if margins collapse—so watch CATL as a key bellwether for whether industry leaders can defend gross margins, alongside green energy and steel.",
+      "zh": "製造能力強不代表賺得到錢，重點在於能否把毛利率拉起來；因此寧德時代（CATL）能否守住毛利率將是 A 股重要風向球，並搭配留意綠能與鋼鐵打底機會。",
+      "tip": "外資常用：bellwether（風向球／領頭羊）、defend gross margins（守住毛利率）"
+    },
+    {
+      "id": "p2-13",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "強勢美元抽走港股流動性",
+      "en": "In Hong Kong, the first big headwind is the U.S. Dollar Index hovering near a two-year high around 106.5—draining global liquidity out of high-multiple tech names like Chinese LLM stocks.",
+      "zh": "港股第一道逆風是美元指數逼近 106.5 近兩年新高，持續抽走全球流動性，讓原本估值偏高的港股大型語言模型等科技股首當其衝。",
+      "tip": "流動性詞彙：draining global liquidity（抽走全球流動性）"
+    },
+    {
+      "id": "p2-14",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "比亞迪免費 AI 自駕升級震撼軟體業",
+      "en": "Even deeper, BYD just announced free AI autonomous-driving software upgrades for new cars—undercutting the paid over-the-air (OTA) subscription model and sparking fears of an AI software price war.",
+      "zh": "更深層的震撼彈是比亞迪（BYD）宣布新車的 AI 自駕電腦升級全面免費，直接打碎「賣車後靠 OTA 軟體更新收費」的獲利想像，引發 AI 軟體價格戰憂慮。",
+      "tip": "商模術語：undercutting the ... model（破壞…商業模式）、OTA updates（線上更新）"
+    },
+    {
+      "id": "p2-15",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "2027 核心戰場：誰掌握定價權？",
+      "en": "That is why 2027’s defining shift in U.S. and Chinese AI is moving from chasing growth to controlling pricing power—whether cloud CSPs, model labs, automakers, or enterprise apps set the price for the next 20 to 30 years.",
+      "zh": "這正是 2027 年中美 AI 最核心的新方向：從單純追求成長，走向爭奪未來 20 至 30 年的「定價權」——究竟由算力 CSP、大模型還是終端應用商來定價，掌握定價權才有上漲空間！",
+      "tip": "今日金句：from chasing growth to controlling pricing power（從追求成長走向掌握定價權）"
+    },
+    {
+      "id": "p2-16",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "騰訊阿里靠現金流撐住、陸港先看紅利股",
+      "en": "In Greater China, watch whether cash-rich CSPs like Tencent and Alibaba hold support as infrastructure costs fall; near term, stick with high-dividend stocks while waiting for tech to finish basing.",
+      "zh": "陸港股操作上，觀察現金流充沛的騰訊與阿里能否守穩支撐；現階段先以中國高股息紅利股為主，AI 科技股則靜待修正打底完成。",
+      "tip": "操作用語：finish basing（完成打底）"
+    },
+    {
+      "id": "p2-17",
+      "part": "part2",
+      "speaker": "來賓 林昌興",
+      "role": "guest",
+      "tag": "美股看標普 500 與等權重 RSP",
+      "en": "Globally, treat SOX Index rallies as short-term hardware bounces rather than chases; for 2027, broad S&P 500 funds or the equal-weight S&P 500 ETF (RSP) are better positioned for widespread AI adoption.",
+      "zh": "全球配置方面，費半（SOX Index）反彈先視為硬體反彈、切勿盲目追高；放眼 2027 年，佈局標普 500 或等權重標普（RSP）更能全面捕捉跨產業 AI 應用紅利。",
+      "tip": "ETF 專業詞：equal-weight S&P 500 ETF (RSP)（等權重標普 ETF）"
+    },
+    {
+      "id": "p2-18",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "總結：硬體短彈、應用定價權為王",
+      "en": "In short, AI hardware may rebound near term, so don’t chase—long-term winners will be the application leaders who command true pricing power. Thank you, Chang-Hsing!",
+      "zh": "總結來說，AI 硬體短線有反彈但不宜追高，長線真正具備上漲空間的是在應用端握有定價權的贏家。謝謝昌興！",
+      "tip": "壓軸好詞：command true pricing power（掌握真正的定價權）"
+    }
+  ],
+  "vocab": [
+    {
+      "word": "pricing power",
+      "ipa": "/ˈpraɪ.sɪŋ ˈpaʊ.ər/",
+      "zh": "定價權",
+      "imagery": "畫面：公司敢漲價（pricing）客戶還不得不買單的霸主實力（power）。",
+      "pron": "PRY-sing POW-er，重音清晰有力。",
+      "example": "In 2027, AI investing shifts from chasing growth to controlling pricing power."
+    },
+    {
+      "word": "credit default swap (CDS)",
+      "ipa": "/ˈkred.ɪt dɪˈfɔːlt swɑːp/",
+      "zh": "信用違約交換",
+      "imagery": "畫面：幫公司債買的「防倒債保險」，保費基點（bps）越高代表市場越擔心違約。",
+      "pron": "de-FAULT swap，平時直接講縮寫 C-D-S 最自然。",
+      "example": "Oracle’s five-year CDS jumped to a record 420 basis points."
+    },
+    {
+      "word": "trade deficit",
+      "ipa": "/treɪd ˈdef.ə.sɪt/",
+      "zh": "貿易逆差",
+      "imagery": "畫面：買進來的進口貨遠多於賣出去的出口貨，帳面出現大缺口（deficit）。",
+      "pron": "DEF-i-sit，重音在第一音節 DEF！別唸錯喔。",
+      "example": "The U.S. trade deficit hit a record $162.7 billion on AI hardware imports."
+    },
+    {
+      "word": "price war",
+      "ipa": "/praɪs wɔːr/",
+      "zh": "價格戰／殺價內捲",
+      "imagery": "畫面：廠商互砍價格像打仗（war），最後大家都賺不到毛利。",
+      "pron": "兩個單音節直接唸，語氣帶點緊張感。",
+      "example": "Beijing is curbing overcapacity to end destructive price wars in solar and batteries."
+    },
+    {
+      "word": "equal-weight",
+      "ipa": "/ˈiː.kwəl weɪt/",
+      "zh": "等權重（指數／ETF）",
+      "imagery": "畫面：把標普 500 切成 500 等份，大象跟小馬權重完全平等（equal），不怕單押科技股。",
+      "pron": "EE-kwul wayt，gh 不發音。",
+      "example": "An equal-weight S&P 500 ETF like RSP captures broader AI application winners."
+    },
+    {
+      "word": "overcapacity",
+      "ipa": "/ˌoʊ.vər.kəˈpæs.ə.ti/",
+      "zh": "產能過剩",
+      "imagery": "畫面：工廠產能（capacity）蓋得太超過（over），多到市場消化不完。",
+      "pron": "OH-ver-kuh-PASS-i-tee，重音在 PASS。",
+      "example": "China’s industry ministry is moving to curb overcapacity in lithium batteries."
+    },
+    {
+      "word": "executive discretion",
+      "ipa": "/ɪɡˈzek.jə.tɪv dɪˈskreʃ.ən/",
+      "zh": "行政裁量權",
+      "imagery": "畫面：法律雖寫死了，但總統與行政團隊握有決定怎麼執行、何時放寬的彈性空間。",
+      "pron": "di-SKRESH-un，重音在中間 SKRESH。",
+      "example": "ASML rallied 4.28% on hopes Trump will use executive discretion to soften chip curbs."
+    },
+    {
+      "word": "bellwether",
+      "ipa": "/ˈbel.weð.ər/",
+      "zh": "風向球／產業領頭羊",
+      "imagery": "畫面：羊群裡脖子掛著鈴鐺（bell）帶頭走的那隻羊，大家看它就知道方向！",
+      "pron": "BEL-weh-ther，注意不是 weather（天氣）但唸法很像。",
+      "example": "Watch CATL as a key bellwether for whether battery leaders can defend gross margins."
+    },
+    {
+      "word": "tasks per watt",
+      "ipa": "/tæsks pɜːr wɑːt/",
+      "zh": "每瓦電力可執行任務數",
+      "imagery": "畫面：電力就是算力天花板，每一瓦電能跑出越多 AI 任務（tasks）就越賺！",
+      "pron": "watt 唸成 waht，清脆俐落。",
+      "example": "Arm expects tasks per watt to become the most important AI chip metric."
+    },
+    {
+      "word": "forced stop-loss",
+      "ipa": "/fɔːrst stɑːp lɔːs/",
+      "zh": "被迫停損",
+      "imagery": "畫面：跌破風控線或結帳壓力來襲，不想賣也不得不砍倉止血。",
+      "pron": "forced 結尾發 t 音，連唸 forced stop-loss。",
+      "example": "Foreign buyers quietly scooped up shares dumped by domestic funds’ forced stop-losses."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "1. open lower before rallying / pare losses — 開低走高／跌幅收斂",
+      "formula": "[指數] + plunged [跌幅] intraday before paring losses to close down [終場]",
+      "trap": "中式直譯：Taiwan stock fell 1,000 points in the middle and became smaller loss at close.",
+      "native": "母語直覺：用 before paring losses 一口氣串出「盤中重挫→尾盤收斂」，彭博天天這樣寫！",
+      "example": "The TAIEX plunged 1,000 points intraday before paring losses to close down 169."
+    },
+    {
+      "title": "2. neither ... nor ... — 既不簽署也不否決",
+      "formula": "[主詞] + will neither + [動作 A] + nor + [動作 B]",
+      "trap": "中式直譯：He will not sign it and also he will not veto it.（不夠精練）",
+      "native": "母語直覺：neither A nor B 乾淨俐落，瞬間點出川普的政治兩手策略。",
+      "example": "Trump signaled he will neither sign nor veto the chip export bill."
+    },
+    {
+      "title": "3. buck the trend — 逆勢走強／一枝獨秀",
+      "formula": "[標的] + bucked the trend, rallying [漲幅]",
+      "trap": "中式直譯：Only SOX went against the market direction and went up.",
+      "native": "母語直覺：buck 是野馬「尥蹶子反抗」，bucked the trend 畫面感超強！",
+      "example": "The SOX Index bucked the trend on Monday, rallying 0.84% as ASML surged."
+    },
+    {
+      "title": "4. undercut the business model — 破壞既有商業模式",
+      "formula": "[某舉動] + undercuts the + [商業模式 / pricing power]",
+      "trap": "中式直譯：Free upgrades destroy the way software companies make money.",
+      "native": "母語直覺：undercut 是「從底下抽掉地基」，講價格戰或免費破壞商模最精準！",
+      "example": "BYD’s free AI software upgrades undercut the paid OTA subscription model."
+    },
+    {
+      "title": "5. move from chasing A to controlling B — 從追求成長走向掌握定價權",
+      "formula": "The defining shift is moving from + [V-ing A] + to + [V-ing B]",
+      "trap": "中式直譯：Before we wanted growth, now we want the right to set prices.",
+      "native": "母語直覺：from V-ing to V-ing 對稱結構，寫簡報標題或年終展望直接封神！",
+      "example": "The defining shift for 2027 AI is moving from chasing growth to controlling pricing power."
+    }
+  ],
+  "phrases": [
+    {
+      "cat": "市場與籌碼",
+      "en": "The index plunged intraday before paring losses—a classic bad-news bottom test.",
+      "zh": "指數盤中急殺後尾盤跌幅收斂，是很典型的利空測底。"
+    },
+    {
+      "cat": "市場與籌碼",
+      "en": "Foreign buyers are quietly scooping up shares dumped by forced stop-losses.",
+      "zh": "外資正趁著被迫停損賣壓湧現時，默默在低檔撿籌碼。"
+    },
+    {
+      "cat": "市場與籌碼",
+      "en": "Treat hardware rallies as technical bounces rather than chases.",
+      "zh": "把硬體股的上漲當作技術性反彈看待，不要盲目追高。"
+    },
+    {
+      "cat": "AI 趨勢與定價權",
+      "en": "In 2027, the real winners will be application leaders who command pricing power.",
+      "zh": "2027 年真正的贏家，會是在應用端掌握定價權的領頭羊。"
+    },
+    {
+      "cat": "AI 趨勢與定價權",
+      "en": "Offering core software upgrades for free undercuts the entire industry’s pricing power.",
+      "zh": "把核心軟體升級免費送，會直接破壞整個產業的定價權。"
+    },
+    {
+      "cat": "AI 趨勢與定價權",
+      "en": "An equal-weight S&P 500 allocation helps capture broader AI adoption across sectors.",
+      "zh": "配置等權重標普 500，有助全面捕捉跨產業的 AI 應用紅利。"
+    },
+    {
+      "cat": "信用與總經風險",
+      "en": "Surging five-year CDS spreads show bond investors are actively hedging tech debt risk.",
+      "zh": "五年期 CDS 利差飆升，顯示債市投資人正積極對科技債風險進行避險。"
+    },
+    {
+      "cat": "信用與總經風險",
+      "en": "A strong U.S. dollar near two-year highs is draining liquidity from emerging markets.",
+      "zh": "美元逼近兩年高點，正持續抽走新興市場的流動性。"
+    },
+    {
+      "cat": "雨天日常",
+      "en": "Grab an umbrella before heading out—rain chances are up to 80% today.",
+      "zh": "出門前記得帶傘，今天降雨機率高達 80% 喔！"
+    },
+    {
+      "cat": "雨天日常",
+      "en": "It feels much chillier in the rain even though temperatures warmed up slightly.",
+      "zh": "雖然氣溫稍微回升了一點，但下雨天體感還是冷很多。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "1. 週一美股美光（-1.81%）與 SK 海力士（-2.37%）逆勢走弱，主要是因為美國五角大廈做出了哪項決定？",
+      "options": [
+        "A. 對韓國晶片全面加徵 50% 關稅",
+        "B. 依聯邦上訴法院判決，將中國記憶體大廠長鑫存儲（CXMT）移出 1260H 軍事企業黑名單",
+        "C. 宣布暫停採購所有 AI 伺服器",
+        "D. 將聯準會利率一次調升 50 bps"
+      ],
+      "answer": 1,
+      "explain": "長鑫存儲於今年 8/18 勝訴後，五角大廈依法將其移出 1260H 黑名單，市場預期美光與 SK 海力士將面臨更多競爭，拖累記憶體族群走弱。"
+    },
+    {
+      "q": "2. 新聞提到甲骨文（420 bps）、SpaceX（300 bps）與軟銀（600 bps）的 5 年期 CDS 雙雙飆升，CDS 的核心功能是？",
+      "options": [
+        "A. 衡量股票每日成交量的指標",
+        "B. 類似替公司債買的「防違約保險」（credit default swap），利差越高代表避險成本越高",
+        "C. 半導體極紫外光曝光機的零件代號",
+        "D. 等權重 ETF 的手續費率"
+      ],
+      "answer": 1,
+      "explain": "CDS（credit default swap，信用違約交換）如同公司債的違約保險，成交量突破 90 億美元與利差飆高，反映市場對 AI 科技債資金調度風險的避險需求大增。"
+    },
+    {
+      "q": "3. 林昌興指出昨天港股 AI 軟體與大模型股重挫，除了美元走強抽水外，哪家車廠的新招直接打擊了軟體「定價權（pricing power）」？",
+      "options": [
+        "A. 比亞迪（BYD）宣布新車的 AI 自駕電腦軟體升級全面免費",
+        "B. 特斯拉宣布調漲電動車售價 30%",
+        "C. 寧德時代宣布全面退出電池市場",
+        "D. 亞馬遜宣布關閉所有雲端資料中心"
+      ],
+      "answer": 0,
+      "explain": "比亞迪將 AI 自駕升級全面免費，直接破壞「硬體賣車＋軟體 OTA 收費」的商業模式（undercut the paid OTA model），引發軟體業價格戰憂慮。"
+    },
+    {
+      "q": "4. 想用《彭博》最道地的英文說「台股盤中重挫千點後，尾盤跌幅收斂僅跌 169 點」，下列哪句最精準？",
+      "options": [
+        "A. The TAIEX fell 1,000 points and later became small minus 169.",
+        "B. The TAIEX plunged 1,000 points intraday before paring losses to close down 169.",
+        "C. The TAIEX neither fell 1,000 nor closed down 169.",
+        "D. The TAIEX curbed overcapacity to close down 169."
+      ],
+      "answer": 1,
+      "explain": "「plunged ... intraday before paring losses to close down ...」是外資財經新聞描述「盤中大跌、尾盤收斂」最標準流暢的句型！"
+    },
+    {
+      "q": "5. 放眼 2027 年美股配置，林昌興認為與其追高代表 AI 硬體的費半（SOX Index），不如關注哪種指數／ETF 來全面捕捉跨產業 AI 應用紅利？",
+      "options": [
+        "A. 單押記憶體模組個股",
+        "B. 標普 500 或等權重標普 500 ETF（equal-weight S&P 500 / RSP）",
+        "C. 放空所有電力基礎建設股",
+        "D. 只買進 5 年期高利差 CDS"
+      ],
+      "answer": 1,
+      "explain": "林昌興認為 2027 年重心從硬體轉向各行各業的 AI 應用與定價權，布局標普 500 或等權重標普（RSP）更能分散單一硬體風險並享受應用普及紅利。"
+    }
+  ]
+}
