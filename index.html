@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>財經起床號 英文直覺腦教室｜Market Wakeup Call</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg-page: #f8fafc; --navy: #0f172a; --accent: #0284c7; }
+    body {
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: #0f172a;
+      padding-bottom: 172px;
+    }
+    .sentence-card.is-playing {
+      border-color: #0284c7 !important;
+      background-color: #f0f9ff !important;
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.16);
+    }
+    .coach-card.is-playing {
+      border-color: #d97706 !important;
+      background-color: #fffbeb !important;
+      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.18);
+    }
+    .hide-zh .zh-text { display: none; }
+    .hide-en .en-text { filter: blur(6px); user-select: none; transition: filter 0.2s ease; }
+    .hide-en .en-text:hover { filter: blur(0); }
+    .tab-btn.active { background-color: #0f172a; color: #ffffff; }
+    .pill-btn.active { background-color: #0284c7; color: #ffffff; border-color: #0284c7; }
+    .speed-btn.active { background-color: #f59e0b; color: #0f172a; font-weight: 700; }
+    .mode-btn.active { background-color: #0284c7; color: #ffffff; border-color: #38bdf8; }
+    #toast { transition: opacity 0.25s ease, transform 0.25s ease; }
+    input[type="range"].studio-seek { -webkit-appearance: none; appearance: none; background: transparent; cursor: pointer; }
+    input[type="range"].studio-seek::-webkit-slider-runnable-track { height: 6px; border-radius: 9999px; background: #334155; }
+    input[type="range"].studio-seek::-webkit-slider-thumb {
+      -webkit-appearance: none; appearance: none; height: 14px; width: 14px;
+      border-radius: 9999px; background: #38bdf8; margin-top: -4px; border: 2px solid #0f172a;
+    }
+    input[type="range"].studio-seek::-moz-range-track { height: 6px; border-radius: 9999px; background: #334155; }
+    input[type="range"].studio-seek::-moz-range-thumb {
+      height: 14px; width: 14px; border-radius: 9999px; background: #38bdf8; border: 2px solid #0f172a;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-200 selection:text-slate-900">
+
+  <!-- Top Header with Episode Archive Dropdown -->
+  <header class="bg-slate-900 text-white border-b border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-7 space-y-4">
+      <!-- Top Row: Episode Selector + Progress -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="dateBadge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-400 text-slate-950">載入中...</span>
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-sky-500/20 text-sky-300 border border-sky-400/30">Bloomberg / WSJ 財經道地英語</span>
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">🎙️ 真人錄音室串流</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="flex items-center gap-2 bg-slate-800 border border-slate-700 rounded-xl px-2.5 py-1.5">
+            <label for="episodeSelect" class="text-xs font-semibold text-slate-300 shrink-0">📅 選擇集數：</label>
+            <select id="episodeSelect" class="bg-slate-800 text-white text-xs sm:text-sm font-semibold focus:outline-none max-w-[230px] sm:max-w-[300px] truncate cursor-pointer">
+              <option value="">載入節目清單中...</option>
+            </select>
+          </div>
+
+          <div class="flex items-center gap-2 text-xs text-slate-300">
+            <span>複習：</span>
+            <span id="progressCount" class="font-bold text-amber-400">0 / 0</span>
+            <div class="w-20 h-2 bg-slate-700 rounded-full overflow-hidden">
+              <div id="progressBar" class="h-full bg-emerald-400 transition-all duration-300" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Title & Subtitle -->
+      <div>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug">
+            財經起床號 英文直覺腦教室
+          </h1>
+          <a id="youtubeLink" href="#" target="_blank" rel="noopener noreferrer" class="hidden inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 border border-rose-400/30 text-xs font-semibold transition">
+            ▶ 觀看原始節目 YouTube
+          </a>
+        </div>
+        <p id="episodeSubtitle" class="mt-2 text-slate-300 text-sm sm:text-base leading-relaxed">
+          正在載入最新一集節目內容...
+        </p>
+      </div>
+
+      <!-- Market Snapshot Strip -->
+      <div id="snapshotGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div>
+    </div>
+  </header>
+
+  <!-- Sticky Navigation Bar -->
+  <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-2.5 flex items-center gap-2 overflow-x-auto">
+      <button type="button" data-tab="transcript" id="tabTranscriptBtn" class="tab-btn active shrink-0 px-3.5 py-2 rounded-lg text-sm font-semibold transition">完整逐句對照</button>
+      <button type="button" data-tab="vocab" id="tabVocabBtn" class="tab-btn shrink-0 px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-600 hover:bg-slate-100 transition">直覺腦單字</button>
+      <button type="button" data-tab="grammar" id="tabGrammarBtn" class="tab-btn shrink-0 px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-600 hover:bg-slate-100 transition">母語文法思維</button>
+      <button type="button" data-tab="phrases" id="tabPhrasesBtn" class="tab-btn shrink-0 px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-600 hover:bg-slate-100 transition">開會日常即用句</button>
+      <button type="button" data-tab="quiz" id="tabQuizBtn" class="tab-btn shrink-0 px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-600 hover:bg-slate-100 transition">5 題互動測驗</button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+    <!-- Studio Human Audio Quick-Launch Deck -->
+    <section class="bg-gradient-to-r from-slate-900 via-slate-900 to-sky-950 text-white border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-md space-y-4">
+      <div class="space-y-1.5">
+        <div class="inline-flex items-center gap-2 text-xs font-bold tracking-wide text-emerald-400">
+          <span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span>真人錄音室 Podcast 語音引擎（點擊即播，支援 0.9x / 1x / 1.1x 不變調）</span>
+        </div>
+        <p id="coachIntroText" class="text-sm sm:text-base text-slate-200 leading-relaxed">
+          正在載入今日導讀...
+        </p>
+      </div>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
+        <button type="button" id="heroPlayPart1Btn" class="flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs sm:text-sm font-bold shadow-sm transition">▶ 第一段：真人廣播</button>
+        <button type="button" id="heroPlayPart2Btn" class="flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl bg-indigo-500 hover:bg-indigo-400 text-white text-xs sm:text-sm font-bold shadow-sm transition">▶ 第二段：雙人對談</button>
+        <button type="button" id="heroPlayCoachBtn" class="flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs sm:text-sm font-bold shadow-sm transition">🎧 老師真人帶讀</button>
+        <button type="button" id="heroPlayAllBtn" class="flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 text-xs sm:text-sm font-bold shadow-sm transition">🔁 整集 3 段自動連播</button>
+      </div>
+    </section>
+
+    <!-- TAB 1: TRANSCRIPT -->
+    <section id="panel-transcript" class="tab-panel space-y-4">
+      <div class="bg-white border border-slate-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" data-part="all" id="filterAllBtn" class="part-filter pill-btn active px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold border border-slate-200 transition">全部</button>
+          <button type="button" data-part="part1" id="filterPart1Btn" class="part-filter pill-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold border border-slate-200 text-slate-700 hover:bg-slate-50 transition">第一段：即時評析</button>
+          <button type="button" data-part="part2" id="filterPart2Btn" class="part-filter pill-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold border border-slate-200 text-slate-700 hover:bg-slate-50 transition">第二段：來賓觀點</button>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="toggleZhBtn" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-slate-300 text-slate-700 hover:bg-slate-100 transition">隱藏中文（聽讀訓練）</button>
+          <button type="button" id="toggleEnBtn" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border border-slate-300 text-slate-700 hover:bg-slate-100 transition">遮蔽英文（口說回想）</button>
+          <button type="button" id="resetProgressBtn" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-rose-600 hover:bg-rose-50 transition">重設進度</button>
+        </div>
+      </div>
+      <div id="transcriptList" class="space-y-3"></div>
+    </section>
+
+    <!-- TAB 2: VOCABULARY -->
+    <section id="panel-vocab" class="tab-panel hidden space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900">直覺腦核心財經單字</h2>
+          <p class="text-sm text-slate-600">用畫面記住 Bloomberg／WSJ 道地詞彙與發音語感。</p>
+        </div>
+        <button type="button" id="vocabPlayBtn" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs sm:text-sm font-bold transition">🎧 播放老師真人帶讀</button>
+      </div>
+      <div id="vocabGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- TAB 3: GRAMMAR -->
+    <section id="panel-grammar" class="tab-panel hidden space-y-4">
+      <div>
+        <h2 class="text-xl font-bold text-slate-900">母語文法直覺思維</h2>
+        <p class="text-sm text-slate-600">擺脫中式硬翻，直接套用外資研究報告與盤前分析的道地骨架。</p>
+      </div>
+      <div id="grammarList" class="space-y-4"></div>
+    </section>
+
+    <!-- TAB 4: PHRASES -->
+    <section id="panel-phrases" class="tab-panel hidden space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900">日常對話 &amp; 開會即用句型</h2>
+          <p class="text-sm text-slate-600">支援分類篩選、一鍵朗讀與複製貼上到工作訊息。</p>
+        </div>
+        <div class="flex flex-wrap gap-1.5" id="phraseFilters"></div>
+      </div>
+      <div id="phrasesList" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+    </section>
+
+    <!-- TAB 5: QUIZ -->
+    <section id="panel-quiz" class="tab-panel hidden space-y-4">
+      <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900">5 題互動測驗（市場觀點 × 文法實戰）</h2>
+          <p class="text-sm text-slate-600">點選答案立即批改並顯示白話解析，檢驗今日吸收度！</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <div class="px-3.5 py-1.5 rounded-xl bg-slate-100 text-sm font-bold text-slate-800">
+            得分：<span id="quizScore" class="text-sky-600">0</span> / <span id="quizTotal">5</span>
+          </div>
+          <button type="button" id="resetQuizBtn" class="px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold transition">重新測驗</button>
+        </div>
+      </div>
+      <div id="quizList" class="space-y-4"></div>
+    </section>
+  </main>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed top-20 right-4 z-50 opacity-0 pointer-events-none translate-y-2 bg-slate-900 text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg"></div>
+
+  <!-- Sticky Bottom Studio Audio Player -->
+  <footer class="fixed bottom-0 inset-x-0 z-40 bg-slate-950/95 backdrop-blur border-t border-slate-800 text-white shadow-2xl">
+    <audio id="studioAudio" preload="metadata"></audio>
+    <div class="max-w-5xl mx-auto px-3 sm:px-6 py-3 space-y-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button type="button" data-mode="part1" class="mode-btn px-2.5 py-1 rounded-lg text-xs font-semibold border border-slate-700 bg-slate-900 hover:bg-slate-800 transition">第一段真人廣播</button>
+          <button type="button" data-mode="part2" class="mode-btn px-2.5 py-1 rounded-lg text-xs font-semibold border border-slate-700 bg-slate-900 hover:bg-slate-800 transition">第二段真人對談</button>
+          <button type="button" data-mode="coach" class="mode-btn px-2.5 py-1 rounded-lg text-xs font-semibold border border-slate-700 bg-slate-900 hover:bg-slate-800 transition">老師真人帶讀</button>
+          <button type="button" data-mode="all" class="mode-btn px-2.5 py-1 rounded-lg text-xs font-semibold border border-slate-700 bg-slate-900 hover:bg-slate-800 transition">整集 3 段連播</button>
+        </div>
+        <div class="flex items-center gap-2">
+          <div class="inline-flex items-center bg-slate-900 border border-slate-700 rounded-lg p-0.5">
+            <button type="button" data-speed="0.9" class="speed-btn px-2 py-0.5 rounded-md text-xs text-slate-300 hover:text-white transition">0.9x</button>
+            <button type="button" data-speed="1" class="speed-btn active px-2 py-0.5 rounded-md text-xs transition">1x</button>
+            <button type="button" data-speed="1.1" class="speed-btn px-2 py-0.5 rounded-md text-xs text-slate-300 hover:text-white transition">1.1x</button>
+          </div>
+          <label class="hidden sm:inline-flex items-center gap-1.5 text-xs text-slate-400 cursor-pointer select-none">
+            <input type="checkbox" id="autoScrollToggle" checked class="rounded border-slate-600 text-sky-500 focus:ring-sky-500" />
+            <span>自動捲動</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <span id="currentTimeEl" class="text-[11px] font-mono text-slate-300 w-10 text-right shrink-0">00:00</span>
+        <input type="range" id="seekBar" min="0" max="1000" value="0" aria-label="播放進度條" class="studio-seek flex-1" />
+        <span id="durationTimeEl" class="text-[11px] font-mono text-slate-400 w-10 shrink-0">00:00</span>
+      </div>
+
+      <div class="flex items-center justify-between gap-3">
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button type="button" id="prevBtn" aria-label="上一段" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 flex items-center justify-center text-sm font-bold transition">⏮</button>
+          <button type="button" id="playPauseBtn" aria-label="播放或暫停" class="px-4 h-9 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm flex items-center gap-1.5 transition">▶ 播放真人語音</button>
+          <button type="button" id="nextBtn" aria-label="下一段" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 flex items-center justify-center text-sm font-bold transition">⏭</button>
+          <button type="button" id="stopBtn" aria-label="停止" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-rose-600 flex items-center justify-center text-xs font-bold transition">■</button>
+        </div>
+
+        <div class="min-w-0 flex-1">
+          <div class="flex items-center gap-2 text-xs text-slate-400">
+            <span id="playerStatus" class="font-semibold text-emerald-400">🎙️ 真人錄音室語音待命（1x）</span>
+            <span id="playerCounter" class="text-slate-500">1 / 3</span>
+          </div>
+          <div id="nowPlayingText" class="text-xs sm:text-sm text-slate-200 truncate">正在載入節目音軌...</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    let MANIFEST = { episodes: [] };
+    let CURRENT_EPISODE = null;
+    let CURRENT_EP_PATH = '';
+    let TRANSCRIPT_DATA = [];
+    let VOCAB_DATA = [];
+    let GRAMMAR_DATA = [];
+    let PHRASES_DATA = [];
+    let QUIZ_DATA = [];
+    let STUDIO_TRACKS = [];
+
+    let reviewedSet = new Set();
+    let currentTab = 'transcript';
+    let currentPartFilter = 'all';
+    let hideZh = false;
+    let hideEn = false;
+    let currentPhraseCat = 'all';
+    let quizAnswers = {};
+
+    const studioAudio = document.getElementById('studioAudio');
+    let studioMode = 'part1';
+    let studioTrackIdx = 0;
+    let isSeeking = false;
+    let usingSingleTts = false;
+    let playbackToken = 0;
+    let nextTimer = null;
+    let speechRate = 1.0;
+
+    function getStorageKey() {
+      return `mwc_reviewed_${CURRENT_EPISODE ? CURRENT_EPISODE.date : 'default'}`;
+    }
+
+    function loadReviewed() {
+      reviewedSet = new Set();
+      try {
+        const saved = localStorage.getItem(getStorageKey());
+        if (saved) JSON.parse(saved).forEach(id => reviewedSet.add(id));
+      } catch (e) { /* ignore */ }
+    }
+
+    function saveReviewed() {
+      try {
+        localStorage.setItem(getStorageKey(), JSON.stringify(Array.from(reviewedSet)));
+      } catch (e) { /* ignore */ }
+    }
+
+    function updateProgressUI() {
+      const total = TRANSCRIPT_DATA.length;
+      const done = reviewedSet.size;
+      document.getElementById('progressCount').textContent = `${done} / ${total}`;
+      document.getElementById('progressBar').style.width = total ? `${Math.round((done / total) * 100)}%` : '0%';
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-2');
+      }, 2200);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast('已複製到剪貼簿')).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('已複製到剪貼簿'); } catch (e) { showToast('複製失敗'); }
+      document.body.removeChild(ta);
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+    }
+
+    // --- Render Functions ---
+    function renderHeader() {
+      const ep = CURRENT_EPISODE;
+      document.title = `財經起床號 英文直覺腦教室｜${ep.displayDate} ${ep.title}`;
+      document.getElementById('dateBadge').textContent = ep.displayDate;
+      document.getElementById('episodeSubtitle').textContent = ep.subtitle || ep.title;
+      document.getElementById('coachIntroText').textContent = ep.coachIntro || '';
+
+      const yt = document.getElementById('youtubeLink');
+      if (ep.youtubeUrl) {
+        yt.href = ep.youtubeUrl;
+        yt.classList.remove('hidden');
+      } else {
+        yt.classList.add('hidden');
+      }
+
+      const colorMap = {
+        emerald: 'text-emerald-400',
+        amber: 'text-amber-300',
+        rose: 'text-rose-400',
+        sky: 'text-sky-300'
+      };
+      const snap = ep.snapshot || [];
+      document.getElementById('snapshotGrid').innerHTML = snap.map(s => `
+        <div class="bg-slate-800/80 border border-slate-700/80 rounded-xl px-3.5 py-2.5">
+          <div class="text-[11px] text-slate-400 font-medium">${escapeHtml(s.label)}</div>
+          <div class="text-sm sm:text-base font-bold ${colorMap[s.color] || 'text-white'}">${escapeHtml(s.value)} <span class="text-xs font-normal text-slate-300">${escapeHtml(s.sub || '')}</span></div>
+        </div>
+      `).join('');
+
+      const p1Count = TRANSCRIPT_DATA.filter(x => x.part === 'part1').length;
+      const p2Count = TRANSCRIPT_DATA.filter(x => x.part === 'part2').length;
+      document.getElementById('tabTranscriptBtn').textContent = `完整逐句對照 (${TRANSCRIPT_DATA.length})`;
+      document.getElementById('tabVocabBtn').textContent = `直覺腦單字 (${VOCAB_DATA.length})`;
+      document.getElementById('tabGrammarBtn').textContent = `母語文法思維 (${GRAMMAR_DATA.length})`;
+      document.getElementById('tabPhrasesBtn').textContent = `開會日常即用句 (${PHRASES_DATA.length})`;
+      document.getElementById('tabQuizBtn').textContent = `${QUIZ_DATA.length} 題互動測驗`;
+      document.getElementById('filterAllBtn').textContent = `全部 (${TRANSCRIPT_DATA.length})`;
+      document.getElementById('filterPart1Btn').textContent = `第一段：即時評析 (${p1Count})`;
+      document.getElementById('filterPart2Btn').textContent = `第二段：${ep.guest || '來賓觀點'} (${p2Count})`;
+      document.getElementById('quizTotal').textContent = String(QUIZ_DATA.length);
+    }
+
+    function renderTranscript() {
+      const container = document.getElementById('transcriptList');
+      container.classList.toggle('hide-zh', hideZh);
+      container.classList.toggle('hide-en', hideEn);
+
+      const items = TRANSCRIPT_DATA.filter(item => currentPartFilter === 'all' || item.part === currentPartFilter);
+      container.innerHTML = items.map((item) => {
+        const isReviewed = reviewedSet.has(item.id);
+        const roleBadge = item.role === 'host'
+          ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-sky-100 text-sky-800">${escapeHtml(item.speaker)}</span>`
+          : `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-800">${escapeHtml(item.speaker)}</span>`;
+        const partBadge = item.part === 'part1'
+          ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 text-slate-600">第一段</span>'
+          : '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-amber-100 text-amber-800">第二段</span>';
+
+        return `
+          <article id="card-${escapeHtml(item.id)}" class="sentence-card bg-white border ${isReviewed ? 'border-emerald-300 bg-emerald-50/20' : 'border-slate-200'} rounded-2xl p-4 sm:p-5 transition">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="text-xs font-mono font-bold text-slate-400">#${String(TRANSCRIPT_DATA.indexOf(item) + 1).padStart(2, '0')}</span>
+                ${partBadge}
+                ${roleBadge}
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-100 text-slate-700">${escapeHtml(item.tag)}</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" data-speak-id="${escapeHtml(item.id)}" class="speak-single-btn px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 text-xs font-semibold transition">🔊 單句參考</button>
+                <label class="inline-flex items-center gap-1.5 text-xs font-medium text-slate-600 cursor-pointer select-none">
+                  <input type="checkbox" data-review-id="${escapeHtml(item.id)}" class="review-checkbox rounded border-slate-300 text-emerald-600 focus:ring-emerald-500" ${isReviewed ? 'checked' : ''} />
+                  <span>已複習</span>
+                </label>
+              </div>
+            </div>
+            <p class="en-text text-base sm:text-[17px] font-semibold text-slate-900 leading-relaxed">${escapeHtml(item.en)}</p>
+            <p class="zh-text mt-2 text-sm text-slate-600 leading-relaxed">${escapeHtml(item.zh)}</p>
+            <div class="mt-2.5 pt-2.5 border-t border-slate-100 text-xs text-amber-700 flex items-start gap-1.5">
+              <span class="shrink-0 font-bold">💡 發音與語感：</span>
+              <span>${escapeHtml(item.tip)}</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      container.querySelectorAll('.review-checkbox').forEach(cb => {
+        cb.addEventListener('change', (e) => {
+          const id = e.target.getAttribute('data-review-id');
+          if (e.target.checked) reviewedSet.add(id);
+          else reviewedSet.delete(id);
+          saveReviewed();
+          updateProgressUI();
+          const card = document.getElementById(`card-${id}`);
+          if (card) {
+            card.classList.toggle('border-emerald-300', e.target.checked);
+            card.classList.toggle('bg-emerald-50/20', e.target.checked);
+          }
+        });
+      });
+
+      container.querySelectorAll('.speak-single-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-speak-id');
+          const item = TRANSCRIPT_DATA.find(x => x.id === id);
+          if (item) {
+            playSingleUtterance({
+              id: item.id, text: item.en, label: `${item.speaker}｜${item.tag}`, role: item.role, cardSelector: `#card-${item.id}`
+            });
+          }
+        });
+      });
+    }
+
+    function renderVocab() {
+      const grid = document.getElementById('vocabGrid');
+      grid.innerHTML = VOCAB_DATA.map((v, i) => `
+        <article id="vocab-${i}" class="coach-card bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 flex flex-col justify-between gap-3 transition">
+          <div class="space-y-2">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h3 class="text-lg font-extrabold text-slate-900">${escapeHtml(v.word)}</h3>
+                <div class="text-xs font-mono text-slate-500">${escapeHtml(v.phonetic)} · <span class="font-sans font-semibold text-sky-700">${escapeHtml(v.meaning)}</span></div>
+              </div>
+              <button type="button" data-vocab-idx="${i}" class="vocab-speak-btn shrink-0 px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-semibold transition">🔊 朗讀</button>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs sm:text-sm text-slate-700 leading-relaxed">
+              <span class="font-bold text-slate-900">🧠 直覺畫面：</span>${escapeHtml(v.intuition)}
+            </div>
+          </div>
+          <div class="pt-2 border-t border-slate-100 space-y-1">
+            <p class="text-sm font-semibold text-slate-900">${escapeHtml(v.example)}</p>
+            <p class="text-xs text-slate-500">${escapeHtml(v.exampleZh)}</p>
+          </div>
+        </article>
+      `).join('');
+
+      grid.querySelectorAll('.vocab-speak-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const i = Number(btn.getAttribute('data-vocab-idx'));
+          const v = VOCAB_DATA[i];
+          playSingleUtterance({ id: `vocab-${i}`, text: `${v.word}. ${v.example}`, label: `單字｜${v.word}`, role: 'coach', cardSelector: `#vocab-${i}` });
+        });
+      });
+    }
+
+    function renderGrammar() {
+      const list = document.getElementById('grammarList');
+      list.innerHTML = GRAMMAR_DATA.map((g, i) => `
+        <article id="grammar-${i}" class="coach-card bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 space-y-3 transition">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded-md text-[11px] font-bold bg-indigo-100 text-indigo-800 mb-1">句型 #${i + 1}</span>
+              <h3 class="text-base sm:text-lg font-extrabold text-slate-900">${escapeHtml(g.title)}</h3>
+            </div>
+            <button type="button" data-grammar-idx="${i}" class="grammar-speak-btn shrink-0 px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-semibold transition">🔊 聽例句</button>
+          </div>
+          <p class="text-sm text-slate-700 leading-relaxed">${escapeHtml(g.logic)}</p>
+          <div class="p-3.5 rounded-xl bg-slate-900 text-white space-y-1">
+            <p class="text-sm sm:text-base font-semibold text-sky-300">${escapeHtml(g.example)}</p>
+            <p class="text-xs text-slate-300">${escapeHtml(g.exampleZh)}</p>
+          </div>
+          <p class="text-xs text-amber-800 bg-amber-50 border border-amber-200/70 rounded-xl px-3 py-2">${escapeHtml(g.compare)}</p>
+        </article>
+      `).join('');
+
+      list.querySelectorAll('.grammar-speak-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const i = Number(btn.getAttribute('data-grammar-idx'));
+          const g = GRAMMAR_DATA[i];
+          playSingleUtterance({ id: `grammar-${i}`, text: g.example, label: `文法｜${g.title}`, role: 'coach', cardSelector: `#grammar-${i}` });
+        });
+      });
+    }
+
+    function renderPhraseFilters() {
+      const cats = ['all', ...Array.from(new Set(PHRASES_DATA.map(p => p.cat)))];
+      const box = document.getElementById('phraseFilters');
+      box.innerHTML = cats.map(cat => `
+        <button type="button" data-cat="${escapeHtml(cat)}" class="phrase-cat-btn pill-btn ${currentPhraseCat === cat ? 'active' : 'text-slate-700'} px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-200 transition">
+          ${cat === 'all' ? '全部' : escapeHtml(cat)}
+        </button>
+      `).join('');
+      box.querySelectorAll('.phrase-cat-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentPhraseCat = btn.getAttribute('data-cat');
+          renderPhraseFilters();
+          renderPhrases();
+        });
+      });
+    }
+
+    function renderPhrases() {
+      const list = document.getElementById('phrasesList');
+      const items = PHRASES_DATA.filter(p => currentPhraseCat === 'all' || p.cat === currentPhraseCat);
+      list.innerHTML = items.map((p, idx) => `
+        <article id="phrase-${idx}" class="coach-card bg-white border border-slate-200 rounded-2xl p-4 flex flex-col justify-between gap-3">
+          <div class="space-y-1.5">
+            <span class="inline-block px-2 py-0.5 rounded-md text-[11px] font-bold bg-sky-100 text-sky-800">${escapeHtml(p.cat)}</span>
+            <p class="text-sm sm:text-base font-bold text-slate-900 leading-snug">${escapeHtml(p.en)}</p>
+            <p class="text-xs sm:text-sm text-slate-600">${escapeHtml(p.zh)}</p>
+          </div>
+          <div class="flex items-center gap-2 pt-2 border-t border-slate-100">
+            <button type="button" data-p-en="${escapeHtml(p.en)}" class="phrase-speak-btn px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 text-xs font-semibold transition">🔊 朗讀</button>
+            <button type="button" data-p-copy="${escapeHtml(p.en)}" class="phrase-copy-btn px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">📋 複製</button>
+          </div>
+        </article>
+      `).join('');
+
+      list.querySelectorAll('.phrase-speak-btn').forEach((btn, idx) => {
+        btn.addEventListener('click', () => {
+          const text = btn.getAttribute('data-p-en');
+          playSingleUtterance({ id: `phrase-${idx}`, text, label: '即用句', role: 'host', cardSelector: `#phrase-${idx}` });
+        });
+      });
+      list.querySelectorAll('.phrase-copy-btn').forEach(btn => {
+        btn.addEventListener('click', () => copyText(btn.getAttribute('data-p-copy')));
+      });
+    }
+
+    function renderQuiz() {
+      const list = document.getElementById('quizList');
+      let score = 0;
+      QUIZ_DATA.forEach((q, idx) => { if (quizAnswers[idx] === q.answer) score++; });
+      document.getElementById('quizScore').textContent = String(score);
+
+      list.innerHTML = QUIZ_DATA.map((q, qIdx) => {
+        const picked = quizAnswers[qIdx];
+        const answered = picked !== undefined;
+        return `
+          <article class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-slate-900 text-white">Q${qIdx + 1}</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-sky-100 text-sky-800">${escapeHtml(q.type)}</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-slate-900 leading-relaxed">${escapeHtml(q.q)}</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              ${q.options.map((opt, oIdx) => {
+                let cls = 'border-slate-200 hover:border-sky-400 hover:bg-sky-50 text-slate-800';
+                if (answered) {
+                  if (oIdx === q.answer) cls = 'border-emerald-500 bg-emerald-50 text-emerald-900 font-bold';
+                  else if (oIdx === picked) cls = 'border-rose-400 bg-rose-50 text-rose-900';
+                  else cls = 'border-slate-200 bg-slate-50 text-slate-400';
+                }
+                return `<button type="button" data-q="${qIdx}" data-o="${oIdx}" class="quiz-opt-btn text-left px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm transition ${cls}">${escapeHtml(opt)}</button>`;
+              }).join('')}
+            </div>
+            ${answered ? `
+              <div class="p-3 rounded-xl text-xs sm:text-sm leading-relaxed ${picked === q.answer ? 'bg-emerald-50 text-emerald-900 border border-emerald-200' : 'bg-amber-50 text-amber-950 border border-amber-200'}">
+                <span class="font-bold">${picked === q.answer ? '✅ 答對了！' : '💡 解析：'}</span>${escapeHtml(q.explain)}
+              </div>
+            ` : ''}
+          </article>
+        `;
+      }).join('');
+
+      list.querySelectorAll('.quiz-opt-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const qIdx = Number(btn.getAttribute('data-q'));
+          const oIdx = Number(btn.getAttribute('data-o'));
+          if (quizAnswers[qIdx] !== undefined) return;
+          quizAnswers[qIdx] = oIdx;
+          renderQuiz();
+        });
+      });
+    }
+
+    // --- Studio Audio Streaming Engine ---
+    function formatTime(sec) {
+      if (!Number.isFinite(sec) || sec < 0) return '00:00';
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function applyAudioRate(rate) {
+      speechRate = rate;
+      studioAudio.playbackRate = rate;
+      if ('preservesPitch' in studioAudio) studioAudio.preservesPitch = true;
+      if ('webkitPreservesPitch' in studioAudio) studioAudio.webkitPreservesPitch = true;
+      if ('mozPreservesPitch' in studioAudio) studioAudio.mozPreservesPitch = true;
+    }
+
+    function cancelSpeechHard() {
+      playbackToken++;
+      usingSingleTts = false;
+      if (nextTimer) { clearTimeout(nextTimer); nextTimer = null; }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    }
+
+    function clearHighlights() {
+      document.querySelectorAll('.is-playing').forEach(el => el.classList.remove('is-playing'));
+    }
+
+    function updatePlayerUI() {
+      const playPauseBtn = document.getElementById('playPauseBtn');
+      const statusEl = document.getElementById('playerStatus');
+      const counterEl = document.getElementById('playerCounter');
+      const nowPlayingEl = document.getElementById('nowPlayingText');
+      const durationEl = document.getElementById('durationTimeEl');
+      const track = STUDIO_TRACKS[studioTrackIdx];
+
+      document.querySelectorAll('.mode-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-mode') === studioMode);
+      });
+
+      if (!track) return;
+
+      if (usingSingleTts) {
+        playPauseBtn.textContent = '⏸ 暫停單句';
+        statusEl.textContent = `單句參考發音（${speechRate}x）`;
+        counterEl.textContent = '單句';
+        return;
+      }
+
+      const playing = !studioAudio.paused && !studioAudio.ended;
+      const started = studioAudio.currentTime > 0.1;
+
+      if (playing) {
+        playPauseBtn.textContent = '⏸ 暫停';
+        statusEl.textContent = `${studioMode === 'all' ? '🔁 整集連播中' : '🎙️ 真人播放中'}（${speechRate}x）`;
+      } else if (started) {
+        playPauseBtn.textContent = '▶ 繼續播放';
+        statusEl.textContent = `已暫停（${speechRate}x）`;
+      } else {
+        playPauseBtn.textContent = '▶ 播放真人語音';
+        statusEl.textContent = `🎙️ 真人錄音室語音待命（${speechRate}x）`;
+      }
+
+      counterEl.textContent = `${studioTrackIdx + 1} / ${STUDIO_TRACKS.length}`;
+      nowPlayingEl.textContent = track.title;
+      durationEl.textContent = Number.isFinite(studioAudio.duration) && studioAudio.duration > 0
+        ? formatTime(studioAudio.duration)
+        : track.durationHint;
+    }
+
+    function loadStudioTrack(index, autoplay = true) {
+      if (!STUDIO_TRACKS.length) return;
+      cancelSpeechHard();
+      clearHighlights();
+      studioTrackIdx = Math.max(0, Math.min(STUDIO_TRACKS.length - 1, index));
+      const track = STUDIO_TRACKS[studioTrackIdx];
+
+      if (track.tab && currentTab !== track.tab) switchTab(track.tab);
+      if (track.tab === 'transcript' && track.partFilter) setPartFilter(track.partFilter);
+
+      const sameTrack = studioAudio.getAttribute('data-track-src') === track.src;
+      if (!sameTrack) {
+        studioAudio.pause();
+        studioAudio.src = track.src;
+        studioAudio.setAttribute('data-track-src', track.src);
+        studioAudio.load();
+      } else {
+        try { studioAudio.currentTime = 0; } catch (e) {}
+      }
+
+      document.getElementById('seekBar').value = 0;
+      document.getElementById('currentTimeEl').textContent = '00:00';
+      applyAudioRate(speechRate);
+
+      if (autoplay) {
+        const p = studioAudio.play();
+        if (p && typeof p.catch === 'function') {
+          p.catch(() => showToast('請再點一次播放按鈕以啟動音訊'));
+        }
+      }
+      updatePlayerUI();
+    }
+
+    function startStudioMode(mode) {
+      studioMode = mode;
+      if (mode === 'part1') loadStudioTrack(0, true);
+      else if (mode === 'part2') loadStudioTrack(1, true);
+      else if (mode === 'coach') loadStudioTrack(2, true);
+      else if (mode === 'all') loadStudioTrack(0, true);
+    }
+
+    function stopPlayback() {
+      cancelSpeechHard();
+      studioAudio.pause();
+      try { studioAudio.currentTime = 0; } catch (e) {}
+      document.getElementById('seekBar').value = 0;
+      document.getElementById('currentTimeEl').textContent = '00:00';
+      clearHighlights();
+      updatePlayerUI();
+    }
+
+    function togglePlayPause() {
+      if (usingSingleTts) {
+        cancelSpeechHard();
+        clearHighlights();
+        updatePlayerUI();
+        return;
+      }
+      if (!studioAudio.getAttribute('data-track-src')) {
+        loadStudioTrack(studioTrackIdx, true);
+        return;
+      }
+      if (studioAudio.paused || studioAudio.ended) {
+        cancelSpeechHard();
+        applyAudioRate(speechRate);
+        studioAudio.play().catch(() => showToast('請再點一次播放按鈕'));
+      } else {
+        studioAudio.pause();
+      }
+      updatePlayerUI();
+    }
+
+    function stepTrack(delta) {
+      cancelSpeechHard();
+      if (delta < 0 && studioAudio.currentTime > 3) {
+        studioAudio.currentTime = 0;
+        studioAudio.play().catch(() => {});
+        updatePlayerUI();
+        return;
+      }
+      const nextIdx = (studioTrackIdx + delta + STUDIO_TRACKS.length) % STUDIO_TRACKS.length;
+      if (studioMode !== 'all') studioMode = STUDIO_TRACKS[nextIdx].key;
+      loadStudioTrack(nextIdx, true);
+    }
+
+    function getVoiceForRole(role) {
+      if (!('speechSynthesis' in window)) return null;
+      const voices = window.speechSynthesis.getVoices();
+      const enVoices = voices.filter(v => /^en[-_]US/i.test(v.lang)) || voices.filter(v => /^en/i.test(v.lang));
+      if (!enVoices.length) return null;
+      if (role === 'guest') return enVoices.find(v => /Google US English|David|Alex|Daniel|Male/i.test(v.name)) || enVoices[enVoices.length - 1];
+      return enVoices.find(v => /Samantha|Google US English|Aria|Zira|Female/i.test(v.name)) || enVoices[0];
+    }
+
+    function playSingleUtterance(item) {
+      studioAudio.pause();
+      cancelSpeechHard();
+      clearHighlights();
+      if (!('speechSynthesis' in window)) {
+        showToast('此瀏覽器不支援單句發音，請使用真人音檔');
+        return;
+      }
+      const token = playbackToken;
+      usingSingleTts = true;
+      if (item.cardSelector) {
+        const el = document.querySelector(item.cardSelector);
+        if (el) {
+          el.classList.add('is-playing');
+          if (document.getElementById('autoScrollToggle').checked) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+      document.getElementById('nowPlayingText').textContent = `單句參考｜${item.label}：${item.text}`;
+      updatePlayerUI();
+
+      const utter = new SpeechSynthesisUtterance(item.text);
+      utter.lang = 'en-US';
+      utter.rate = speechRate;
+      utter.pitch = item.role === 'guest' ? 0.94 : 1.03;
+      const v = getVoiceForRole(item.role);
+      if (v) utter.voice = v;
+      utter.onend = utter.onerror = () => {
+        if (token !== playbackToken) return;
+        usingSingleTts = false;
+        clearHighlights();
+        updatePlayerUI();
+      };
+      window.speechSynthesis.speak(utter);
+    }
+
+    function switchTab(tabName) {
+      currentTab = tabName;
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const active = btn.getAttribute('data-tab') === tabName;
+        btn.classList.toggle('active', active);
+        btn.classList.toggle('text-slate-600', !active);
+      });
+      document.querySelectorAll('.tab-panel').forEach(panel => {
+        panel.classList.toggle('hidden', panel.id !== `panel-${tabName}`);
+      });
+    }
+
+    function setPartFilter(part) {
+      currentPartFilter = part;
+      document.querySelectorAll('.part-filter').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-part') === part);
+      });
+      renderTranscript();
+    }
+
+    // --- Episode Loading & History Dropdown ---
+    async function loadEpisodeByDate(dateStr) {
+      const meta = MANIFEST.episodes.find(e => e.date === dateStr) || MANIFEST.episodes[0];
+      if (!meta) return;
+
+      stopPlayback();
+      CURRENT_EP_PATH = meta.path || `episodes/${meta.date}`;
+      const res = await fetch(`${CURRENT_EP_PATH}/data.json?v=${Date.now()}`);
+      if (!res.ok) throw new Error(`無法載入 ${meta.date} 節目資料`);
+      CURRENT_EPISODE = await res.json();
+
+      TRANSCRIPT_DATA = CURRENT_EPISODE.transcript || [];
+      VOCAB_DATA = CURRENT_EPISODE.vocab || [];
+      GRAMMAR_DATA = CURRENT_EPISODE.grammar || [];
+      PHRASES_DATA = CURRENT_EPISODE.phrases || [];
+      QUIZ_DATA = CURRENT_EPISODE.quiz || [];
+
+      const dur = CURRENT_EPISODE.audioDurations || {};
+      STUDIO_TRACKS = [
+        { key: 'part1', title: `${CURRENT_EPISODE.displayDate} 第一段：真人晨間廣播`, shortTitle: '第一段真人廣播', tab: 'transcript', partFilter: 'part1', durationHint: dur.part1 || '02:20', src: `${CURRENT_EP_PATH}/part1.mp3` },
+        { key: 'part2', title: `${CURRENT_EPISODE.displayDate} 第二段：真人雙人對談`, shortTitle: '第二段真人對談', tab: 'transcript', partFilter: 'part2', durationHint: dur.part2 || '02:40', src: `${CURRENT_EP_PATH}/part2.mp3` },
+        { key: 'coach', title: `${CURRENT_EPISODE.displayDate} 老師真人帶讀`, shortTitle: '老師真人帶讀', tab: 'vocab', partFilter: 'all', durationHint: dur.coach || '01:50', src: `${CURRENT_EP_PATH}/coach.mp3` }
+      ];
+
+      currentPartFilter = 'all';
+      currentPhraseCat = 'all';
+      quizAnswers = {};
+      loadReviewed();
+
+      renderHeader();
+      updateProgressUI();
+      renderTranscript();
+      renderVocab();
+      renderGrammar();
+      renderPhraseFilters();
+      renderPhrases();
+      renderQuiz();
+
+      studioMode = 'part1';
+      studioTrackIdx = 0;
+      studioAudio.src = STUDIO_TRACKS[0].src;
+      studioAudio.setAttribute('data-track-src', STUDIO_TRACKS[0].src);
+      studioAudio.load();
+      applyAudioRate(speechRate);
+      updatePlayerUI();
+
+      // Update URL query param cleanly so user can bookmark/share any episode
+      try {
+        const u = new URL(window.location.href);
+        u.searchParams.set('date', meta.date);
+        window.history.replaceState({}, '', u.toString());
+      } catch (e) {}
+    }
+
+    async function initApp() {
+      try {
+        const res = await fetch(`manifest.json?v=${Date.now()}`);
+        if (!res.ok) throw new Error('無法讀取 manifest.json');
+        MANIFEST = await res.json();
+        const select = document.getElementById('episodeSelect');
+        select.innerHTML = (MANIFEST.episodes || []).map((ep, idx) => `
+          <option value="${escapeHtml(ep.date)}">${idx === 0 ? '★ 最新｜' : ''}${escapeHtml(ep.date)} ${escapeHtml(ep.title)}</option>
+        `).join('');
+
+        const params = new URLSearchParams(window.location.search);
+        const reqDate = params.get('date');
+        const initialDate = (reqDate && MANIFEST.episodes.some(e => e.date === reqDate))
+          ? reqDate
+          : (MANIFEST.episodes[0] && MANIFEST.episodes[0].date);
+
+        if (initialDate) {
+          select.value = initialDate;
+          await loadEpisodeByDate(initialDate);
+        }
+      } catch (err) {
+        document.getElementById('episodeSubtitle').textContent = '載入失敗：請確認已將檔案部署至 GitHub Pages 或本機 HTTP 伺服器。';
+        console.error(err);
+      }
+    }
+
+    // --- Event Listeners ---
+    document.getElementById('episodeSelect').addEventListener('change', (e) => {
+      if (e.target.value) {
+        loadEpisodeByDate(e.target.value).then(() => showToast(`已切換至 ${e.target.value} 集數`));
+      }
+    });
+
+    studioAudio.addEventListener('timeupdate', () => {
+      if (isSeeking) return;
+      const dur = studioAudio.duration;
+      const cur = studioAudio.currentTime;
+      document.getElementById('currentTimeEl').textContent = formatTime(cur);
+      if (Number.isFinite(dur) && dur > 0) {
+        document.getElementById('durationTimeEl').textContent = formatTime(dur);
+        document.getElementById('seekBar').value = Math.round((cur / dur) * 1000);
+      }
+    });
+    studioAudio.addEventListener('loadedmetadata', () => {
+      if (Number.isFinite(studioAudio.duration) && studioAudio.duration > 0) {
+        document.getElementById('durationTimeEl').textContent = formatTime(studioAudio.duration);
+      }
+      applyAudioRate(speechRate);
+    });
+    studioAudio.addEventListener('play', updatePlayerUI);
+    studioAudio.addEventListener('pause', updatePlayerUI);
+    studioAudio.addEventListener('error', () => { showToast('音檔載入失敗，請稍候重試'); updatePlayerUI(); });
+    studioAudio.addEventListener('ended', () => {
+      if (studioMode === 'all' && studioTrackIdx < STUDIO_TRACKS.length - 1) {
+        const nextIdx = studioTrackIdx + 1;
+        showToast(`接著播放：${STUDIO_TRACKS[nextIdx].shortTitle}`);
+        loadStudioTrack(nextIdx, true);
+      } else {
+        showToast('本段真人語音已播放完畢！');
+        updatePlayerUI();
+      }
+    });
+
+    const seekBar = document.getElementById('seekBar');
+    seekBar.addEventListener('input', () => {
+      isSeeking = true;
+      if (Number.isFinite(studioAudio.duration) && studioAudio.duration > 0) {
+        document.getElementById('currentTimeEl').textContent = formatTime((Number(seekBar.value) / 1000) * studioAudio.duration);
+      }
+    });
+    seekBar.addEventListener('change', () => {
+      if (Number.isFinite(studioAudio.duration) && studioAudio.duration > 0) {
+        studioAudio.currentTime = (Number(seekBar.value) / 1000) * studioAudio.duration;
+      }
+      isSeeking = false;
+    });
+
+    document.querySelectorAll('.tab-btn').forEach(btn => btn.addEventListener('click', () => switchTab(btn.getAttribute('data-tab'))));
+    document.querySelectorAll('.part-filter').forEach(btn => btn.addEventListener('click', () => setPartFilter(btn.getAttribute('data-part'))));
+    document.getElementById('toggleZhBtn').addEventListener('click', (e) => {
+      hideZh = !hideZh;
+      e.target.classList.toggle('bg-slate-900', hideZh);
+      e.target.classList.toggle('text-white', hideZh);
+      e.target.textContent = hideZh ? '顯示中文' : '隱藏中文（聽讀訓練）';
+      renderTranscript();
+    });
+    document.getElementById('toggleEnBtn').addEventListener('click', (e) => {
+      hideEn = !hideEn;
+      e.target.classList.toggle('bg-slate-900', hideEn);
+      e.target.classList.toggle('text-white', hideEn);
+      e.target.textContent = hideEn ? '顯示英文' : '遮蔽英文（口說回想）';
+      renderTranscript();
+    });
+    document.getElementById('resetProgressBtn').addEventListener('click', () => {
+      reviewedSet.clear();
+      saveReviewed();
+      updateProgressUI();
+      renderTranscript();
+      showToast('已重設本集複習進度');
+    });
+    document.getElementById('resetQuizBtn').addEventListener('click', () => {
+      quizAnswers = {};
+      renderQuiz();
+      showToast('已重設測驗');
+    });
+
+    document.getElementById('heroPlayPart1Btn').addEventListener('click', () => startStudioMode('part1'));
+    document.getElementById('heroPlayPart2Btn').addEventListener('click', () => startStudioMode('part2'));
+    document.getElementById('heroPlayCoachBtn').addEventListener('click', () => startStudioMode('coach'));
+    document.getElementById('heroPlayAllBtn').addEventListener('click', () => startStudioMode('all'));
+    document.getElementById('vocabPlayBtn').addEventListener('click', () => startStudioMode('coach'));
+    document.querySelectorAll('.mode-btn').forEach(btn => btn.addEventListener('click', () => startStudioMode(btn.getAttribute('data-mode'))));
+    document.querySelectorAll('.speed-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const rate = Number(btn.getAttribute('data-speed'));
+        document.querySelectorAll('.speed-btn').forEach(b => b.classList.toggle('active', b === btn));
+        applyAudioRate(rate);
+        updatePlayerUI();
+        showToast(`已切換語速至 ${rate}x`);
+      });
+    });
+    document.getElementById('playPauseBtn').addEventListener('click', togglePlayPause);
+    document.getElementById('prevBtn').addEventListener('click', () => stepTrack(-1));
+    document.getElementById('nextBtn').addEventListener('click', () => stepTrack(1));
+    document.getElementById('stopBtn').addEventListener('click', stopPlayback);
+
+    initApp();
+  </script>
+</body>
+</html>
