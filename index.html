@@ -184,7 +184,7 @@
     <section id="panel-quiz" class="tab-panel hidden space-y-4">
       <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 class="text-xl font-bold text-slate-900">5 題互動測驗（市場觀點 × 文法實戰）</h2>
+          <h2 id="quizHeading" class="text-xl font-bold text-slate-900">7 題全英文互動測驗（節目理解 × 財經文法）</h2>
           <p class="text-sm text-slate-600">點選答案立即批改並顯示白話解析，檢驗今日吸收度！</p>
         </div>
         <div class="flex items-center gap-3">
@@ -375,7 +375,8 @@
       document.getElementById('tabVocabBtn').textContent = `直覺腦單字 (${VOCAB_DATA.length})`;
       document.getElementById('tabGrammarBtn').textContent = `母語文法思維 (${GRAMMAR_DATA.length})`;
       document.getElementById('tabPhrasesBtn').textContent = `開會日常即用句 (${PHRASES_DATA.length})`;
-      document.getElementById('tabQuizBtn').textContent = `${QUIZ_DATA.length} 題互動測驗`;
+      document.getElementById('tabQuizBtn').textContent = `${QUIZ_DATA.length} 題全英文測驗`;
+      const qh = document.getElementById('quizHeading'); if (qh) qh.textContent = `${QUIZ_DATA.length} 題全英文互動測驗（節目理解 × 財經文法）`;
       document.getElementById('filterAllBtn').textContent = `全部 (${TRANSCRIPT_DATA.length})`;
       document.getElementById('filterPart1Btn').textContent = `第一段：即時評析 (${p1Count})`;
       document.getElementById('filterPart2Btn').textContent = `第二段：${ep.guest || '來賓觀點'} (${p2Count})`;
@@ -459,61 +460,89 @@
 
     function renderVocab() {
       const grid = document.getElementById('vocabGrid');
-      grid.innerHTML = VOCAB_DATA.map((v, i) => `
+      grid.innerHTML = VOCAB_DATA.map((v, i) => {
+        const ipa = v.ipa || v.phonetic || '';
+        const zh = v.zh || v.meaning || '';
+        const imagery = v.imagery || v.intuition || '';
+        const pron = v.pron || '';
+        return `
         <article id="vocab-${i}" class="coach-card bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 flex flex-col justify-between gap-3 transition">
           <div class="space-y-2">
             <div class="flex items-start justify-between gap-2">
               <div>
-                <h3 class="text-lg font-extrabold text-slate-900">${escapeHtml(v.word)}</h3>
-                <div class="text-xs font-mono text-slate-500">${escapeHtml(v.phonetic)} · <span class="font-sans font-semibold text-sky-700">${escapeHtml(v.meaning)}</span></div>
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-mono font-bold text-amber-600">#${String(i + 1).padStart(2, '0')}</span>
+                  <h3 class="text-lg font-extrabold text-slate-900">${escapeHtml(v.word)}</h3>
+                </div>
+                <div class="text-xs font-mono text-slate-500 mt-0.5">${escapeHtml(ipa)} ${zh ? `· <span class="font-sans font-bold text-sky-700">${escapeHtml(zh)}</span>` : ''}</div>
               </div>
-              <button type="button" data-vocab-idx="${i}" class="vocab-speak-btn shrink-0 px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-semibold transition">🔊 朗讀</button>
+              <div class="flex items-center gap-1.5 shrink-0">
+                ${Number.isFinite(v.startSec) ? `<span class="text-[11px] font-mono text-slate-400">${formatTime(v.startSec)}</span>` : ''}
+                <button type="button" data-vocab-idx="${i}" class="vocab-speak-btn px-2.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs font-semibold transition">▶ 老師講這字</button>
+              </div>
             </div>
-            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs sm:text-sm text-slate-700 leading-relaxed">
-              <span class="font-bold text-slate-900">🧠 直覺畫面：</span>${escapeHtml(v.intuition)}
-            </div>
+            ${imagery ? `<div class="p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs sm:text-sm text-slate-700 leading-relaxed"><span class="font-bold text-slate-900">🧠 直覺畫面：</span>${escapeHtml(imagery)}</div>` : ''}
+            ${pron ? `<div class="text-xs text-amber-800 bg-amber-50/70 border border-amber-100 rounded-lg px-2.5 py-1.5"><span class="font-bold">🗣️ 發音訣竅：</span>${escapeHtml(pron)}</div>` : ''}
           </div>
           <div class="pt-2 border-t border-slate-100 space-y-1">
             <p class="text-sm font-semibold text-slate-900">${escapeHtml(v.example)}</p>
-            <p class="text-xs text-slate-500">${escapeHtml(v.exampleZh)}</p>
+            ${v.exampleZh ? `<p class="text-xs text-slate-500">${escapeHtml(v.exampleZh)}</p>` : ''}
           </div>
         </article>
-      `).join('');
+      `;
+      }).join('');
 
       grid.querySelectorAll('.vocab-speak-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           const i = Number(btn.getAttribute('data-vocab-idx'));
           const v = VOCAB_DATA[i];
-          playSingleUtterance({ id: `vocab-${i}`, text: `${v.word}. ${v.example}`, label: `單字｜${v.word}`, role: 'coach', cardSelector: `#vocab-${i}` });
+          if (v && Number.isFinite(v.startSec)) {
+            playCoachFromTimestamp(v.startSec, `vocab-${i}`, `單字｜${v.word}`);
+          } else if (v) {
+            playSingleUtterance({ id: `vocab-${i}`, text: `${v.word}. ${v.example}`, label: `單字｜${v.word}`, role: 'coach', cardSelector: `#vocab-${i}` });
+          }
         });
       });
     }
 
     function renderGrammar() {
       const list = document.getElementById('grammarList');
-      list.innerHTML = GRAMMAR_DATA.map((g, i) => `
+      list.innerHTML = GRAMMAR_DATA.map((g, i) => {
+        const formula = g.formula || '';
+        const trap = g.trap || g.compare || '';
+        const nativeTip = g.native || g.logic || '';
+        return `
         <article id="grammar-${i}" class="coach-card bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 space-y-3 transition">
           <div class="flex items-start justify-between gap-2">
             <div>
-              <span class="inline-block px-2 py-0.5 rounded-md text-[11px] font-bold bg-indigo-100 text-indigo-800 mb-1">句型 #${i + 1}</span>
+              <span class="inline-block px-2 py-0.5 rounded-md text-[11px] font-bold bg-indigo-100 text-indigo-800 mb-1">母語句型 #${i + 1}</span>
               <h3 class="text-base sm:text-lg font-extrabold text-slate-900">${escapeHtml(g.title)}</h3>
             </div>
-            <button type="button" data-grammar-idx="${i}" class="grammar-speak-btn shrink-0 px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-semibold transition">🔊 聽例句</button>
+            <div class="flex items-center gap-1.5 shrink-0">
+              ${Number.isFinite(g.startSec) ? `<span class="text-[11px] font-mono text-slate-400">${formatTime(g.startSec)}</span>` : ''}
+              <button type="button" data-grammar-idx="${i}" class="grammar-speak-btn px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-semibold transition">▶ 老師講這句</button>
+            </div>
           </div>
-          <p class="text-sm text-slate-700 leading-relaxed">${escapeHtml(g.logic)}</p>
+          ${formula ? `<div class="px-3 py-2 rounded-xl bg-sky-50 border border-sky-200/70 text-xs sm:text-sm font-mono font-semibold text-sky-900">📐 骨架公式：${escapeHtml(formula)}</div>` : ''}
+          ${nativeTip ? `<p class="text-sm text-slate-700 leading-relaxed"><span class="font-bold text-slate-900">💡 </span>${escapeHtml(nativeTip)}</p>` : ''}
           <div class="p-3.5 rounded-xl bg-slate-900 text-white space-y-1">
             <p class="text-sm sm:text-base font-semibold text-sky-300">${escapeHtml(g.example)}</p>
-            <p class="text-xs text-slate-300">${escapeHtml(g.exampleZh)}</p>
+            ${g.exampleZh ? `<p class="text-xs text-slate-300">${escapeHtml(g.exampleZh)}</p>` : ''}
           </div>
-          <p class="text-xs text-amber-800 bg-amber-50 border border-amber-200/70 rounded-xl px-3 py-2">${escapeHtml(g.compare)}</p>
+          ${trap ? `<p class="text-xs text-rose-800 bg-rose-50 border border-rose-200/70 rounded-xl px-3 py-2"><span class="font-bold">⚠️ 避開陷阱：</span>${escapeHtml(trap)}</p>` : ''}
         </article>
-      `).join('');
+      `;
+      }).join('');
 
       list.querySelectorAll('.grammar-speak-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           const i = Number(btn.getAttribute('data-grammar-idx'));
           const g = GRAMMAR_DATA[i];
-          playSingleUtterance({ id: `grammar-${i}`, text: g.example, label: `文法｜${g.title}`, role: 'coach', cardSelector: `#grammar-${i}` });
+          if (g && Number.isFinite(g.startSec)) {
+            playCoachFromTimestamp(g.startSec, `grammar-${i}`, `文法｜${g.title}`);
+          } else if (g) {
+            playSingleUtterance({ id: `grammar-${i}`, text: g.example, label: `文法｜${g.title}`, role: 'coach', cardSelector: `#grammar-${i}` });
+          }
         });
       });
     }
@@ -916,26 +945,89 @@
       }
     });
 
+    function playCoachFromTimestamp(startSec, domId, labelText) {
+      const track = STUDIO_TRACKS[2];
+      if (!track) return;
+      cancelSpeechHard();
+      studioMode = 'coach';
+      studioTrackIdx = 2;
+      const sameTrack = studioAudio.getAttribute('data-track-src') === track.src;
+
+      const seekAndPlay = () => {
+        try { studioAudio.currentTime = Math.max(0, startSec); } catch (e) {}
+        applyAudioRate(speechRate);
+        lastHighlightedId = null;
+        studioAudio.play().then(() => {
+          syncActiveTranscriptCard(startSec + 0.05);
+          updatePlayerUI();
+        }).catch(() => showToast('請再點一次以啟動音訊'));
+      };
+
+      if (!sameTrack) {
+        studioAudio.pause();
+        studioAudio.src = track.src;
+        studioAudio.setAttribute('data-track-src', track.src);
+        studioAudio.load();
+        studioAudio.addEventListener('loadedmetadata', seekAndPlay, { once: true });
+      } else {
+        seekAndPlay();
+      }
+    }
+
     function syncActiveTranscriptCard(curSec) {
       const track = STUDIO_TRACKS[studioTrackIdx];
-      if (!track || (track.key !== 'part1' && track.key !== 'part2')) return;
-      if (studioAudio.paused || usingSingleTts) return;
+      if (!track || studioAudio.paused || usingSingleTts) return;
 
-      const activeItem = TRANSCRIPT_DATA.find(
-        x => x.part === track.key && Number.isFinite(x.startSec) && Number.isFinite(x.endSec) && curSec >= x.startSec && curSec < x.endSec
-      );
-      if (!activeItem || activeItem.id === lastHighlightedId) return;
+      if (track.key === 'part1' || track.key === 'part2') {
+        const activeItem = TRANSCRIPT_DATA.find(
+          x => x.part === track.key && Number.isFinite(x.startSec) && Number.isFinite(x.endSec) && curSec >= x.startSec && curSec < x.endSec
+        );
+        if (!activeItem || activeItem.id === lastHighlightedId) return;
 
-      lastHighlightedId = activeItem.id;
-      clearHighlights();
-      const card = document.getElementById(`card-${activeItem.id}`);
-      if (card) {
-        card.classList.add('is-playing');
-        if (currentTab === 'transcript' && document.getElementById('autoScrollToggle').checked) {
-          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        lastHighlightedId = activeItem.id;
+        clearHighlights();
+        const card = document.getElementById(`card-${activeItem.id}`);
+        if (card) {
+          card.classList.add('is-playing');
+          if (currentTab === 'transcript' && document.getElementById('autoScrollToggle').checked) {
+            card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        }
+        document.getElementById('nowPlayingText').textContent = `${activeItem.speaker}｜${activeItem.tag}`;
+        return;
+      }
+
+      if (track.key === 'coach') {
+        const vIdx = VOCAB_DATA.findIndex(v => Number.isFinite(v.startSec) && Number.isFinite(v.endSec) && curSec >= v.startSec && curSec < v.endSec);
+        if (vIdx !== -1) {
+          const domId = `vocab-${vIdx}`;
+          if (domId === lastHighlightedId) return;
+          if (currentTab !== 'vocab') switchTab('vocab');
+          clearHighlights();
+          lastHighlightedId = domId;
+          const card = document.getElementById(domId);
+          if (card) {
+            card.classList.add('is-playing');
+            if (document.getElementById('autoScrollToggle').checked) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+          document.getElementById('nowPlayingText').textContent = `老師帶讀單字 #${vIdx + 1}｜${VOCAB_DATA[vIdx].word}`;
+          return;
+        }
+        const gIdx = GRAMMAR_DATA.findIndex(g => Number.isFinite(g.startSec) && Number.isFinite(g.endSec) && curSec >= g.startSec && curSec < g.endSec);
+        if (gIdx !== -1) {
+          const domId = `grammar-${gIdx}`;
+          if (domId === lastHighlightedId) return;
+          if (currentTab !== 'grammar') switchTab('grammar');
+          clearHighlights();
+          lastHighlightedId = domId;
+          const card = document.getElementById(domId);
+          if (card) {
+            card.classList.add('is-playing');
+            if (document.getElementById('autoScrollToggle').checked) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+          document.getElementById('nowPlayingText').textContent = `老師帶讀文法 #${gIdx + 1}｜${GRAMMAR_DATA[gIdx].title}`;
         }
       }
-      document.getElementById('nowPlayingText').textContent = `${activeItem.speaker}｜${activeItem.tag}`;
     }
 
     function playFromCardTimestamp(item) {
