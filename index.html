@@ -116,7 +116,7 @@
       <div class="space-y-1.5">
         <div class="inline-flex items-center gap-2 text-xs font-bold tracking-wide text-emerald-400">
           <span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
-          <span>真人錄音室 Podcast 語音引擎（點擊即播，支援 0.9x / 1x / 1.1x 不變調）</span>
+          <span>真人錄音室 Podcast 語音引擎（音字 100% 同步高亮、預設 0.9x、滑軌支援 0.7x–1.0x 不變調）</span>
         </div>
         <p id="coachIntroText" class="text-sm sm:text-base text-slate-200 leading-relaxed">
           正在載入今日導讀...
@@ -213,10 +213,10 @@
           <button type="button" data-mode="all" class="mode-btn px-2.5 py-1 rounded-lg text-xs font-semibold border border-slate-700 bg-slate-900 hover:bg-slate-800 transition">整集 3 段連播</button>
         </div>
         <div class="flex items-center gap-2">
-          <div class="inline-flex items-center bg-slate-900 border border-slate-700 rounded-lg p-0.5">
-            <button type="button" data-speed="0.9" class="speed-btn px-2 py-0.5 rounded-md text-xs text-slate-300 hover:text-white transition">0.9x</button>
-            <button type="button" data-speed="1" class="speed-btn active px-2 py-0.5 rounded-md text-xs transition">1x</button>
-            <button type="button" data-speed="1.1" class="speed-btn px-2 py-0.5 rounded-md text-xs text-slate-300 hover:text-white transition">1.1x</button>
+          <div class="inline-flex items-center gap-2 bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1">
+            <span class="text-[11px] text-slate-400">語速</span>
+            <input type="range" id="speedSlider" min="0.7" max="1.0" step="0.05" value="0.9" aria-label="語速滑軌 0.7x 至 1.0x" class="studio-seek w-20 sm:w-24" />
+            <span id="speedValueEl" class="text-xs font-mono font-bold text-amber-400 w-10 text-right">0.90x</span>
           </div>
           <label class="hidden sm:inline-flex items-center gap-1.5 text-xs text-slate-400 cursor-pointer select-none">
             <input type="checkbox" id="autoScrollToggle" checked class="rounded border-slate-600 text-sky-500 focus:ring-sky-500" />
@@ -241,7 +241,7 @@
 
         <div class="min-w-0 flex-1">
           <div class="flex items-center gap-2 text-xs text-slate-400">
-            <span id="playerStatus" class="font-semibold text-emerald-400">🎙️ 真人錄音室語音待命（1x）</span>
+            <span id="playerStatus" class="font-semibold text-emerald-400">🎙️ 真人錄音室語音待命（0.90x）</span>
             <span id="playerCounter" class="text-slate-500">1 / 3</span>
           </div>
           <div id="nowPlayingText" class="text-xs sm:text-sm text-slate-200 truncate">正在載入節目音軌...</div>
@@ -276,7 +276,8 @@
     let usingSingleTts = false;
     let playbackToken = 0;
     let nextTimer = null;
-    let speechRate = 1.0;
+    let speechRate = 0.9;
+    let lastHighlightedId = null;
 
     function getStorageKey() {
       return `mwc_reviewed_${CURRENT_EPISODE ? CURRENT_EPISODE.date : 'default'}`;
@@ -406,7 +407,8 @@
                 <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-100 text-slate-700">${escapeHtml(item.tag)}</span>
               </div>
               <div class="flex items-center gap-2">
-                <button type="button" data-speak-id="${escapeHtml(item.id)}" class="speak-single-btn px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 text-xs font-semibold transition">🔊 單句參考</button>
+                ${Number.isFinite(item.startSec) ? `<span class="text-[11px] font-mono text-slate-400">${formatTime(item.startSec)}</span>` : ''}
+                <button type="button" data-speak-id="${escapeHtml(item.id)}" class="speak-single-btn px-2.5 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-700 text-xs font-semibold transition">▶ 從這段聽（真人）</button>
                 <label class="inline-flex items-center gap-1.5 text-xs font-medium text-slate-600 cursor-pointer select-none">
                   <input type="checkbox" data-review-id="${escapeHtml(item.id)}" class="review-checkbox rounded border-slate-300 text-emerald-600 focus:ring-emerald-500" ${isReviewed ? 'checked' : ''} />
                   <span>已複習</span>
@@ -443,9 +445,13 @@
           const id = btn.getAttribute('data-speak-id');
           const item = TRANSCRIPT_DATA.find(x => x.id === id);
           if (item) {
-            playSingleUtterance({
-              id: item.id, text: item.en, label: `${item.speaker}｜${item.tag}`, role: item.role, cardSelector: `#card-${item.id}`
-            });
+            if (Number.isFinite(item.startSec)) {
+              playFromCardTimestamp(item);
+            } else {
+              playSingleUtterance({
+                id: item.id, text: item.en, label: `${item.speaker}｜${item.tag}`, role: item.role, cardSelector: `#card-${item.id}`
+              });
+            }
           }
         });
       });
@@ -628,6 +634,7 @@
     }
 
     function clearHighlights() {
+      lastHighlightedId = null;
       document.querySelectorAll('.is-playing').forEach(el => el.classList.remove('is-playing'));
     }
 
@@ -647,7 +654,7 @@
 
       if (usingSingleTts) {
         playPauseBtn.textContent = '⏸ 暫停單句';
-        statusEl.textContent = `單句參考發音（${speechRate}x）`;
+        statusEl.textContent = `單句參考發音（${speechRate.toFixed(2)}x）`;
         counterEl.textContent = '單句';
         return;
       }
@@ -657,13 +664,13 @@
 
       if (playing) {
         playPauseBtn.textContent = '⏸ 暫停';
-        statusEl.textContent = `${studioMode === 'all' ? '🔁 整集連播中' : '🎙️ 真人播放中'}（${speechRate}x）`;
+        statusEl.textContent = `${studioMode === 'all' ? '🔁 整集連播中' : '🎙️ 真人播放中'}（${speechRate.toFixed(2)}x）`;
       } else if (started) {
         playPauseBtn.textContent = '▶ 繼續播放';
-        statusEl.textContent = `已暫停（${speechRate}x）`;
+        statusEl.textContent = `已暫停（${speechRate.toFixed(2)}x）`;
       } else {
         playPauseBtn.textContent = '▶ 播放真人語音';
-        statusEl.textContent = `🎙️ 真人錄音室語音待命（${speechRate}x）`;
+        statusEl.textContent = `🎙️ 真人錄音室語音待命（${speechRate.toFixed(2)}x）`;
       }
 
       counterEl.textContent = `${studioTrackIdx + 1} / ${STUDIO_TRACKS.length}`;
@@ -909,6 +916,59 @@
       }
     });
 
+    function syncActiveTranscriptCard(curSec) {
+      const track = STUDIO_TRACKS[studioTrackIdx];
+      if (!track || (track.key !== 'part1' && track.key !== 'part2')) return;
+      if (studioAudio.paused || usingSingleTts) return;
+
+      const activeItem = TRANSCRIPT_DATA.find(
+        x => x.part === track.key && Number.isFinite(x.startSec) && Number.isFinite(x.endSec) && curSec >= x.startSec && curSec < x.endSec
+      );
+      if (!activeItem || activeItem.id === lastHighlightedId) return;
+
+      lastHighlightedId = activeItem.id;
+      clearHighlights();
+      const card = document.getElementById(`card-${activeItem.id}`);
+      if (card) {
+        card.classList.add('is-playing');
+        if (currentTab === 'transcript' && document.getElementById('autoScrollToggle').checked) {
+          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+      document.getElementById('nowPlayingText').textContent = `${activeItem.speaker}｜${activeItem.tag}`;
+    }
+
+    function playFromCardTimestamp(item) {
+      const targetIdx = item.part === 'part2' ? 1 : 0;
+      const track = STUDIO_TRACKS[targetIdx];
+      if (!track) return;
+
+      cancelSpeechHard();
+      studioMode = item.part;
+      studioTrackIdx = targetIdx;
+      const sameTrack = studioAudio.getAttribute('data-track-src') === track.src;
+
+      const seekAndPlay = () => {
+        try { studioAudio.currentTime = Math.max(0, item.startSec); } catch (e) {}
+        applyAudioRate(speechRate);
+        lastHighlightedId = null;
+        studioAudio.play().then(() => {
+          syncActiveTranscriptCard(item.startSec + 0.05);
+          updatePlayerUI();
+        }).catch(() => showToast('請再點一次以啟動音訊'));
+      };
+
+      if (!sameTrack) {
+        studioAudio.pause();
+        studioAudio.src = track.src;
+        studioAudio.setAttribute('data-track-src', track.src);
+        studioAudio.load();
+        studioAudio.addEventListener('loadedmetadata', seekAndPlay, { once: true });
+      } else {
+        seekAndPlay();
+      }
+    }
+
     studioAudio.addEventListener('timeupdate', () => {
       if (isSeeking) return;
       const dur = studioAudio.duration;
@@ -918,6 +978,7 @@
         document.getElementById('durationTimeEl').textContent = formatTime(dur);
         document.getElementById('seekBar').value = Math.round((cur / dur) * 1000);
       }
+      syncActiveTranscriptCard(cur);
     });
     studioAudio.addEventListener('loadedmetadata', () => {
       if (Number.isFinite(studioAudio.duration) && studioAudio.duration > 0) {
@@ -988,14 +1049,17 @@
     document.getElementById('heroPlayAllBtn').addEventListener('click', () => startStudioMode('all'));
     document.getElementById('vocabPlayBtn').addEventListener('click', () => startStudioMode('coach'));
     document.querySelectorAll('.mode-btn').forEach(btn => btn.addEventListener('click', () => startStudioMode(btn.getAttribute('data-mode'))));
-    document.querySelectorAll('.speed-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const rate = Number(btn.getAttribute('data-speed'));
-        document.querySelectorAll('.speed-btn').forEach(b => b.classList.toggle('active', b === btn));
-        applyAudioRate(rate);
-        updatePlayerUI();
-        showToast(`已切換語速至 ${rate}x`);
-      });
+    const speedSlider = document.getElementById('speedSlider');
+    const speedValueEl = document.getElementById('speedValueEl');
+    speedSlider.addEventListener('input', () => {
+      const rate = Number(speedSlider.value);
+      speedValueEl.textContent = `${rate.toFixed(2)}x`;
+      applyAudioRate(rate);
+      updatePlayerUI();
+    });
+    speedSlider.addEventListener('change', () => {
+      const rate = Number(speedSlider.value);
+      showToast(`已調整語速至 ${rate.toFixed(2)}x`);
     });
     document.getElementById('playPauseBtn').addEventListener('click', togglePlayPause);
     document.getElementById('prevBtn').addEventListener('click', () => stepTrack(-1));
