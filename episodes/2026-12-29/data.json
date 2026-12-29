@@ -6,7 +6,7 @@
   "host": "陳鳳馨",
   "guest": "期貨分析師 林昌興",
   "youtubeUrl": "https://www.youtube.com/watch?v=QJZyOg_zlPo",
-  "coachIntro": "已升級為完整 50 分鐘節目全覆蓋版（第一段 6 分 49 秒 + 第二段 6 分 19 秒 + 老師帶讀 1 分 53 秒），音檔與逐字稿 100% 逐字對齊，播放時卡片會自動同步高亮捲動，點任意卡片也能直接從該段真人續播。預設語速 0.9x，下方滑軌可微調 0.7x–1.0x。",
+  "coachIntro": "完整 50 分鐘節目全覆蓋版（第一段 6:50 + 第二段 6:19 + 老師完整帶讀 10 單字與 5 文法 5:17），音檔與卡片 100% 同步高亮捲動，預設 0.90x 並支援 0.70x–1.00x 語速滑軌，最後還附上 7 題全英文實戰測驗。",
   "snapshot": [
     {
       "label": "SOX Index 費半翻紅",
@@ -36,7 +36,7 @@
   "audioDurations": {
     "part1": "06:50",
     "part2": "06:19",
-    "coach": "01:53"
+    "coach": "05:17"
   },
   "transcript": [
     {
@@ -491,7 +491,9 @@
       "zh": "定價權",
       "imagery": "畫面：公司敢漲價（pricing）客戶還不得不買單的霸主實力（power）。",
       "pron": "PRY-sing POW-er，重音清晰有力。",
-      "example": "In 2027, AI investing shifts from chasing growth to controlling pricing power."
+      "example": "In 2027, AI investing shifts from chasing growth to controlling pricing power.",
+      "startSec": 0.0,
+      "endSec": 19.94
     },
     {
       "word": "credit default swap (CDS)",
@@ -499,7 +501,9 @@
       "zh": "信用違約交換",
       "imagery": "畫面：幫公司債買的「防倒債保險」，保費基點（bps）越高代表市場越擔心違約。",
       "pron": "de-FAULT swap，平時直接講縮寫 C-D-S 最自然。",
-      "example": "Oracle’s five-year CDS jumped to a record 420 basis points."
+      "example": "Oracle’s five-year CDS jumped to a record 420 basis points.",
+      "startSec": 19.94,
+      "endSec": 38.43
     },
     {
       "word": "trade deficit",
@@ -507,7 +511,9 @@
       "zh": "貿易逆差",
       "imagery": "畫面：買進來的進口貨遠多於賣出去的出口貨，帳面出現大缺口（deficit）。",
       "pron": "DEF-i-sit，重音在第一音節 DEF！別唸錯喔。",
-      "example": "The U.S. trade deficit hit a record $162.7 billion on AI hardware imports."
+      "example": "The U.S. trade deficit hit a record $162.7 billion on AI hardware imports.",
+      "startSec": 38.43,
+      "endSec": 56.54
     },
     {
       "word": "price war",
@@ -515,7 +521,9 @@
       "zh": "價格戰／殺價內捲",
       "imagery": "畫面：廠商互砍價格像打仗（war），最後大家都賺不到毛利。",
       "pron": "兩個單音節直接唸，語氣帶點緊張感。",
-      "example": "Beijing is curbing overcapacity to end destructive price wars in solar and batteries."
+      "example": "Beijing is curbing overcapacity to end destructive price wars in solar and batteries.",
+      "startSec": 56.54,
+      "endSec": 73.64
     },
     {
       "word": "equal-weight",
@@ -523,7 +531,9 @@
       "zh": "等權重（指數／ETF）",
       "imagery": "畫面：把標普 500 切成 500 等份，大象跟小馬權重完全平等（equal），不怕單押科技股。",
       "pron": "EE-kwul wayt，gh 不發音。",
-      "example": "An equal-weight S&P 500 ETF like RSP captures broader AI application winners."
+      "example": "An equal-weight S&P 500 ETF like RSP captures broader AI application winners.",
+      "startSec": 73.64,
+      "endSec": 97.53
     },
     {
       "word": "overcapacity",
@@ -531,7 +541,9 @@
       "zh": "產能過剩",
       "imagery": "畫面：工廠產能（capacity）蓋得太超過（over），多到市場消化不完。",
       "pron": "OH-ver-kuh-PASS-i-tee，重音在 PASS。",
-      "example": "China’s industry ministry is moving to curb overcapacity in lithium batteries."
+      "example": "China’s industry ministry is moving to curb overcapacity in lithium batteries.",
+      "startSec": 97.53,
+      "endSec": 118.22
     },
     {
       "word": "executive discretion",
@@ -539,7 +551,9 @@
       "zh": "行政裁量權",
       "imagery": "畫面：法律雖寫死了，但總統與行政團隊握有決定怎麼執行、何時放寬的彈性空間。",
       "pron": "di-SKRESH-un，重音在中間 SKRESH。",
-      "example": "ASML rallied 4.28% on hopes Trump will use executive discretion to soften chip curbs."
+      "example": "ASML rallied 4.28% on hopes Trump will use executive discretion to soften chip curbs.",
+      "startSec": 118.22,
+      "endSec": 138.38
     },
     {
       "word": "bellwether",
@@ -547,7 +561,9 @@
       "zh": "風向球／產業領頭羊",
       "imagery": "畫面：羊群裡脖子掛著鈴鐺（bell）帶頭走的那隻羊，大家看它就知道方向！",
       "pron": "BEL-weh-ther，注意不是 weather（天氣）但唸法很像。",
-      "example": "Watch CATL as a key bellwether for whether battery leaders can defend gross margins."
+      "example": "Watch CATL as a key bellwether for whether battery leaders can defend gross margins.",
+      "startSec": 138.38,
+      "endSec": 158.49
     },
     {
       "word": "tasks per watt",
@@ -555,7 +571,9 @@
       "zh": "每瓦電力可執行任務數",
       "imagery": "畫面：電力就是算力天花板，每一瓦電能跑出越多 AI 任務（tasks）就越賺！",
       "pron": "watt 唸成 waht，清脆俐落。",
-      "example": "Arm expects tasks per watt to become the most important AI chip metric."
+      "example": "Arm expects tasks per watt to become the most important AI chip metric.",
+      "startSec": 158.49,
+      "endSec": 177.55
     },
     {
       "word": "forced stop-loss",
@@ -563,7 +581,9 @@
       "zh": "被迫停損",
       "imagery": "畫面：跌破風控線或結帳壓力來襲，不想賣也不得不砍倉止血。",
       "pron": "forced 結尾發 t 音，連唸 forced stop-loss。",
-      "example": "Foreign buyers quietly scooped up shares dumped by domestic funds’ forced stop-losses."
+      "example": "Foreign buyers quietly scooped up shares dumped by domestic funds’ forced stop-losses.",
+      "startSec": 177.55,
+      "endSec": 197.52
     }
   ],
   "grammar": [
@@ -572,35 +592,45 @@
       "formula": "[指數] + plunged [跌幅] intraday before paring losses to close down [終場]",
       "trap": "中式直譯：Taiwan stock fell 1,000 points in the middle and became smaller loss at close.",
       "native": "母語直覺：用 before paring losses 一口氣串出「盤中重挫→尾盤收斂」，彭博天天這樣寫！",
-      "example": "The TAIEX plunged 1,000 points intraday before paring losses to close down 169."
+      "example": "The TAIEX plunged 1,000 points intraday before paring losses to close down 169.",
+      "startSec": 198.12,
+      "endSec": 223.61
     },
     {
       "title": "2. neither ... nor ... — 既不簽署也不否決",
       "formula": "[主詞] + will neither + [動作 A] + nor + [動作 B]",
       "trap": "中式直譯：He will not sign it and also he will not veto it.（不夠精練）",
       "native": "母語直覺：neither A nor B 乾淨俐落，瞬間點出川普的政治兩手策略。",
-      "example": "Trump signaled he will neither sign nor veto the chip export bill."
+      "example": "Trump signaled he will neither sign nor veto the chip export bill.",
+      "startSec": 223.61,
+      "endSec": 244.26
     },
     {
       "title": "3. buck the trend — 逆勢走強／一枝獨秀",
       "formula": "[標的] + bucked the trend, rallying [漲幅]",
       "trap": "中式直譯：Only SOX went against the market direction and went up.",
       "native": "母語直覺：buck 是野馬「尥蹶子反抗」，bucked the trend 畫面感超強！",
-      "example": "The SOX Index bucked the trend on Monday, rallying 0.84% as ASML surged."
+      "example": "The SOX Index bucked the trend on Monday, rallying 0.84% as ASML surged.",
+      "startSec": 244.26,
+      "endSec": 269.94
     },
     {
       "title": "4. undercut the business model — 破壞既有商業模式",
       "formula": "[某舉動] + undercuts the + [商業模式 / pricing power]",
       "trap": "中式直譯：Free upgrades destroy the way software companies make money.",
       "native": "母語直覺：undercut 是「從底下抽掉地基」，講價格戰或免費破壞商模最精準！",
-      "example": "BYD’s free AI software upgrades undercut the paid OTA subscription model."
+      "example": "BYD’s free AI software upgrades undercut the paid OTA subscription model.",
+      "startSec": 269.94,
+      "endSec": 289.38
     },
     {
       "title": "5. move from chasing A to controlling B — 從追求成長走向掌握定價權",
       "formula": "The defining shift is moving from + [V-ing A] + to + [V-ing B]",
       "trap": "中式直譯：Before we wanted growth, now we want the right to set prices.",
       "native": "母語直覺：from V-ing to V-ing 對稱結構，寫簡報標題或年終展望直接封神！",
-      "example": "The defining shift for 2027 AI is moving from chasing growth to controlling pricing power."
+      "example": "The defining shift for 2027 AI is moving from chasing growth to controlling pricing power.",
+      "startSec": 289.38,
+      "endSec": 316.63
     }
   ],
   "phrases": [
@@ -657,59 +687,88 @@
   ],
   "quiz": [
     {
-      "q": "1. 週一美股美光（-1.81%）與 SK 海力士（-2.37%）逆勢走弱，主要是因為美國五角大廈做出了哪項決定？",
+      "type": "Episode Comprehension",
+      "q": "1. Why did chip-equipment stocks like ASML (+4.28%) rally even though Congress's strict 2026 Export Control Modernization Act is set to take effect on January 2?",
       "options": [
-        "A. 對韓國晶片全面加徵 50% 關稅",
-        "B. 依聯邦上訴法院判決，將中國記憶體大廠長鑫存儲（CXMT）移出 1260H 軍事企業黑名單",
-        "C. 宣布暫停採購所有 AI 伺服器",
-        "D. 將聯準會利率一次調升 50 bps"
+        "A. Trump vetoed the bill with unanimous Senate support.",
+        "B. Investors bet the Trump administration will use executive discretion to delay or soften enforcement.",
+        "C. The Pentagon removed ASML from its Section 1260H blacklist.",
+        "D. China agreed to lift all rare-earth export restrictions."
       ],
       "answer": 1,
-      "explain": "長鑫存儲於今年 8/18 勝訴後，五角大廈依法將其移出 1260H 黑名單，市場預期美光與 SK 海力士將面臨更多競爭，拖累記憶體族群走弱。"
+      "explain": "正確答案 B。眾院以 331–0、參院全票通過，川普不簽也不否決讓法案 1/2 自動生效，但市場押注白宮會動用行政裁量權（executive discretion）放寬或延後執行，帶動 ASML 逆勢飆漲 4.28%。"
     },
     {
-      "q": "2. 新聞提到甲骨文（420 bps）、SpaceX（300 bps）與軟銀（600 bps）的 5 年期 CDS 雙雙飆升，CDS 的核心功能是？",
+      "type": "Episode Comprehension",
+      "q": "2. According to credit market data discussed in Part 1, what does Oracle's five-year CDS jumping to a record 420 basis points signal?",
       "options": [
-        "A. 衡量股票每日成交量的指標",
-        "B. 類似替公司債買的「防違約保險」（credit default swap），利差越高代表避險成本越高",
-        "C. 半導體極紫外光曝光機的零件代號",
-        "D. 等權重 ETF 的手續費率"
-      ],
-      "answer": 1,
-      "explain": "CDS（credit default swap，信用違約交換）如同公司債的違約保險，成交量突破 90 億美元與利差飆高，反映市場對 AI 科技債資金調度風險的避險需求大增。"
-    },
-    {
-      "q": "3. 林昌興指出昨天港股 AI 軟體與大模型股重挫，除了美元走強抽水外，哪家車廠的新招直接打擊了軟體「定價權（pricing power）」？",
-      "options": [
-        "A. 比亞迪（BYD）宣布新車的 AI 自駕電腦軟體升級全面免費",
-        "B. 特斯拉宣布調漲電動車售價 30%",
-        "C. 寧德時代宣布全面退出電池市場",
-        "D. 亞馬遜宣布關閉所有雲端資料中心"
+        "A. Investors are paying sharply more—$420,000 a year per $10M of bonds—to hedge AI-related corporate debt risk.",
+        "B. Oracle cut its annual dividend by 4.2% to fund data centers.",
+        "C. Five-year U.S. Treasury yields fell 420 basis points overnight.",
+        "D. Oracle's cloud revenue grew 420% year over year."
       ],
       "answer": 0,
-      "explain": "比亞迪將 AI 自駕升級全面免費，直接破壞「硬體賣車＋軟體 OTA 收費」的商業模式（undercut the paid OTA model），引發軟體業價格戰憂慮。"
+      "explain": "正確答案 A。CDS（Credit Default Swap）就像公司債違約保險，420 bps = 4.2%，代表保 1,000 萬美元甲骨文公司債一年要付 42 萬美元保費，反映市場對大型 AI 科技債的避險需求大增。"
     },
     {
-      "q": "4. 想用《彭博》最道地的英文說「台股盤中重挫千點後，尾盤跌幅收斂僅跌 169 點」，下列哪句最精準？",
+      "type": "Episode Comprehension",
+      "q": "3. How does analyst Lin Chang-Hsing characterize the recent chip-flow dynamics behind Taiwan's thin-volume intraday reversal?",
       "options": [
-        "A. The TAIEX fell 1,000 points and later became small minus 169.",
+        "A. Foreign funds panic-sold while retail margin accounts aggressively bought the dip.",
+        "B. Domestic investment trusts were forced into stop-losses, while foreign investors quietly bought for five straight sessions.",
+        "C. The central bank intervened directly to support AI server stocks.",
+        "D. High-dividend ETFs like 00919 suspended all rebalancing until next quarter."
+      ],
+      "answer": 1,
+      "explain": "正確答案 B。林昌興指出台股正出現「籌碼轉換（ownership transfer）」：融資減肥、投信作帳變結帳與被迫停損（forced stop-losses），而外資過去五天買超多於賣超，低檔承接投信與 00919/00929 換股賣壓。"
+    },
+    {
+      "type": "Episode Comprehension",
+      "q": "4. Why did BYD's announcement of free AI autonomous-driving OTA upgrades rattle Hong Kong tech stocks, and what is Lin's 2027 global portfolio strategy?",
+      "options": [
+        "A. It threatens AI software pricing power; favor S&P 500 or equal-weight RSP over chasing SOX Index hardware bounces.",
+        "B. It guarantees higher gross margins for all EV makers; go all-in on SOX Index hardware ETFs.",
+        "C. It forces Beijing to ban all cloud computing; hold only cash and gold.",
+        "D. It proves AI servers will grow faster than AI applications in 2027; overweight PCB and ABF stocks."
+      ],
+      "answer": 0,
+      "explain": "正確答案 A。花大錢搶算力卻免費送自駕 OTA 軟體，直接打擊 AI 軟體的「定價權（pricing power）」。林昌興建議 2027 全球配置把費半（SOX）當短線反彈，核心改選標普 500（00924）或等權重標普 RSP 擁抱廣泛 AI 應用贏家。"
+    },
+    {
+      "type": "Financial Grammar",
+      "q": "5. Choose the most natural Bloomberg/WSJ phrasing to describe a stock index that dropped sharply during the session but recovered most of its loss by the close:",
+      "options": [
+        "A. The TAIEX fell 1,000 points in the middle and became a smaller loss at close.",
         "B. The TAIEX plunged 1,000 points intraday before paring losses to close down 169.",
-        "C. The TAIEX neither fell 1,000 nor closed down 169.",
-        "D. The TAIEX curbed overcapacity to close down 169."
+        "C. The TAIEX dropped 1,000 points in daytime and then shortened its minus to 169.",
+        "D. The TAIEX went down 1,000 points inside the day before reducing down 169."
       ],
       "answer": 1,
-      "explain": "「plunged ... intraday before paring losses to close down ...」是外資財經新聞描述「盤中大跌、尾盤收斂」最標準流暢的句型！"
+      "explain": "正確答案 B。華爾街最道地的寫法是 `plunged [跌幅] intraday before paring losses to close down [終場]`，用 `before + V-ing` 俐落串起盤中急殺到尾盤收斂的轉折。"
     },
     {
-      "q": "5. 放眼 2027 年美股配置，林昌興認為與其追高代表 AI 硬體的費半（SOX Index），不如關注哪種指數／ETF 來全面捕捉跨產業 AI 應用紅利？",
+      "type": "Financial Grammar",
+      "q": "6. Fill in the blanks with the most accurate parallel structure from today's broadcast: \"Trump signaled he will ____ sign ____ veto the chip export bill, allowing it to take effect automatically.\"",
       "options": [
-        "A. 單押記憶體模組個股",
-        "B. 標普 500 或等權重標普 500 ETF（equal-weight S&P 500 / RSP）",
-        "C. 放空所有電力基礎建設股",
-        "D. 只買進 5 年期高利差 CDS"
+        "A. either / nor",
+        "B. neither / or",
+        "C. neither / nor",
+        "D. not / neither"
       ],
-      "answer": 1,
-      "explain": "林昌興認為 2027 年重心從硬體轉向各行各業的 AI 應用與定價權，布局標普 500 或等權重標普（RSP）更能分散單一硬體風險並享受應用普及紅利。"
+      "answer": 2,
+      "explain": "正確答案 C。「既不 A 也不 B」固定搭配 `neither A nor B`，對應今天的 `neither sign nor veto`（既不簽署也不否決）。"
+    },
+    {
+      "type": "Wall Street Usage",
+      "q": "7. Which sentence best uses today's idioms to express that the SOX Index rose against a weak broader market and that AI investing is shifting toward pricing control?",
+      "options": [
+        "A. The SOX Index bucked the trend on Monday, while 2027 AI investing moves from chasing growth to controlling pricing power.",
+        "B. The SOX Index fought the weather on Monday, while 2027 AI investing goes from running growth to catching price right.",
+        "C. The SOX Index broke the line on Monday, while 2027 AI investing changes from following growth to holding price strength.",
+        "D. The SOX Index against the trend on Monday, while 2027 AI investing moves from chase growth to control pricing power."
+      ],
+      "answer": 0,
+      "explain": "正確答案 A。`buck the trend`（逆勢走強）加上 `move from chasing A to controlling B`（from/to 皆接 V-ing 動名詞），是標準的外資研究報告精準句型！"
     }
   ]
 }
