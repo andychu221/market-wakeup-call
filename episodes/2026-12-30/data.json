@@ -1,0 +1,750 @@
+{
+  "date": "2026-12-30",
+  "displayDate": "2026.12.30 週三",
+  "title": "翁偉捷談「台北股市盤前解析：量縮虎克底、2027 監管折價與五大板塊分散」",
+  "subtitle": "第一段：陳鳳馨 金融市場財經新聞即時評析（標普死亡交叉、AI 資安風暴、瑞銀富豪調查）× 第二段：證期雙照分析師 翁偉捷〈台北股市盤前解析與 2027 股債配置〉",
+  "host": "陳鳳馨",
+  "guest": "證期雙照分析師 翁偉捷",
+  "youtubeUrl": "https://www.youtube.com/watch?v=vlgGJ0STjxk",
+  "coachIntro": "完整 50 分鐘節目全覆蓋版（第一段 06:43 + 第二段 05:29 + 老師完整帶讀 10 單字與 5 文法 04:53），音檔與卡片 100% 同步高亮捲動，預設 0.90x 並支援 0.70x–1.00x 語速滑軌，最後附上 7 題全英文實戰測驗。",
+  "snapshot": [
+    {
+      "label": "S&P 500 死亡交叉",
+      "value": "7,393",
+      "sub": "(-0.34% / SOX -1.94%)",
+      "color": "rose"
+    },
+    {
+      "label": "DXY 22 個月新高 / 金價",
+      "value": "106.76",
+      "sub": "/ 黃金 $3,564 (-17% YTD)",
+      "color": "amber"
+    },
+    {
+      "label": "TAIEX 昨日量縮大漲",
+      "value": "38,774",
+      "sub": "(+904 / 量 5,451 億)",
+      "color": "emerald"
+    },
+    {
+      "label": "台指期夜盤 / 關鍵線",
+      "value": "38,709",
+      "sub": "(-370 / 守 36K 破 39.4K)",
+      "color": "sky"
+    }
+  ],
+  "audioDurations": {
+    "part1": "06:43",
+    "part2": "05:29",
+    "coach": "04:53"
+  },
+  "transcript": [
+    {
+      "id": "p1-1",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "今日水氣減少回暖、明跨年夜越晚越冷",
+      "en": "Good morning, everyone, and welcome to Wednesday, December 30. Moisture is finally easing across Taiwan, bringing comfortable midday highs around 25 degrees, with rain chances down to 30% to 40% in the north and just 10% across central and southern Taiwan. Enjoy the sunshine today, though—because tomorrow's New Year's Eve will turn sharply colder as night falls, so bundle up if you're heading out to celebrate.",
+      "zh": "大家早安，今天是 12 月 30 日星期三。全台水氣減少，中午前後舒適偏暖約 25 度，北部降雨機率降至 30%–40%、中南部僅 10%。把握今天陽光，因為明天 12/31 跨年夜氣溫會快速下降且越晚越冷，外出跨年務必多加衣物。",
+      "tip": "生活片語：bundle up（穿暖一點）、as night falls（入夜後）",
+      "startSec": 0.0,
+      "endSec": 33.59
+    },
+    {
+      "id": "p1-2",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "美股四大指數齊跌、費半下挫 1.94%",
+      "en": "Turning to Wall Street, all four major U.S. indexes finished lower on thin year-end volume. The Dow edged down 0.05% to 50,455, the Nasdaq fell 0.62% to 24,936, the S&P 500 slipped 0.34% to 7,393, and the SOX Index dropped 1.94% to 9,634.",
+      "zh": "看到華爾街，年底交投清淡下美股四大指數全數收黑：道瓊微跌 0.05% 收 50,455 點、那斯達克跌 0.62% 收 24,936 點、標普 500 跌 0.34% 收 7,393 點、費半（SOX Index）大跌 1.94% 收 9,634 點。",
+      "tip": "盤面表達：on thin year-end volume（年底量縮交投清淡下）",
+      "startSec": 33.59,
+      "endSec": 48.0
+    },
+    {
+      "id": "p1-3",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "標普 500 出現 50 日線跌破 200 日線死亡交叉",
+      "en": "Pay special attention to a major technical warning on the S&P 500: its 50-day moving average just crossed below its 200-day moving average, triggering a classic death cross. Unless buyers reverse that quickly, technical momentum could face real headwinds.",
+      "zh": "特別留意標普 500 的重要技術警訊：50 日均線正式跌破 200 日均線，出現經典的「死亡交叉（death cross）」。若多頭未能迅速扭轉，後續技術動能恐面臨明顯逆風。",
+      "tip": "技術分析：crossed below（向下跌破）、death cross（死亡交叉）",
+      "startSec": 48.0,
+      "endSec": 72.61
+    },
+    {
+      "id": "p1-4",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "美國商業原油庫存增＋伊朗停火預期壓低油價",
+      "en": "Over in commodities, even with ongoing tanker attacks in the Strait of Hormuz, rising U.S. commercial crude inventories and growing hopes that the Iran conflict could wind down pulled oil lower. WTI crude fell 1.2% to $78.93, while Brent slipped 0.87% to $89.37. Chicago soybeans gained 0.6%.",
+      "zh": "大宗商品方面，雖荷姆茲海峽仍有油輪遇襲，但美國商業原油庫存增加且市場預期伊朗戰事有望落幕，油價續跌（WTI 跌 1.2% 收 78.93 美元、布蘭特跌 0.87% 收 89.37 美元）；芝加哥黃豆小漲 0.6%。",
+      "tip": "能源詞彙：commercial crude inventories（商業原油庫存）、wind down（逐步收尾）",
+      "startSec": 72.61,
+      "endSec": 91.4
+    },
+    {
+      "id": "p1-5",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "美元指數創 22 個月新高壓垮黃金失守 3,600",
+      "en": "Precious metals also slid as the U.S. Dollar Index climbed 0.36% to 106.76—a 22-month high—fueled by expectations of more Federal Reserve rate hikes next year. Gold dropped 1.08% to $3,564, breaking below the $3,600 mark, while silver fell 1% and copper dipped 0.33%. In Europe, trading was quiet, with London's FTSE up 0.07%, France's CAC down 0.06%, and Germany's DAX up 0.15%.",
+      "zh": "市場預期聯準會明年續升息，推升美元指數漲 0.36% 至 106.76 創 22 個月新高，壓抑貴金屬全線走弱：黃金跌 1.08% 失守 3,600 美元大關收 3,564 美元、白銀跌 1%、銅跌 0.33%；歐股交投清淡平盤小震盪。",
+      "tip": "匯金表達：breaking below the $3,600 mark（跌破 3,600 美元整數關卡）",
+      "startSec": 91.4,
+      "endSec": 120.06
+    },
+    {
+      "id": "p1-6",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "Alphabet 證實聖誕節遭駭，兩款 AI 模型程式碼外洩",
+      "en": "Now let's look at a wave of major AI security headlines hitting markets this morning. First, Google's parent Alphabet confirmed that hackers breached a cloud testing environment over Christmas Eve and Christmas Day, stealing source code for two AI models. Alphabet stressed that access has been revoked, with no signs of tampered code or stolen user data, yet it underscores rising cybersecurity risks around frontier AI.",
+      "zh": "早報頭條聚焦一連串 AI 資安風暴。首先，Alphabet 證實 12/24–25 聖誕假期雲端測試環境遭駭，旗下兩款 AI 模型（Gemini 4 與 Carbon）程式碼遭竊；公司強調已封鎖存取且無用戶資料外洩或竄改跡象，但凸顯前沿 AI 資安隱憂。",
+      "tip": "資安詞彙：breached a cloud testing environment（入侵雲端測試環境）、revoked（撤銷權限）",
+      "startSec": 120.66,
+      "endSec": 145.13
+    },
+    {
+      "id": "p1-7",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "美國四州檢察官聯合提告 OpenAI、Anthropic 與 Meta",
+      "en": "Second, attorneys general from four U.S. states—Rhode Island, Kentucky, New Hampshire, and New Mexico—filed a joint public-nuisance lawsuit against OpenAI, Anthropic, and Meta. Citing current and former AI safety researchers, the states are asking a court for an injunction blocking all three firms from developing or releasing more advanced models until independent safety audits clear them.",
+      "zh": "第二，羅德島、肯塔基、新罕布夏與新墨西哥四州檢察官聯手控告 OpenAI、Anthropic 與 Meta 違反公共妨害法，引述現離職安全研究員指控三巨頭未投入足夠資安資源，請求法院頒布禁制令，在獨立安全審查通過前禁止開發或發布更先進模型。",
+      "tip": "法律財經：attorneys general（州檢察長）、injunction（禁制令）",
+      "startSec": 145.13,
+      "endSec": 168.8
+    },
+    {
+      "id": "p1-8",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "Anthropic 桌面版 Claude 爆「間諜門」掃描爭議",
+      "en": "Third, Anthropic's desktop Claude app ran into a privacy storm after reverse-engineering revealed an undisclosed device-scanning module that collected hardware IDs, antivirus status, proxy settings, and even keystroke and mouse counts without user consent. Anthropic said it was for anti-fraud testing and removed the module 33 hours after disclosure.",
+      "zh": "第三，Anthropic 桌面版 Claude 爆出隱私風暴：逆向工程發現內建未揭露且無法關閉的設備掃描模組（Arbfinch），暗中收集硬體識別碼、防毒狀態、代理設定及鍵盤滑鼠操作次數；公司稱係反詐欺測試，於曝光 33 小時後移除。",
+      "tip": "科技詞彙：reverse-engineering（逆向工程）、without user consent（未經用戶同意）",
+      "startSec": 168.8,
+      "endSec": 190.84
+    },
+    {
+      "id": "p1-9",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "民主黨國會傳喚五大科技 CEO 於 2/9 出席 AI 安全聽證會",
+      "en": "On the political front, incoming Democratic congressional leaders summoned the CEOs of SpaceX, OpenAI, Meta, Alphabet, and Anthropic to testify on AI safety on February 9, signaling much tougher regulatory scrutiny ahead compared with the Trump White House.",
+      "zh": "政治面上，即將掌權的美國民主黨國會已敲定明年 2 月 9 日舉行 AI 安全聽證會，傳喚馬斯克、奧特曼、祖克柏、皮查伊與阿莫代五大執行長作證，顯示國會對 AI 業者的監管力道將遠比川普白宮更嚴格。",
+      "tip": "政經慣用：regulatory scrutiny（監管審查力道）",
+      "startSec": 190.84,
+      "endSec": 206.7
+    },
+    {
+      "id": "p1-10",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "金價今年大跌 17% 創 13 年最差表現",
+      "en": "Meanwhile, gold is wrapping up its worst year in 13 years—down 17% year to date and snapping a three-year winning streak. Why? Markets increasingly treat gold as a liquid cash source to sell first during shocks rather than a safe haven, while high interest rates keep pressure on non-yielding assets.",
+      "zh": "黃金今年大跌 17%，創 13 年來最差年度表現、終止 2023–2025 連三年漲勢。主因市場越來越把黃金當「提款機（流動性資產）」遇震盪先變現，加上高利率環境持續壓抑無息資產。",
+      "tip": "市場用語：snapping a three-year winning streak（終止連三年漲勢）、non-yielding assets（無息資產）",
+      "startSec": 206.7,
+      "endSec": 225.07
+    },
+    {
+      "id": "p1-11",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "華爾街對 2027 聯準會升息路徑分歧：貝萊德最鷹、花旗估先升後降",
+      "en": "Looking into 2027, Wall Street agrees the Federal Reserve will hike rates again, but disagrees sharply on the path: BlackRock is the most hawkish, projecting three straight 25-basis-point hikes early next year; UBS expects hikes in January and March; Goldman Sachs sees two hikes followed by a November cut; and Citigroup forecasts just one hike before three consecutive cuts.",
+      "zh": "展望 2027 利率，華爾街一致認為聯準會將再升息但路徑分歧：貝萊德最鷹（年初連升三碼 75 bps）、瑞銀估 1 月與 3 月各升一碼、高盛估升兩碼後 11 月轉降息、花旗則估僅升一碼後連降三碼。",
+      "tip": "央行詞彙：most hawkish（最鷹派）、25-basis-point hikes（升息一碼）",
+      "startSec": 225.07,
+      "endSec": 248.47
+    },
+    {
+      "id": "p1-12",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "瑞銀 111 位億萬富豪調查：加碼歐美股、大砍私募信貸",
+      "en": "Next, UBS released its annual survey of 111 billionaires for 2027. 54% plan to add developed-market equities, 44% favor emerging-market stocks, 41% are adding infrastructure, and 39% each are adding gold and hedge funds. The big standout on the downside? Private credit—fewer than 20% plan to add, while 34% plan to cut exposure, the steepest pullback of any asset class. That could tighten funding for smaller neoclouds that rely heavily on private credit.",
+      "zh": "瑞銀公布 111 位十億美元富豪調查：2027 年 54% 加碼已開發股市、44% 新興市場、41% 基建、黃金與避險基金各 39%；唯獨「私募信貸（private credit）」減碼比例高達 34% 居冠，恐衝擊仰賴私募信貸融資的新創雲端公司。",
+      "tip": "資產配置：cut exposure（減碼部位）、steepest pullback（最大幅度撤出）",
+      "startSec": 249.07,
+      "endSec": 282.2
+    },
+    {
+      "id": "p1-13",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "富豪 5 年看北美與大中華、長期 75% 押注登月科技",
+      "en": "Over a five-year horizon, 67% of billionaires are bullish on North America, 51% on Asia-Pacific, and 43% on Greater China including Taiwan. Beyond five years, 75% are betting on moonshot themes like space, AI robotics, and human longevity biotech.",
+      "zh": "拉長至五年，67% 富豪看好北美、51% 亞太、43% 看好含台灣在內的大中華；五年以上則有 75% 看好太空、AI 機器人與延長人類壽命生技等「登月型」前沿題材。",
+      "tip": "前沿投資詞：moonshot themes（登月型突破題材）、longevity biotech（長壽生技）",
+      "startSec": 282.2,
+      "endSec": 300.4
+    },
+    {
+      "id": "p1-14",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "亞馬遜 800 億美元信貸額度遭放空機構質疑與輝達循環融資",
+      "en": "In corporate finance, Amazon secured an $80 billion five-year credit facility starting in January that it can draw on through 2028. However, a short-seller report alleged the financing traces back to NVIDIA, reigniting concerns over circular financing across the AI ecosystem.",
+      "zh": "企業融資面，亞馬遜明年 1 月起取得總額 800 億美元、至 2028 年可隨時動用的 5 年期信貸額度；但放空機構質疑資金來源指向輝達，再度引爆市場對 AI 生態圈「循環融資（circular financing）」的擔憂。",
+      "tip": "公司理財：credit facility（授信／信貸額度）、circular financing（循環融資）",
+      "startSec": 300.4,
+      "endSec": 317.87
+    },
+    {
+      "id": "p1-15",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "上海公布新版 AI 藍圖：8,500 億人民幣產值、兩萬台人形機器人",
+      "en": "Over in China, Shanghai unveiled an ambitious new AI roadmap targeting 850 billion yuan in AI industry output, 85% AI agent adoption across key sectors, over 20,000 deployed humanoid robots, 3,000 startups, and more than 10 million smart edge devices.",
+      "zh": "上海市公布新版 AI 發展方案，目標總產值達 8,500 億人民幣，重點領域 AI 代理普及率 85%，投入逾 2 萬台具身智慧人形機器人、培育 3,000 家新創與千萬台智慧終端裝置。",
+      "tip": "科技政策：unveiled an ambitious roadmap（揭曉雄心勃勃的藍圖）",
+      "startSec": 317.87,
+      "endSec": 343.28
+    },
+    {
+      "id": "p1-16",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "五角大廈正式將長鑫存儲除名，美光再跌 4.54%、海力士跌 3.42%",
+      "en": "Meanwhile, the Pentagon officially delisted China's CXMT from its Section 1260H blacklist following the federal court ruling. Because that list would have barred third-party procurement starting in 2027, investors are now asking whether Apple could eventually source memory from CXMT—sending memory stocks lower for a second straight day, with Micron down 4.54% and SK Hynix off 3.42%.",
+      "zh": "五角大廈依聯邦法院裁決正式將長鑫存儲除名；因 1260H 原將於 2027 年禁止第三方採購，市場熱議蘋果是否可能採購長鑫記憶體，拖累記憶體股連兩日重挫（美光 -4.54%、SK 海力士 -3.42%）。",
+      "tip": "供應鏈詞彙：third-party procurement（第三方採購）、source memory from（向…採購記憶體）",
+      "startSec": 343.28,
+      "endSec": 372.61
+    },
+    {
+      "id": "p1-17",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "台股昨大漲 904 點連三日量縮、夜盤回吐 370 點、中研院估明年 GDP 7.16%",
+      "en": "Finally, Asian equities closed higher yesterday: Shanghai rose 0.25%, Shenzhen gained 0.42%, and Hong Kong's Hang Seng added 0.5%. In Taipei, the TAIEX opened higher and surged 904 points, or 2.39%, to 38,774 on thin turnover of NT$545.1 billion—a third straight day below NT$600 billion—while OTC jumped 4.14%. Overnight, Taiwan index futures pulled back 370 points to 38,709, and Academia Sinica forecast a strong 7.16% GDP growth rate for Taiwan next year.",
+      "zh": "昨日亞股齊揚（上證 +0.25%、深證 +0.42%、恆生 +0.5%）。台股開高走高大漲 904 點（+2.39%）收 38,774 點，量縮 5,451 億連三日低於 6,000 億，OTC 勁揚 4.14%；夜盤隨美股拉回 370 點收 38,709 點；中研院最新預估台灣明年 GDP 成長率達 7.16%。",
+      "tip": "盤面句型：opened higher and surged（開高走高大漲）、pulled back（拉回修正）",
+      "startSec": 372.61,
+      "endSec": 403.17
+    },
+    {
+      "id": "p2-1",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "封關倒數兩天：台股大漲 904 點量縮、夜盤回檔 370 點怎麼看？",
+      "en": "Welcome back! Joining us is securities and futures analyst Weng Wei-Chieh. Yesterday the TAIEX rallied 904 points to 38,774 on thin turnover of NT$545 billion, while OTC jumped over 4%—then night futures slipped 370 points after Wall Street fell again. With just two trading days left before New Year's, how do you read Taipei's setup heading into 2027?",
+      "zh": "歡迎回來！邀請到證期雙照分析師翁偉捷。台股昨天量縮 5,451 億大漲 904 點、OTC 漲逾 4%，凌晨隨美股連跌夜盤回吐 370 點；距離跨年只剩兩個交易日，進入 2027 年的台股格局怎麼看？",
+      "tip": "開場慣用：heading into 2027（邁向 2027 年之際）",
+      "startSec": 0.0,
+      "endSec": 28.45
+    },
+    {
+      "id": "p2-2",
+      "part": "part2",
+      "speaker": "來賓 翁偉捷",
+      "role": "guest",
+      "tag": "年底量縮是常態，以時間換空間消化 38K–46K 層層套牢",
+      "en": "Happy New Year, everyone! Right now Taipei is in a classic low-volume consolidation. Thin volume in late December and ahead of Lunar New Year is completely normal over the past 10 to 15 years. Without volume, though, you can't expect prices to punch straight through heavy overhead resistance at 38,000, 42,000, or 46,000—each level is roughly 2,000 points apart. It's much healthier to digest that trapped supply with time rather than forcing a breakout.",
+      "zh": "大家新年快樂！台股目前就是量縮震盪整理，近 10–15 年第四季底與農曆年前量縮都是常態。沒量就別強求一次衝破 38K、42K、46K 每關相距 2,000 點的沉重賣壓，進入明年「以時間換取空間」消化套牢賣壓反而是較健康的走法。",
+      "tip": "技術行話：low-volume consolidation（量縮整理）、digest trapped supply with time（以時間消化套牢賣壓）",
+      "startSec": 28.45,
+      "endSec": 55.86
+    },
+    {
+      "id": "p2-3",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "11 月 6 日反彈以來還不能算打底成功嗎？",
+      "en": "So you wouldn't call the rebound since November 6 a confirmed bottom yet?",
+      "zh": "所以 11 月 6 日見低點反彈至今，你還不認為這是確認打底成功？",
+      "tip": "簡短追問：a confirmed bottom（確認成形的底部）",
+      "startSec": 55.86,
+      "endSec": 60.17
+    },
+    {
+      "id": "p2-4",
+      "part": "part2",
+      "speaker": "來賓 翁偉捷",
+      "role": "guest",
+      "tag": "「虎克船長單腳底」：站穩 39,400 才算雙腳，週線 36,000 絕不能破",
+      "en": "Not yet! To confirm a real double bottom, we need to break the bearish pattern by clearing prior swing highs—first the July 30 M-top neckline around 39,400, and ideally 40,000 to 42,000. Right now I joke that it looks like a Captain Hook bottom—only one leg up to the knee! Even more importantly, zoom out to the weekly chart: Taipei is forming a broad head-and-shoulders right shoulder. That makes 36,000—and the December low near 34,847—a must-hold floor. If 36,000 breaks cleanly, a major weekly top gets confirmed.",
+      "zh": "還沒！要確認雙腳底必須打破空方慣性、站穩 7/30 M 頭頸線 39,400（最好 40,000–42,000）；現在就像「虎克船長只有一隻腳」還不穩。更關鍵的是週線正走頭肩頂右肩，36,000（及 12 月低點 34,847）是必守防線，跌破就會確立大型頭部！",
+      "tip": "圖表術語：double bottom（雙腳底）、head-and-shoulders（頭肩頂）、must-hold floor（必守防線）",
+      "startSec": 60.17,
+      "endSec": 96.76
+    },
+    {
+      "id": "p2-5",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "跨完年後打破量縮僵局需要哪幾個條件？",
+      "en": "What will it take after New Year's to break out of this stalemate?",
+      "zh": "跨完年後如果要打破這種量縮磨人的僵局，需要哪些關鍵條件？",
+      "tip": "道地問句：break out of this stalemate（打破僵局）",
+      "startSec": 96.76,
+      "endSec": 99.98
+    },
+    {
+      "id": "p2-6",
+      "part": "part2",
+      "speaker": "來賓 翁偉捷",
+      "role": "guest",
+      "tag": "外資歸隊補量、新台幣守住 33.2、電子金融雙主軸缺一不可",
+      "en": "Three things: first, foreign investors returning with real volume; second, the Taiwan dollar holding firmer than 33.2 per U.S. dollar so we know capital isn't fleeing; and third, financials stepping up alongside tech. Lately financials have barely matched the broader index—pressured by rising funding costs squeezing net interest margins, rich price-to-book valuations, and mounting cybersecurity worries.",
+      "zh": "三件事：一、外資歸隊連續回補放大成交量；二、新台幣不能貶破 33.2（前低 33.19）確認資金未外流；三、電子金融雙主軸並進。但近期金融股明顯偏弱，受利率創 17 年高壓縮利差、股價淨值比偏高與資安疑慮三重夾擊。",
+      "tip": "基本面句型：squeezing net interest margins（壓縮淨利差）、rich price-to-book valuations（股價淨值比偏高）",
+      "startSec": 99.98,
+      "endSec": 127.37
+    },
+    {
+      "id": "p2-7",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "美國前十大銀行八家落入熊市：反映 AI 時代資安威脅",
+      "en": "Let me clarify one point on financials: banks' current earnings are still solid, yet eight of the top ten U.S. banks have fallen into a bear market! That's because investors fear banks will be the first major target of AI-era cyberattacks, forcing huge cybersecurity spending with no guarantee of full protection.",
+      "zh": "補充說明金融股：銀行目前獲利依然亮眼，但美國前十大銀行竟有八家股價跌入熊市！主因市場擔心銀行首當其衝成為 AI 時代駭客攻擊目標，被迫大幅加碼資安支出卻未必防得住。",
+      "tip": "市場觀察：fallen into a bear market（落入熊市）、cyberattacks（網路攻擊）",
+      "startSec": 127.97,
+      "endSec": 144.51
+    },
+    {
+      "id": "p2-8",
+      "part": "part2",
+      "speaker": "來賓 翁偉捷",
+      "role": "guest",
+      "tag": "2027 科技股詭異現象：EPS 雙位數成長，前瞻本益比卻遭「監管折價」壓抑",
+      "en": "Exactly—that's the forward threat markets are pricing in. And now look at tech for 2027: we're seeing a fascinating paradox. Wall Street still forecasts solid double-digit EPS growth for AI and tech, yet forward price-to-earnings multiples refuse to expand. Why? Because of regulatory and political valuation discounts! With the strict chip export bill taking effect after New Year's and an incoming Democratic Congress scrutinizing AI safety and data-center rules, tech earnings can keep growing while stock prices struggle to beat 2026 highs.",
+      "zh": "沒錯，市場正在提前定價未來威脅。2027 科技股出現詭異悖論：華爾街仍估 AI 與科技股 EPS 雙位數成長，但「前瞻本益比（forward P/E）」卻漲不動，主因晶片法案上路與民主黨強化監管帶來「監管與政治折價」，獲利成長但股價未必過今年高點。",
+      "tip": "估值核心詞：forward price-to-earnings multiples（前瞻本益比）、regulatory valuation discounts（監管折價）",
+      "startSec": 144.51,
+      "endSec": 176.65
+    },
+    {
+      "id": "p2-9",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "不過華爾街對明年標普 500 目標價多數仍偏樂觀？",
+      "en": "Yet most Wall Street houses still have fairly upbeat S&P 500 targets for next year, don't they?",
+      "zh": "不過多數華爾街投行對明年標普 500 的目標價看起來還是偏樂觀，對吧？",
+      "tip": "口語自然：fairly upbeat targets（相當樂觀的目標價）",
+      "startSec": 176.65,
+      "endSec": 182.64
+    },
+    {
+      "id": "p2-10",
+      "part": "part2",
+      "speaker": "來賓 翁偉捷",
+      "role": "guest",
+      "tag": "標普目標多看 7,800–9,000，但敘事轉向「大規模變現」",
+      "en": "They do—most sit around 7,800 to 8,000-plus, with Deutsche Bank way up at 9,000, while Bank of America's Michael Hartnett is cautious at 6,666 and one extreme economist sees 5,500. But notice the shift inside that bullish narrative: 2027 is no longer about valuation expansion—it's about proving large-scale AI monetization.",
+      "zh": "沒錯，多數落在 7,800–8,000 以上，德銀最樂觀看 9,000，僅美銀 Hartnett 保守看 6,666、極端經濟學家看 5,500。但關鍵在於多頭敘事已從「估值擴張」轉為檢驗「能否大規模變現（monetization）」。",
+      "tip": "年度轉折句：no longer about A — it's about B（不再是關於 A，而是關於 B）",
+      "startSec": 182.64,
+      "endSec": 202.07
+    },
+    {
+      "id": "p2-11",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "除了 AI 變現，資安與美國電網升級也是重點？",
+      "en": "And beyond AI software monetization, you're also watching cybersecurity and U.S. power grids closely?",
+      "zh": "除了 AI 軟體變現之外，你也非常關注資安與美國電網設備汰換？",
+      "tip": "銜接問句：beyond A, you're also watching B closely",
+      "startSec": 202.07,
+      "endSec": 211.26
+    },
+    {
+      "id": "p2-12",
+      "part": "part2",
+      "speaker": "來賓 翁偉捷",
+      "role": "guest",
+      "tag": "美國老舊輸配電網耗損嚴重，重電商機大但留意供應鏈缺料瓶頸",
+      "en": "Yes! Aging U.S. transmission lines lose huge amounts of electricity during delivery, and peak winter demand could expose that bottleneck fast. Replacing grid equipment and building dedicated power for data centers is a massive opportunity—just watch out for supply-chain bottlenecks in heavy electrical gear that could delay project timelines.",
+      "zh": "對！美國老舊輸配電網在傳輸過程耗損嚴重，冬季用電旺季恐讓缺電問題全面浮現。汰換電網與資料中心自帶電網商機龐大，但要留意重電供應鏈本身產能吃緊、交期遞延的風險。",
+      "tip": "基建詞彙：aging transmission lines（老舊輸電線路）、supply-chain bottlenecks（供應鏈瓶頸）",
+      "startSec": 211.26,
+      "endSec": 228.81
+    },
+    {
+      "id": "p2-13",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "科技股受監管折價壓抑，華爾街明年股票部位怎麼配？",
+      "en": "So if tech multiples are capped by regulatory discounts, how are Wall Street investment banks actually positioning equity portfolios for 2027?",
+      "zh": "既然科技股估值受監管折價壓抑，華爾街投行 2027 年的股票投資組合實際上是怎麼配置的？",
+      "tip": "投資詞彙：multiples are capped by（估值上限被…壓住）",
+      "startSec": 229.41,
+      "endSec": 238.27
+    },
+    {
+      "id": "p2-14",
+      "part": "part2",
+      "speaker": "來賓 翁偉捷",
+      "role": "guest",
+      "tag": "調降科技權重，平均分散五大板塊（科技/醫療/工業/金融/能源各 20%）",
+      "en": "They're trimming their tech overweight from 2026 and spreading equity exposure evenly across five sectors—roughly 20% each in tech, healthcare, industrials, financials, and energy. Instead of going all-in on tech, diversification is the name of the game.",
+      "zh": "他們普遍下修 2026 年過高的科技股比重，把股票部位平均分散到五大板塊：科技、醫療、工業、金融、能源各約 20%。不再單押科技，全面分散才是明年主軸。",
+      "tip": "配置慣用：trimming their tech overweight（調降科技超配）、diversification is the name of the game（分散配置是致勝關鍵）",
+      "startSec": 238.27,
+      "endSec": 253.47
+    },
+    {
+      "id": "p2-15",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "2027 年 1 至 4 月的總經與政治壓力測試有多密集？",
+      "en": "And what about the macro calendar? You flagged the first four months of 2027 as a major stress test for financial markets.",
+      "zh": "那總經行事曆呢？你特別點出 2027 年前四個月將是金融市場的密集壓力測試。",
+      "tip": "總經詞彙：macro calendar（總經行事曆）、stress test（壓力測試）",
+      "startSec": 253.47,
+      "endSec": 263.48
+    },
+    {
+      "id": "p2-16",
+      "part": "part2",
+      "speaker": "來賓 翁偉捷",
+      "role": "guest",
+      "tag": "1 月關稅聽證＋1/27 升息、3/19 債務上限關門危機、4 月法國大選",
+      "en": "Right—look at how packed January through April is. In January, we get Democratic tariff hearings, the chip bill taking effect, and the January 27 Fed meeting where markets expect a rate hike. Most forecasts expect hikes to wrap up by spring and cuts to start in the second half—though personally I doubt the Fed cuts next year. Then in March, we hit the U.S. debt-ceiling X-date around March 19, risking a government shutdown deadlock that could drag on until August or even October, alongside another Fed meeting. And in April, France's presidential election brings Eurozone fiscal worries right back to the surface, plus yet another Fed meeting.",
+      "zh": "1 到 4 月考驗超密集：1 月有民主黨關稅聽證、晶片法案生效與 1/27 聯準會會議（市場估升息，我個人認為明年難降息）；3/19 撞上美國債務上限耗盡日，關門僵局恐一路拖到 8 月甚至 10 月；4 月又有法國總統大選與歐元區財政隱憂加上 FOMC。",
+      "tip": "政經關鍵字：debt-ceiling X-date（債務上限耗盡日）、government shutdown deadlock（政府關門僵局）",
+      "startSec": 263.48,
+      "endSec": 295.33
+    },
+    {
+      "id": "p2-17",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "利率攀升加上財政火藥庫，債券投資該怎麼布局？",
+      "en": "With rising borrowing costs and all those fiscal flashpoints, how should investors handle bonds?",
+      "zh": "在借貸成本攀升加上這麼多財政未爆彈下，債券部位該怎麼操作？",
+      "tip": "生動比喻：fiscal flashpoints（財政引爆點／未爆彈）",
+      "startSec": 295.33,
+      "endSec": 301.3
+    },
+    {
+      "id": "p2-18",
+      "part": "part2",
+      "speaker": "來賓 翁偉捷",
+      "role": "guest",
+      "tag": "避開長天期債！短債拍賣差引發倒掛風險，鎖定 1–3 年短天期優質債",
+      "en": "Stay away from long-duration bonds! Recent two-year, five-year, and seven-year Treasury auctions were all weak—clearing at 4.86% for the two-year, 4.88% for the five-year, and nearly 5% for the seven-year, right up against a 5.1% ten-year yield. As short-end yields surge on Fed hike bets, the curve is flattening toward renewed inversion, risking tighter corporate funding and liquidity. Wall Street's clear preference for 2027 is short-duration—one to three years—in Treasuries and high-grade corporate bonds.",
+      "zh": "務必避開長債！近期 2 年（4.864%）、5 年（4.88%）、7 年（4.985%）美債拍賣皆差，直逼 10 年期的 5.1%，短端利率急衝讓曲線再度逼近倒掛、威脅企業融資與流動性。2027 年華爾街首選 1–3 年短天期（short-duration）美債與優質企業債。",
+      "tip": "債市必背：short-duration（短天期／低存續期間）、flattening toward renewed inversion（趨平並逼近再度倒掛）",
+      "startSec": 301.3,
+      "endSec": 329.42
+    }
+  ],
+  "vocab": [
+    {
+      "word": "death cross",
+      "ipa": "/dɛθ krɔːs/",
+      "zh": "死亡交叉",
+      "imagery": "畫面：短期的 50 日均線像刀一樣往下切過 200 日長期均線，形成看空交叉點。",
+      "pron": "deth kraws，兩個字重音都清楚俐落。",
+      "example": "The S&P 500 triggered a death cross as its 50-day moving average crossed below its 200-day line.",
+      "startSec": 0.0,
+      "endSec": 23.32
+    },
+    {
+      "word": "circular financing",
+      "ipa": "/ˈsɜːr.kjə.lər faɪˈnæn.sɪŋ/",
+      "zh": "循環融資",
+      "imagery": "畫面：錢像旋轉木馬（circular）一樣在晶片商跟雲端大客戶之間繞一圈又流回來買晶片。",
+      "pron": "SUR-kyuh-ler fy-NAN-sing，重音在 SUR 與 NAN。",
+      "example": "A short-seller report reignited concerns over circular financing across the AI ecosystem.",
+      "startSec": 23.32,
+      "endSec": 41.88
+    },
+    {
+      "word": "private credit",
+      "ipa": "/ˈpraɪ.vət ˈkrɛd.ɪt/",
+      "zh": "私募信貸",
+      "imagery": "畫面：不走公開債市或銀行，改由私募基金直接借錢給企業（尤其是新創雲端公司）。",
+      "pron": "PRY-vit KRED-it，念起來輕快清晰。",
+      "example": "34% of billionaires plan to cut private credit exposure in 2027.",
+      "startSec": 41.88,
+      "endSec": 57.99
+    },
+    {
+      "word": "regulatory discount",
+      "ipa": "/ˈrɛɡ.jə.lə.tɔːr.i ˈdɪs.kaʊnt/",
+      "zh": "監管折價",
+      "imagery": "畫面：政府法規與政治不確定性太高，市場替科技股本益比自動打折（discount）。",
+      "pron": "REG-yuh-luh-tor-ee DIS-kount。",
+      "example": "Tech multiples are capped by regulatory and political valuation discounts.",
+      "startSec": 57.99,
+      "endSec": 78.41
+    },
+    {
+      "word": "forward P/E",
+      "ipa": "/ˈfɔːr.wərd piː iː/",
+      "zh": "前瞻本益比",
+      "imagery": "畫面：目光往前看（forward），用未來 12 個月預估 EPS 來算的本益比。",
+      "pron": "FOR-werd P-E，外資分析師每場法說必講。",
+      "example": "Even with double-digit EPS growth, forward P/E multiples refuse to expand.",
+      "startSec": 78.41,
+      "endSec": 96.06
+    },
+    {
+      "word": "net interest margin (NIM)",
+      "ipa": "/nɛt ˈɪn.trəst ˈmɑːr.dʒɪn/",
+      "zh": "淨利差",
+      "imagery": "畫面：銀行放款收的利息減去借錢成本後，中間那塊賺到的利差空間（margin）。",
+      "pron": "net IN-trist MAR-jin，簡稱直接念 N-I-M 或 nim。",
+      "example": "Rising funding costs are squeezing banks' net interest margins.",
+      "startSec": 96.06,
+      "endSec": 115.85
+    },
+    {
+      "word": "short-duration",
+      "ipa": "/ʃɔːrt dʊˈreɪ.ʃən/",
+      "zh": "短天期／低存續期間",
+      "imagery": "畫面：把債券鎖在 1–3 年短時間（short duration）內，升息時債價跌得少、最抗震。",
+      "pron": "short dyoo-RAY-shun，重音在 RAY。",
+      "example": "Wall Street favors short-duration Treasuries and high-grade corporate bonds next year.",
+      "startSec": 115.85,
+      "endSec": 136.01
+    },
+    {
+      "word": "yield curve inversion",
+      "ipa": "/jiːld kɜːrv ɪnˈvɜːr.ʒən/",
+      "zh": "殖利率曲線倒掛",
+      "imagery": "畫面：原本長債利率高、短債低的曲線（curve）整個頭下腳上翻過來（inversion）。",
+      "pron": "yeeld kurv in-VUR-zhun。",
+      "example": "Surging short-end yields are pushing the curve toward renewed yield curve inversion.",
+      "startSec": 136.01,
+      "endSec": 159.01
+    },
+    {
+      "word": "debt ceiling",
+      "ipa": "/dɛt ˈsiː.lɪŋ/",
+      "zh": "債務上限",
+      "imagery": "畫面：美國政府借錢撞到國會設的天花板（ceiling），沒調高就得關門。",
+      "pron": "det SEE-ling（注意 debt 的 b 不發音！）。",
+      "example": "Markets face a U.S. debt-ceiling showdown around March 19.",
+      "startSec": 159.01,
+      "endSec": 171.6
+    },
+    {
+      "word": "monetization",
+      "ipa": "/ˌmɒn.ɪ.taɪˈzeɪ.ʃən/",
+      "zh": "變現能力",
+      "imagery": "畫面：把 money 變成動詞再名詞化，代表把酷炫 AI 技術真正轉成鈔票的能力。",
+      "pron": "mon-uh-ty-ZAY-shun，重音落在 ZAY。",
+      "example": "2027 is all about proving large-scale AI monetization.",
+      "startSec": 171.6,
+      "endSec": 188.66
+    }
+  ],
+  "grammar": [
+    {
+      "title": "1. cross below [moving average] — 均線向下跌破",
+      "formula": "[短期均線] + crossed below + [長期均線], triggering a death cross",
+      "trap": "中式直譯：The 50-day line fell under the 200-day line.",
+      "native": "母語直覺：技術面講均線跌破固定用 cross below（突破用 cross above），後接 triggering 一氣呵成。",
+      "example": "The 50-day moving average crossed below the 200-day average, triggering a death cross.",
+      "startSec": 189.26,
+      "endSec": 211.12
+    },
+    {
+      "title": "2. digest [trapped supply] with time — 以時間換空間消化賣壓",
+      "formula": "digest + [trapped supply / overhead resistance] + with time",
+      "trap": "中式直譯：Use time to change space and solve the stuck selling pressure.",
+      "native": "母語直覺：老外講盤整消化套牢籌碼，就是用吃東西的「消化（digest）」搭配 with time！",
+      "example": "Without volume, it is healthier to digest trapped supply with time rather than forcing a breakout.",
+      "startSec": 211.12,
+      "endSec": 228.98
+    },
+    {
+      "title": "3. pressured by A, B, and C — 受到三大基本面逆風壓抑",
+      "formula": "[類股] lagged, pressured by [因素 A], [因素 B], and [因素 C]",
+      "trap": "中式直譯：Financial stocks were weak because there were three bad reasons...",
+      "native": "母語直覺：用過去分詞 pressured by 當補充說明，一句精準交代多重利空，彭博報紙天天用。",
+      "example": "Financial stocks lagged, pressured by rising funding costs, rich valuations, and cybersecurity worries.",
+      "startSec": 228.98,
+      "endSec": 249.63
+    },
+    {
+      "title": "4. no longer about A — it's about B — 年度敘事大轉折",
+      "formula": "[年份/主題] is no longer about [舊敘事] — it's about [新關鍵]",
+      "trap": "中式直譯：2027 is not valuation going up anymore, now it is making real money.",
+      "native": "母語直覺：用 no longer about A — it's about B 做對比，一秒抓出外資策略報告的靈魂轉折。",
+      "example": "2027 is no longer about valuation expansion—it's about proving large-scale AI monetization.",
+      "startSec": 249.63,
+      "endSec": 268.36
+    },
+    {
+      "title": "5. trim [overweight] and spread exposure evenly across [sectors] — 減碼分散配置",
+      "formula": "trim + [過高部位] + and spread exposure evenly across + [板塊清單]",
+      "trap": "中式直譯：Reduce too much tech stocks and average buy five industries.",
+      "native": "母語直覺：trim 像修剪樹枝般微調超配部位，spread exposure evenly across 是最道地的資產分散寫法。",
+      "example": "Investment banks are trimming their tech overweight and spreading equity exposure evenly across five sectors.",
+      "startSec": 268.36,
+      "endSec": 293.0
+    }
+  ],
+  "phrases": [
+    {
+      "cat": "技術與盤勢",
+      "en": "Without volume, it's healthier to digest trapped supply with time.",
+      "zh": "在沒有成交量的情況下，以時間慢慢消化套牢賣壓比較健康。"
+    },
+    {
+      "cat": "技術與盤勢",
+      "en": "36,000 is our must-hold floor on the weekly chart.",
+      "zh": "36,000 點是週線圖上絕對不能跌破的防線。"
+    },
+    {
+      "cat": "AI 與估值",
+      "en": "2027 is no longer about multiple expansion—it's about real monetization.",
+      "zh": "2027 年不再比估值擴張，而是比真正的商業變現能力。"
+    },
+    {
+      "cat": "AI 與估值",
+      "en": "Regulatory discounts are capping forward P/E multiples across big tech.",
+      "zh": "監管折價正壓抑大型科技股的前瞻本益比上限。"
+    },
+    {
+      "cat": "AI 與估值",
+      "en": "A short-seller report reignited circular financing concerns in AI.",
+      "zh": "放空報告再度點燃市場對 AI 循環融資的疑慮。"
+    },
+    {
+      "cat": "總經與債市",
+      "en": "Stay in short-duration, high-grade bonds ahead of Q1 fiscal flashpoints.",
+      "zh": "面對第一季眾多財政未爆彈，債券先守在短天期優質債。"
+    },
+    {
+      "cat": "總經與債市",
+      "en": "Surging short-end yields are pushing the curve toward renewed inversion.",
+      "zh": "短端殖利率急衝，正把殖利率曲線推向再度倒掛。"
+    },
+    {
+      "cat": "總經與債市",
+      "en": "We're trimming our tech overweight and diversifying across five sectors.",
+      "zh": "我們正調降科技超配比重，分散布局到五大板塊。"
+    },
+    {
+      "cat": "跨年日常",
+      "en": "Enjoy the sunshine today, because New Year's Eve will turn sharply colder.",
+      "zh": "把握今天的陽光，明天跨年夜會瞬間轉冷。"
+    },
+    {
+      "cat": "跨年日常",
+      "en": "Bundle up if you're heading out for the countdown tonight!",
+      "zh": "今晚如果要出門跨年倒數，記得穿暖一點！"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "Episode Comprehension",
+      "q": "1. What key technical warning did the S&P 500 trigger on thin year-end volume, and why has gold fallen 17% year to date?",
+      "options": [
+        "A. A golden cross; gold fell because central banks banned gold trading.",
+        "B. A death cross (50-day MA crossed below 200-day MA); gold fell as markets treat it as a liquid cash source amid high interest rates.",
+        "C. A double bottom; gold fell because the U.S. Dollar Index hit a 22-month low.",
+        "D. A breakout above 8,000; gold fell because the Fed cut rates three times."
+      ],
+      "answer": 1,
+      "explain": "正確答案 B。標普 500 的 50 日均線跌破 200 日線觸發死亡交叉（death cross）；黃金年跌 17% 創 13 年最差，主因市場把黃金當流動性提款機先變現，加上高利率與美元創 22 個月新高壓抑。"
+    },
+    {
+      "type": "Episode Comprehension",
+      "q": "2. According to UBS's survey of 111 billionaires for 2027, which asset class faces the steepest pullback—and who could feel the funding squeeze?",
+      "options": [
+        "A. Developed-market equities; large European banks.",
+        "B. Private credit (34% cutting exposure); smaller neoclouds reliant on private credit financing.",
+        "C. Infrastructure; U.S. utilities.",
+        "D. Moonshot biotech; traditional pharmaceutical giants."
+      ],
+      "answer": 1,
+      "explain": "正確答案 B。瑞銀億萬富豪調查中，私募信貸（private credit）減碼比例高達 34% 居所有資產之冠，恐讓高度依賴私募信貸籌資的新創雲端（neoclouds）面臨資金收緊壓力。"
+    },
+    {
+      "type": "Episode Comprehension",
+      "q": "3. Why does analyst Weng Wei-Chieh call Taipei's current technical pattern a 'Captain Hook bottom', and what are his two key index levels?",
+      "options": [
+        "A. It already confirmed a double bottom; watch 30,000 support and 50,000 resistance.",
+        "B. It only has one leg so far; TAIEX must clear the 39,400 neckline to confirm a bottom and must hold 36,000 on the weekly chart.",
+        "C. Foreign volume hit an all-time high; TAIEX will jump straight to 46,000 this week.",
+        "D. Financials are leading a strong breakout; 33.2 is the TAIEX neckline."
+      ],
+      "answer": 1,
+      "explain": "正確答案 B。翁偉捷形容台股目前只有一隻腳（虎克船長底），須突破站穩 7/30 M 頭頸線 39,400（最好 40,000–42,000）才算雙腳成形；週線 36,000 則是防止頭肩頂確立的必守防線。"
+    },
+    {
+      "type": "Episode Comprehension",
+      "q": "4. How are Wall Street banks positioning equities and bonds for 2027 amid regulatory discounts and Q1–Q2 macro risks (Jan 27 FOMC, Mar 19 debt ceiling, Apr French election)?",
+      "options": [
+        "A. Go 100% into AI hardware and 30-year Treasury bonds.",
+        "B. Trim tech overweight to spread evenly (~20% each) across 5 sectors, and favor 1–3 year short-duration Treasuries and high-grade bonds.",
+        "C. Sell all U.S. equities and buy long-duration European sovereign debt.",
+        "D. Overweight private credit and long-duration high-yield junk bonds."
+      ],
+      "answer": 1,
+      "explain": "正確答案 B。華爾街 2027 股票策略是調降科技超配、平均分散五大板塊（科技/醫療/工業/金融/能源各約 20%）；債券則避開長債、鎖定 1–3 年短天期（short-duration）美債與優質企業債。"
+    },
+    {
+      "type": "Financial Grammar",
+      "q": "5. Choose the most authentic Wall Street phrasing to describe the S&P 500's technical breakdown:",
+      "options": [
+        "A. The 50-day moving average crossed below the 200-day average, triggering a death cross.",
+        "B. The 50-day line fell under the 200-day line, making a dead cross.",
+        "C. The 50-day price dropped down the 200-day price, causing a dying cross.",
+        "D. The 50-day average broke underneath the 200-day average, opening a death cross."
+      ],
+      "answer": 0,
+      "explain": "正確答案 A。技術分析講均線跌破固定用 `crossed below`，搭配現在分詞 `triggering a death cross`（觸發死亡交叉）最精準道地。"
+    },
+    {
+      "type": "Financial Grammar",
+      "q": "6. Which sentence best expresses the idea of '以時間換取空間消化套牢賣壓' in natural market English?",
+      "options": [
+        "A. Without volume, it is better to use time to exchange space for stuck stocks.",
+        "B. Without volume, it is healthier to digest trapped supply with time rather than forcing a breakout.",
+        "C. Without volume, the market should spend days to eat the losing people.",
+        "D. Without volume, stocks must wait long time to cancel the trapped sellers."
+      ],
+      "answer": 1,
+      "explain": "正確答案 B。`digest trapped supply with time`（用時間消化套牢籌碼）加上 `rather than forcing a breakout`（而非強行突破）是標準彭博／華爾街慣用法。"
+    },
+    {
+      "type": "Wall Street Usage",
+      "q": "7. Complete the strategist's quote using today's core contrast pattern: \"For big tech, 2027 is ____ about valuation expansion—____ about proving large-scale AI monetization.\"",
+      "options": [
+        "A. not only / but also",
+        "B. no longer / it's",
+        "C. neither / nor",
+        "D. hardly / never"
+      ],
+      "answer": 1,
+      "explain": "正確答案 B。`no longer about A — it's about B`（不再是關於估值擴張，而是關於大規模 AI 變現）是點出年度投資主軸轉變最俐落的母語句型！"
+    }
+  ]
+}
