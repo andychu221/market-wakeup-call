@@ -416,25 +416,37 @@
     }
 
     function estimateWordWeight(rawWord) {
-      const clean = rawWord.replace(/^[^A-Za-z0-9$%]+|[^A-Za-z0-9%]+$/g, '');
-      let weight = 1.0;
-      if (!clean) {
-        weight = 0.6;
-      } else if (/\d/.test(clean)) {
-        // Numbers, currencies, percentages take longer to speak
-        const digits = (clean.match(/\d/g) || []).length;
-        weight = Math.max(1.8, digits * 1.15 + (clean.includes('%') ? 1.8 : 0) + (clean.includes('$') ? 1.2 : 0) + (clean.includes('.') ? 0.9 : 0));
-      } else if (/^[A-Z]{2,5}s?$/.test(clean) || /^U\.S\.?$/i.test(clean)) {
-        weight = Math.min(4.8, Math.max(1.8, clean.replace(/[^A-Za-z]/g, '').length * 1.15));
+      let weight = 0;
+      if (/\d/.test(rawWord)) {
+        let extra = 0;
+        if (rawWord.includes('NT$')) extra += 14;
+        else if (rawWord.includes('$')) extra += 7;
+        if (rawWord.includes('%')) extra += 8;
+        const cleanNum = rawWord.replace(/[^0-9.]/g, '');
+        if (!cleanNum) {
+          weight = 4 + extra;
+        } else if (cleanNum.includes('.')) {
+          const [left, right] = cleanNum.split('.', 2);
+          weight = Math.max(4, left.length * 5) + 6 + right.length * 5 + extra;
+        } else {
+          const n = parseInt(cleanNum, 10) || 0;
+          if (n >= 1900 && n <= 2099) weight = 19 + extra;
+          else if (n >= 10000) weight = 36 + extra;
+          else if (n >= 1000) weight = 30 + extra;
+          else if (n >= 100) weight = 20 + extra;
+          else if (n >= 20) weight = 10 + extra;
+          else weight = 5 + extra;
+        }
+      } else if (/^[A-Z]{2,5}s?[.,;:!?—–-]*$/.test(rawWord) || /^U\.S\.?/i.test(rawWord)) {
+        const letters = rawWord.replace(/[^A-Za-z]/g, '').length;
+        weight = Math.max(6, letters * 4.5);
       } else {
-        const vowels = (clean.toLowerCase().replace(/e$/, '').match(/[aeiouy]+/g) || []).length;
-        const syllables = Math.max(1, vowels);
-        weight = Math.max(1.0, syllables * 1.15 + (clean.length > 8 ? 0.6 : 0));
+        const clean = rawWord.replace(/[^A-Za-z]/g, '');
+        weight = Math.max(2.5, clean.length * 1.05 + 1.2);
       }
-      // Natural pause weights for trailing punctuation
-      if (/[.!?]["'”’]?$/.test(rawWord)) weight += 2.6;
-      else if (/[—–:;]["'”’]?$/.test(rawWord)) weight += 1.6;
-      else if (/[,]["'”’]?$/.test(rawWord)) weight += 1.2;
+      if (/[.!?]["'”’]?$/.test(rawWord)) weight += 7.0;
+      else if (/[—–:;]["'”’]?$/.test(rawWord)) weight += 4.5;
+      else if (/[,]["'”’]?$/.test(rawWord)) weight += 3.0;
       return weight;
     }
 
@@ -453,7 +465,6 @@
       if (!enList.length) return [{ en: enText || '', zh: zhText || '' }];
 
       let zhList = String(zhText || '').split(/(?<=[。！？；])/).map(s => s.trim()).filter(Boolean);
-      // If fewer Chinese segments than English, split the longest Chinese segment at ： or ，
       while (zhList.length < enList.length) {
         let longestIdx = 0;
         for (let i = 1; i < zhList.length; i++) {
@@ -472,7 +483,6 @@
         if (bestSplit === -1) break;
         zhList.splice(longestIdx, 1, seg.slice(0, bestSplit).trim(), seg.slice(bestSplit).trim());
       }
-      // If more Chinese segments than English, merge trailing extras into last
       while (zhList.length > enList.length) {
         const last = zhList.pop();
         zhList[zhList.length - 1] = (zhList[zhList.length - 1] || '') + last;
@@ -485,33 +495,42 @@
         ? item.points
         : autoSplitPoints(item.en, item.zh);
 
+      const hasExactPointTimes = rawPoints.every(pt => Number.isFinite(pt.startSec) && Number.isFinite(pt.endSec) && pt.endSec > pt.startSec);
       const hasTime = Number.isFinite(item.startSec) && Number.isFinite(item.endSec) && item.endSec > item.startSec;
       const cardStart = hasTime ? item.startSec : 0;
       const cardEnd = hasTime ? item.endSec : 1;
       const cardDur = Math.max(0.2, cardEnd - cardStart);
-      // Small lead-in / tail-out cushion for silence-snapped edges
-      const leadPad = cardDur > 4 ? 0.12 : 0;
-      const tailPad = cardDur > 4 ? 0.22 : 0;
-      const speechStart = cardStart + leadPad;
-      const speechDur = Math.max(0.2, cardDur - leadPad - tailPad);
 
       const pointsMeta = rawPoints.map((pt, pIdx) => {
         const tokens = String(pt.en || '').trim().split(/\s+/).filter(Boolean);
         const weights = tokens.map(estimateWordWeight);
         const pointWeight = weights.reduce((a, b) => a + b, 0) || 1;
-        return { pIdx, en: pt.en, zh: pt.zh, tokens, weights, pointWeight };
+        return { pIdx, en: pt.en, zh: pt.zh, startSec: pt.startSec, endSec: pt.endSec, tokens, weights, pointWeight };
       });
 
       const totalWeight = pointsMeta.reduce((sum, p) => sum + p.pointWeight, 0) || 1;
-      let cursor = speechStart;
+      let cursor = cardStart;
 
       const builtPoints = pointsMeta.map((pm, idx) => {
-        const pStart = idx === 0 ? cardStart : cursor;
-        const pDur = (pm.pointWeight / totalWeight) * speechDur;
+        let pStart, pEnd;
+        if (hasExactPointTimes) {
+          pStart = pm.startSec;
+          pEnd = pm.endSec;
+        } else {
+          const pDur = (pm.pointWeight / totalWeight) * cardDur;
+          pStart = idx === 0 ? cardStart : cursor;
+          cursor += pDur;
+          pEnd = idx === pointsMeta.length - 1 ? cardEnd : cursor;
+        }
+        // Slight lead/tail trim inside each sentence silence-mid boundary so orange highlight hits the exact speech onset
+        const segDur = Math.max(0.2, pEnd - pStart);
+        const leadPad = (idx > 0 && segDur > 1.5) ? 0.14 : 0.04;
+        const tailPad = segDur > 1.5 ? 0.16 : 0.04;
+        const wSpan = Math.max(0.15, segDur - leadPad - tailPad);
+        let wCursor = pStart + leadPad;
         const words = [];
-        let wCursor = cursor;
         for (let wIdx = 0; wIdx < pm.tokens.length; wIdx++) {
-          const wDur = (pm.weights[wIdx] / pm.pointWeight) * pDur;
+          const wDur = (pm.weights[wIdx] / pm.pointWeight) * wSpan;
           words.push({
             text: pm.tokens[wIdx],
             startSec: wCursor,
@@ -520,8 +539,6 @@
           });
           wCursor += wDur;
         }
-        cursor += pDur;
-        const pEnd = idx === pointsMeta.length - 1 ? cardEnd : cursor;
         return {
           domId: `pt-${item.id}-${pm.pIdx}`,
           en: pm.en,
