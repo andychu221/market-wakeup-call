@@ -26,6 +26,34 @@
       background-color: #fffbeb !important;
       box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.18);
     }
+    .point-item {
+      border-left: 3px solid transparent;
+      border-radius: 10px;
+      padding: 7px 10px;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+      cursor: pointer;
+    }
+    .point-item:hover {
+      background-color: #f8fafc;
+    }
+    .point-item.is-active-point {
+      border-left-color: #f97316;
+      background-color: #fff7ed;
+    }
+    .point-item.is-active-point .point-dot {
+      background-color: #ea580c;
+      transform: scale(1.25);
+    }
+    .en-word {
+      transition: color 0.06s ease, background-color 0.06s ease;
+      border-radius: 4px;
+    }
+    .en-word.word-active {
+      color: #ea580c !important;
+      font-weight: 800 !important;
+      background-color: #ffedd5;
+      padding: 0 2px;
+    }
     .hide-zh .zh-text { display: none; }
     .hide-en .en-text { filter: blur(6px); user-select: none; transition: filter 0.2s ease; }
     .hide-en .en-text:hover { filter: blur(0); }
@@ -218,7 +246,7 @@
             <input type="range" id="speedSlider" min="0.7" max="1.0" step="0.05" value="0.9" aria-label="語速滑軌 0.7x 至 1.0x" class="studio-seek w-20 sm:w-24" />
             <span id="speedValueEl" class="text-xs font-mono font-bold text-amber-400 w-10 text-right">0.90x</span>
           </div>
-          <label class="hidden sm:inline-flex items-center gap-1.5 text-xs text-slate-400 cursor-pointer select-none">
+          <label class="inline-flex items-center gap-1.5 text-xs text-slate-300 cursor-pointer select-none">
             <input type="checkbox" id="autoScrollToggle" checked class="rounded border-slate-600 text-sky-500 focus:ring-sky-500" />
             <span>自動捲動</span>
           </label>
@@ -278,6 +306,10 @@
     let nextTimer = null;
     let speechRate = 0.9;
     let lastHighlightedId = null;
+    let lastHighlightedPointId = null;
+    let lastActiveWordEl = null;
+    let syncRafId = null;
+    let CARD_TIMELINES = {};
 
     function getStorageKey() {
       return `mwc_reviewed_${CURRENT_EPISODE ? CURRENT_EPISODE.date : 'default'}`;
@@ -383,6 +415,127 @@
       document.getElementById('quizTotal').textContent = String(QUIZ_DATA.length);
     }
 
+    function estimateWordWeight(rawWord) {
+      const clean = rawWord.replace(/^[^A-Za-z0-9$%]+|[^A-Za-z0-9%]+$/g, '');
+      let weight = 1.0;
+      if (!clean) {
+        weight = 0.6;
+      } else if (/\d/.test(clean)) {
+        // Numbers, currencies, percentages take longer to speak
+        const digits = (clean.match(/\d/g) || []).length;
+        weight = Math.max(1.8, digits * 1.15 + (clean.includes('%') ? 1.8 : 0) + (clean.includes('$') ? 1.2 : 0) + (clean.includes('.') ? 0.9 : 0));
+      } else if (/^[A-Z]{2,5}s?$/.test(clean) || /^U\.S\.?$/i.test(clean)) {
+        weight = Math.min(4.8, Math.max(1.8, clean.replace(/[^A-Za-z]/g, '').length * 1.15));
+      } else {
+        const vowels = (clean.toLowerCase().replace(/e$/, '').match(/[aeiouy]+/g) || []).length;
+        const syllables = Math.max(1, vowels);
+        weight = Math.max(1.0, syllables * 1.15 + (clean.length > 8 ? 0.6 : 0));
+      }
+      // Natural pause weights for trailing punctuation
+      if (/[.!?]["'”’]?$/.test(rawWord)) weight += 2.6;
+      else if (/[—–:;]["'”’]?$/.test(rawWord)) weight += 1.6;
+      else if (/[,]["'”’]?$/.test(rawWord)) weight += 1.2;
+      return weight;
+    }
+
+    function autoSplitPoints(enText, zhText) {
+      const protectedEn = String(enText || '').replace(/\b(U\.S|U\.K|Mr|Mrs|Ms|Dr|St|vs|No|Jan|Feb|Mar|Apr|Aug|Sep|Oct|Nov|Dec)\./g, '$1<DOT>');
+      const rawEn = protectedEn.split(/(?<=[.!?])\s+/).map(s => s.trim().replace(/<DOT>/g, '.')).filter(Boolean);
+      const enList = [];
+      for (let i = 0; i < rawEn.length; i++) {
+        if (rawEn[i].split(/\s+/).length <= 2 && i + 1 < rawEn.length) {
+          enList.push(rawEn[i] + ' ' + rawEn[i + 1]);
+          i++;
+        } else {
+          enList.push(rawEn[i]);
+        }
+      }
+      if (!enList.length) return [{ en: enText || '', zh: zhText || '' }];
+
+      let zhList = String(zhText || '').split(/(?<=[。！？；])/).map(s => s.trim()).filter(Boolean);
+      // If fewer Chinese segments than English, split the longest Chinese segment at ： or ，
+      while (zhList.length < enList.length) {
+        let longestIdx = 0;
+        for (let i = 1; i < zhList.length; i++) {
+          if (zhList[i].length > zhList[longestIdx].length) longestIdx = i;
+        }
+        const seg = zhList[longestIdx] || '';
+        const mid = Math.floor(seg.length / 2);
+        let bestSplit = -1;
+        let bestDist = Infinity;
+        for (let i = 2; i < seg.length - 2; i++) {
+          if (seg[i] === '：' || seg[i] === '，' || seg[i] === '、') {
+            const dist = Math.abs(i - mid);
+            if (dist < bestDist) { bestDist = dist; bestSplit = i + 1; }
+          }
+        }
+        if (bestSplit === -1) break;
+        zhList.splice(longestIdx, 1, seg.slice(0, bestSplit).trim(), seg.slice(bestSplit).trim());
+      }
+      // If more Chinese segments than English, merge trailing extras into last
+      while (zhList.length > enList.length) {
+        const last = zhList.pop();
+        zhList[zhList.length - 1] = (zhList[zhList.length - 1] || '') + last;
+      }
+      return enList.map((e, i) => ({ en: e, zh: zhList[i] || '' }));
+    }
+
+    function buildCardTimeline(item) {
+      const rawPoints = (Array.isArray(item.points) && item.points.length)
+        ? item.points
+        : autoSplitPoints(item.en, item.zh);
+
+      const hasTime = Number.isFinite(item.startSec) && Number.isFinite(item.endSec) && item.endSec > item.startSec;
+      const cardStart = hasTime ? item.startSec : 0;
+      const cardEnd = hasTime ? item.endSec : 1;
+      const cardDur = Math.max(0.2, cardEnd - cardStart);
+      // Small lead-in / tail-out cushion for silence-snapped edges
+      const leadPad = cardDur > 4 ? 0.12 : 0;
+      const tailPad = cardDur > 4 ? 0.22 : 0;
+      const speechStart = cardStart + leadPad;
+      const speechDur = Math.max(0.2, cardDur - leadPad - tailPad);
+
+      const pointsMeta = rawPoints.map((pt, pIdx) => {
+        const tokens = String(pt.en || '').trim().split(/\s+/).filter(Boolean);
+        const weights = tokens.map(estimateWordWeight);
+        const pointWeight = weights.reduce((a, b) => a + b, 0) || 1;
+        return { pIdx, en: pt.en, zh: pt.zh, tokens, weights, pointWeight };
+      });
+
+      const totalWeight = pointsMeta.reduce((sum, p) => sum + p.pointWeight, 0) || 1;
+      let cursor = speechStart;
+
+      const builtPoints = pointsMeta.map((pm, idx) => {
+        const pStart = idx === 0 ? cardStart : cursor;
+        const pDur = (pm.pointWeight / totalWeight) * speechDur;
+        const words = [];
+        let wCursor = cursor;
+        for (let wIdx = 0; wIdx < pm.tokens.length; wIdx++) {
+          const wDur = (pm.weights[wIdx] / pm.pointWeight) * pDur;
+          words.push({
+            text: pm.tokens[wIdx],
+            startSec: wCursor,
+            endSec: wCursor + wDur,
+            domId: `w-${item.id}-${pm.pIdx}-${wIdx}`
+          });
+          wCursor += wDur;
+        }
+        cursor += pDur;
+        const pEnd = idx === pointsMeta.length - 1 ? cardEnd : cursor;
+        return {
+          domId: `pt-${item.id}-${pm.pIdx}`,
+          en: pm.en,
+          zh: pm.zh,
+          startSec: pStart,
+          endSec: pEnd,
+          words
+        };
+      });
+
+      CARD_TIMELINES[item.id] = builtPoints;
+      return builtPoints;
+    }
+
     function renderTranscript() {
       const container = document.getElementById('transcriptList');
       container.classList.toggle('hide-zh', hideZh);
@@ -397,6 +550,20 @@
         const partBadge = item.part === 'part1'
           ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 text-slate-600">第一段</span>'
           : '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-amber-100 text-amber-800">第二段</span>';
+
+        const points = buildCardTimeline(item);
+        const pointsHtml = points.map((pt) => {
+          const wordsHtml = pt.words.map(w => `<span id="${escapeHtml(w.domId)}" class="en-word">${escapeHtml(w.text)}</span>`).join(' ');
+          return `
+            <li id="${escapeHtml(pt.domId)}" data-card-id="${escapeHtml(item.id)}" data-pt-start="${pt.startSec.toFixed(2)}" class="point-item flex items-start gap-2.5">
+              <span class="point-dot mt-2 w-2 h-2 rounded-full bg-sky-400 shrink-0 transition-transform"></span>
+              <div class="min-w-0 flex-1">
+                <p class="en-text text-[15.5px] sm:text-[17px] font-medium text-slate-900 leading-relaxed">${wordsHtml}</p>
+                ${pt.zh ? `<p class="zh-text mt-1 text-sm text-slate-600 leading-relaxed">${escapeHtml(pt.zh)}</p>` : ''}
+              </div>
+            </li>
+          `;
+        }).join('');
 
         return `
           <article id="card-${escapeHtml(item.id)}" class="sentence-card bg-white border ${isReviewed ? 'border-emerald-300 bg-emerald-50/20' : 'border-slate-200'} rounded-2xl p-4 sm:p-5 transition">
@@ -416,9 +583,8 @@
                 </label>
               </div>
             </div>
-            <p class="en-text text-base sm:text-[17px] font-semibold text-slate-900 leading-relaxed">${escapeHtml(item.en)}</p>
-            <p class="zh-text mt-2 text-sm text-slate-600 leading-relaxed">${escapeHtml(item.zh)}</p>
-            <div class="mt-2.5 pt-2.5 border-t border-slate-100 text-xs text-amber-700 flex items-start gap-1.5">
+            <ul class="space-y-1.5 mt-1">${pointsHtml}</ul>
+            <div class="mt-3 pt-2.5 border-t border-slate-100 text-xs text-amber-700 flex items-start gap-1.5">
               <span class="shrink-0 font-bold">💡 發音與語感：</span>
               <span>${escapeHtml(item.tip)}</span>
             </div>
@@ -447,12 +613,24 @@
           const item = TRANSCRIPT_DATA.find(x => x.id === id);
           if (item) {
             if (Number.isFinite(item.startSec)) {
-              playFromCardTimestamp(item);
+              playFromCardTimestamp(item, item.startSec);
             } else {
               playSingleUtterance({
                 id: item.id, text: item.en, label: `${item.speaker}｜${item.tag}`, role: item.role, cardSelector: `#card-${item.id}`
               });
             }
+          }
+        });
+      });
+
+      // Click any sentence point to jump directly to that point in the studio MP3
+      container.querySelectorAll('.point-item').forEach(li => {
+        li.addEventListener('click', () => {
+          const cardId = li.getAttribute('data-card-id');
+          const ptStart = Number(li.getAttribute('data-pt-start'));
+          const item = TRANSCRIPT_DATA.find(x => x.id === cardId);
+          if (item && Number.isFinite(item.startSec)) {
+            playFromCardTimestamp(item, Number.isFinite(ptStart) ? ptStart : item.startSec);
           }
         });
       });
@@ -662,9 +840,33 @@
       if ('speechSynthesis' in window) window.speechSynthesis.cancel();
     }
 
+    function clearWordHighlight() {
+      if (lastActiveWordEl) {
+        lastActiveWordEl.classList.remove('word-active');
+        lastActiveWordEl = null;
+      }
+    }
+
     function clearHighlights() {
       lastHighlightedId = null;
+      lastHighlightedPointId = null;
+      clearWordHighlight();
       document.querySelectorAll('.is-playing').forEach(el => el.classList.remove('is-playing'));
+      document.querySelectorAll('.is-active-point').forEach(el => el.classList.remove('is-active-point'));
+    }
+
+    function scrollElementIntoViewClean(el) {
+      if (!el) return;
+      const toggle = document.getElementById('autoScrollToggle');
+      if (!toggle || !toggle.checked) return;
+      const nav = document.querySelector('nav');
+      const footer = document.querySelector('footer');
+      const topOffset = nav ? nav.getBoundingClientRect().height : 56;
+      const bottomOffset = footer ? footer.getBoundingClientRect().height : 160;
+      const rect = el.getBoundingClientRect();
+      const visibleHeight = Math.max(120, window.innerHeight - topOffset - bottomOffset);
+      const targetY = window.scrollY + rect.top - topOffset - Math.max(20, (visibleHeight - rect.height) / 2);
+      window.scrollTo({ top: Math.max(0, targetY), behavior: 'smooth' });
     }
 
     function updatePlayerUI() {
@@ -974,26 +1176,75 @@
       }
     }
 
+    function findActiveTranscriptItem(partKey, curSec) {
+      const partItems = TRANSCRIPT_DATA.filter(x => x.part === partKey && Number.isFinite(x.startSec) && Number.isFinite(x.endSec));
+      if (!partItems.length) return null;
+      const exact = partItems.find(x => curSec >= x.startSec && curSec < x.endSec);
+      if (exact) return exact;
+      // Handle tiny inter-segment silence gap smoothly (keep previous card active until next starts)
+      let fallback = null;
+      for (let i = 0; i < partItems.length; i++) {
+        if (curSec >= partItems[i].startSec) fallback = partItems[i];
+        else break;
+      }
+      return fallback;
+    }
+
     function syncActiveTranscriptCard(curSec) {
       const track = STUDIO_TRACKS[studioTrackIdx];
       if (!track || studioAudio.paused || usingSingleTts) return;
 
       if (track.key === 'part1' || track.key === 'part2') {
-        const activeItem = TRANSCRIPT_DATA.find(
-          x => x.part === track.key && Number.isFinite(x.startSec) && Number.isFinite(x.endSec) && curSec >= x.startSec && curSec < x.endSec
-        );
-        if (!activeItem || activeItem.id === lastHighlightedId) return;
+        const activeItem = findActiveTranscriptItem(track.key, curSec);
+        if (!activeItem) return;
 
-        lastHighlightedId = activeItem.id;
-        clearHighlights();
-        const card = document.getElementById(`card-${activeItem.id}`);
-        if (card) {
-          card.classList.add('is-playing');
-          if (currentTab === 'transcript' && document.getElementById('autoScrollToggle').checked) {
-            card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        // 1. Card-level highlight (only when card changes!)
+        if (activeItem.id !== lastHighlightedId) {
+          document.querySelectorAll('.sentence-card.is-playing').forEach(el => el.classList.remove('is-playing'));
+          lastHighlightedId = activeItem.id;
+          const card = document.getElementById(`card-${activeItem.id}`);
+          if (card) card.classList.add('is-playing');
+          document.getElementById('nowPlayingText').textContent = `${activeItem.speaker}｜${activeItem.tag}`;
+        }
+
+        // 2. Sentence point highlight + smooth auto-scroll (only when point changes!)
+        const points = CARD_TIMELINES[activeItem.id] || [];
+        let activePt = points.find(p => curSec >= p.startSec && curSec < p.endSec);
+        if (!activePt && points.length) {
+          activePt = curSec < points[0].startSec ? points[0] : points[points.length - 1];
+        }
+
+        if (activePt) {
+          if (activePt.domId !== lastHighlightedPointId) {
+            document.querySelectorAll('.point-item.is-active-point').forEach(el => el.classList.remove('is-active-point'));
+            lastHighlightedPointId = activePt.domId;
+            const ptEl = document.getElementById(activePt.domId);
+            if (ptEl) {
+              ptEl.classList.add('is-active-point');
+              if (currentTab === 'transcript') {
+                scrollElementIntoViewClean(ptEl);
+              }
+            }
+          }
+
+          // 3. Word-level orange bold highlight (karaoke-style, O(1) DOM swap)
+          let activeWord = activePt.words.find(w => curSec >= w.startSec && curSec < w.endSec);
+          if (!activeWord && activePt.words.length) {
+            if (curSec >= activePt.words[activePt.words.length - 1].startSec) {
+              activeWord = activePt.words[activePt.words.length - 1];
+            } else if (curSec >= activePt.startSec) {
+              activeWord = activePt.words[0];
+            }
+          }
+          if (activeWord) {
+            const wEl = document.getElementById(activeWord.domId);
+            if (wEl && wEl !== lastActiveWordEl) {
+              if (lastActiveWordEl) lastActiveWordEl.classList.remove('word-active');
+              wEl.classList.add('word-active');
+              lastActiveWordEl = wEl;
+            }
           }
         }
-        document.getElementById('nowPlayingText').textContent = `${activeItem.speaker}｜${activeItem.tag}`;
         return;
       }
 
@@ -1008,7 +1259,7 @@
           const card = document.getElementById(domId);
           if (card) {
             card.classList.add('is-playing');
-            if (document.getElementById('autoScrollToggle').checked) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            scrollElementIntoViewClean(card);
           }
           document.getElementById('nowPlayingText').textContent = `老師帶讀單字 #${vIdx + 1}｜${VOCAB_DATA[vIdx].word}`;
           return;
@@ -1023,29 +1274,51 @@
           const card = document.getElementById(domId);
           if (card) {
             card.classList.add('is-playing');
-            if (document.getElementById('autoScrollToggle').checked) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            scrollElementIntoViewClean(card);
           }
           document.getElementById('nowPlayingText').textContent = `老師帶讀文法 #${gIdx + 1}｜${GRAMMAR_DATA[gIdx].title}`;
         }
       }
     }
 
-    function playFromCardTimestamp(item) {
+    function startSyncRaf() {
+      if (syncRafId) cancelAnimationFrame(syncRafId);
+      const tick = () => {
+        if (!studioAudio.paused && !studioAudio.ended && !usingSingleTts) {
+          syncActiveTranscriptCard(studioAudio.currentTime);
+          syncRafId = requestAnimationFrame(tick);
+        } else {
+          syncRafId = null;
+        }
+      };
+      syncRafId = requestAnimationFrame(tick);
+    }
+
+    function stopSyncRaf() {
+      if (syncRafId) {
+        cancelAnimationFrame(syncRafId);
+        syncRafId = null;
+      }
+    }
+
+    function playFromCardTimestamp(item, targetSec) {
       const targetIdx = item.part === 'part2' ? 1 : 0;
       const track = STUDIO_TRACKS[targetIdx];
       if (!track) return;
 
+      const seekPos = Number.isFinite(targetSec) ? Math.max(0, targetSec) : Math.max(0, item.startSec);
       cancelSpeechHard();
       studioMode = item.part;
       studioTrackIdx = targetIdx;
       const sameTrack = studioAudio.getAttribute('data-track-src') === track.src;
 
       const seekAndPlay = () => {
-        try { studioAudio.currentTime = Math.max(0, item.startSec); } catch (e) {}
+        try { studioAudio.currentTime = seekPos; } catch (e) {}
         applyAudioRate(speechRate);
-        lastHighlightedId = null;
+        clearHighlights();
         studioAudio.play().then(() => {
-          syncActiveTranscriptCard(item.startSec + 0.05);
+          syncActiveTranscriptCard(seekPos + 0.03);
+          startSyncRaf();
           updatePlayerUI();
         }).catch(() => showToast('請再點一次以啟動音訊'));
       };
@@ -1078,8 +1351,8 @@
       }
       applyAudioRate(speechRate);
     });
-    studioAudio.addEventListener('play', updatePlayerUI);
-    studioAudio.addEventListener('pause', updatePlayerUI);
+    studioAudio.addEventListener('play', () => { updatePlayerUI(); startSyncRaf(); });
+    studioAudio.addEventListener('pause', () => { stopSyncRaf(); updatePlayerUI(); });
     studioAudio.addEventListener('error', () => { showToast('音檔載入失敗，請稍候重試'); updatePlayerUI(); });
     studioAudio.addEventListener('ended', () => {
       if (studioMode === 'all' && studioTrackIdx < STUDIO_TRACKS.length - 1) {
@@ -1113,14 +1386,14 @@
       e.target.classList.toggle('bg-slate-900', hideZh);
       e.target.classList.toggle('text-white', hideZh);
       e.target.textContent = hideZh ? '顯示中文' : '隱藏中文（聽讀訓練）';
-      renderTranscript();
+      document.getElementById('transcriptList').classList.toggle('hide-zh', hideZh);
     });
     document.getElementById('toggleEnBtn').addEventListener('click', (e) => {
       hideEn = !hideEn;
       e.target.classList.toggle('bg-slate-900', hideEn);
       e.target.classList.toggle('text-white', hideEn);
       e.target.textContent = hideEn ? '顯示英文' : '遮蔽英文（口說回想）';
-      renderTranscript();
+      document.getElementById('transcriptList').classList.toggle('hide-en', hideEn);
     });
     document.getElementById('resetProgressBtn').addEventListener('click', () => {
       reviewedSet.clear();
