@@ -49,19 +49,25 @@
       "zh": "大家早安，今天是 12 月 30 日星期三。全台水氣減少，中午前後舒適偏暖約 25 度，北部降雨機率降至 30%–40%、中南部僅 10%。把握今天陽光，因為明天 12/31 跨年夜氣溫會快速下降且越晚越冷，外出跨年務必多加衣物。",
       "tip": "生活片語：bundle up（穿暖一點）、as night falls（入夜後）",
       "startSec": 0.0,
-      "endSec": 33.59,
+      "endSec": 23.56,
       "points": [
         {
           "en": "Good morning, everyone, and welcome to Wednesday, December 30.",
-          "zh": "大家早安，今天是 12 月 30 日星期三。"
+          "zh": "大家早安，今天是 12 月 30 日星期三。",
+          "startSec": 0.0,
+          "endSec": 3.58
         },
         {
           "en": "Moisture is finally easing across Taiwan, bringing comfortable midday highs around 25 degrees, with rain chances down to 30% to 40% in the north and just 10% across central and southern Taiwan.",
-          "zh": "全台水氣減少，中午前後舒適偏暖約 25 度，北部降雨機率降至 30%–40%、中南部僅 10%。"
+          "zh": "全台水氣減少，中午前後舒適偏暖約 25 度，北部降雨機率降至 30%–40%、中南部僅 10%。",
+          "startSec": 3.58,
+          "endSec": 15.78
         },
         {
           "en": "Enjoy the sunshine today, though—because tomorrow's New Year's Eve will turn sharply colder as night falls, so bundle up if you're heading out to celebrate.",
-          "zh": "把握今天陽光，因為明天 12/31 跨年夜氣溫會快速下降且越晚越冷，外出跨年務必多加衣物。"
+          "zh": "把握今天陽光，因為明天 12/31 跨年夜氣溫會快速下降且越晚越冷，外出跨年務必多加衣物。",
+          "startSec": 15.78,
+          "endSec": 23.56
         }
       ]
     },
@@ -74,16 +80,20 @@
       "en": "Turning to Wall Street, all four major U.S. indexes finished lower on thin year-end volume. The Dow edged down 0.05% to 50,455, the Nasdaq fell 0.62% to 24,936, the S&P 500 slipped 0.34% to 7,393, and the SOX Index dropped 1.94% to 9,634.",
       "zh": "看到華爾街，年底交投清淡下美股四大指數全數收黑：道瓊微跌 0.05% 收 50,455 點、那斯達克跌 0.62% 收 24,936 點、標普 500 跌 0.34% 收 7,393 點、費半（SOX Index）大跌 1.94% 收 9,634 點。",
       "tip": "盤面表達：on thin year-end volume（年底量縮交投清淡下）",
-      "startSec": 33.59,
+      "startSec": 23.56,
       "endSec": 48.0,
       "points": [
         {
           "en": "Turning to Wall Street, all four major U.S. indexes finished lower on thin year-end volume.",
-          "zh": "看到華爾街，年底交投清淡下美股四大指數全數收黑。"
+          "zh": "看到華爾街，年底交投清淡下美股四大指數全數收黑。",
+          "startSec": 23.56,
+          "endSec": 29.11
         },
         {
           "en": "The Dow edged down 0.05% to 50,455, the Nasdaq fell 0.62% to 24,936, the S&P 500 slipped 0.34% to 7,393, and the SOX Index dropped 1.94% to 9,634.",
-          "zh": "道瓊微跌 0.05% 收 50,455 點、那斯達克跌 0.62% 收 24,936 點、標普 500 跌 0.34% 收 7,393 點、費半（SOX Index）大跌 1.94% 收 9,634 點。"
+          "zh": "道瓊微跌 0.05% 收 50,455 點、那斯達克跌 0.62% 收 24,936 點、標普 500 跌 0.34% 收 7,393 點、費半（SOX Index）大跌 1.94% 收 9,634 點。",
+          "startSec": 29.11,
+          "endSec": 48.0
         }
       ]
     },
@@ -97,15 +107,19 @@
       "zh": "特別留意標普 500 的重要技術警訊：50 日均線正式跌破 200 日均線，出現經典的「死亡交叉（death cross）」。若多頭未能迅速扭轉，後續技術動能恐面臨明顯逆風。",
       "tip": "技術分析：crossed below（向下跌破）、death cross（死亡交叉）",
       "startSec": 48.0,
-      "endSec": 72.61,
+      "endSec": 62.36,
       "points": [
         {
           "en": "Pay special attention to a major technical warning on the S&P 500: its 50-day moving average just crossed below its 200-day moving average, triggering a classic death cross.",
-          "zh": "特別留意標普 500 的重要技術警訊：50 日均線正式跌破 200 日均線，出現經典的「死亡交叉（death cross）」。"
+          "zh": "特別留意標普 500 的重要技術警訊：50 日均線正式跌破 200 日均線，出現經典的「死亡交叉（death cross）」。",
+          "startSec": 48.0,
+          "endSec": 58.35
         },
         {
           "en": "Unless buyers reverse that quickly, technical momentum could face real headwinds.",
-          "zh": "若多頭未能迅速扭轉，後續技術動能恐面臨明顯逆風。"
+          "zh": "若多頭未能迅速扭轉，後續技術動能恐面臨明顯逆風。",
+          "startSec": 58.35,
+          "endSec": 62.36
         }
       ]
     },
@@ -118,20 +132,26 @@
       "en": "Over in commodities, even with ongoing tanker attacks in the Strait of Hormuz, rising U.S. commercial crude inventories and growing hopes that the Iran conflict could wind down pulled oil lower. WTI crude fell 1.2% to $78.93, while Brent slipped 0.87% to $89.37. Chicago soybeans gained 0.6%.",
       "zh": "大宗商品方面，雖荷姆茲海峽仍有油輪遇襲，但美國商業原油庫存增加且市場預期伊朗戰事有望落幕，油價續跌（WTI 跌 1.2% 收 78.93 美元、布蘭特跌 0.87% 收 89.37 美元）；芝加哥黃豆小漲 0.6%。",
       "tip": "能源詞彙：commercial crude inventories（商業原油庫存）、wind down（逐步收尾）",
-      "startSec": 72.61,
-      "endSec": 91.4,
+      "startSec": 62.36,
+      "endSec": 83.51,
       "points": [
         {
           "en": "Over in commodities, even with ongoing tanker attacks in the Strait of Hormuz, rising U.S. commercial crude inventories and growing hopes that the Iran conflict could wind down pulled oil lower.",
-          "zh": "大宗商品方面，雖荷姆茲海峽仍有油輪遇襲，但美國商業原油庫存增加且市場預期伊朗戰事有望落幕，壓低油價走弱。"
+          "zh": "大宗商品方面，雖荷姆茲海峽仍有油輪遇襲，但美國商業原油庫存增加且市場預期伊朗戰事有望落幕，壓低油價走弱。",
+          "startSec": 62.36,
+          "endSec": 72.61
         },
         {
           "en": "WTI crude fell 1.2% to $78.93, while Brent slipped 0.87% to $89.37.",
-          "zh": "WTI 原油跌 1.2% 收 78.93 美元，布蘭特原油跌 0.87% 收 89.37 美元。"
+          "zh": "WTI 原油跌 1.2% 收 78.93 美元，布蘭特原油跌 0.87% 收 89.37 美元。",
+          "startSec": 72.61,
+          "endSec": 80.89
         },
         {
           "en": "Chicago soybeans gained 0.6%.",
-          "zh": "芝加哥黃豆小漲 0.6%。"
+          "zh": "芝加哥黃豆小漲 0.6%。",
+          "startSec": 80.89,
+          "endSec": 83.51
         }
       ]
     },
@@ -144,20 +164,26 @@
       "en": "Precious metals also slid as the U.S. Dollar Index climbed 0.36% to 106.76—a 22-month high—fueled by expectations of more Federal Reserve rate hikes next year. Gold dropped 1.08% to $3,564, breaking below the $3,600 mark, while silver fell 1% and copper dipped 0.33%. In Europe, trading was quiet, with London's FTSE up 0.07%, France's CAC down 0.06%, and Germany's DAX up 0.15%.",
       "zh": "市場預期聯準會明年續升息，推升美元指數漲 0.36% 至 106.76 創 22 個月新高，壓抑貴金屬全線走弱：黃金跌 1.08% 失守 3,600 美元大關收 3,564 美元、白銀跌 1%、銅跌 0.33%；歐股交投清淡平盤小震盪。",
       "tip": "匯金表達：breaking below the $3,600 mark（跌破 3,600 美元整數關卡）",
-      "startSec": 91.4,
+      "startSec": 83.51,
       "endSec": 120.06,
       "points": [
         {
           "en": "Precious metals also slid as the U.S. Dollar Index climbed 0.36% to 106.76—a 22-month high—fueled by expectations of more Federal Reserve rate hikes next year.",
-          "zh": "市場預期聯準會明年續升息，推升美元指數漲 0.36% 至 106.76 創 22 個月新高，壓抑貴金屬全線走弱。"
+          "zh": "市場預期聯準會明年續升息，推升美元指數漲 0.36% 至 106.76 創 22 個月新高，壓抑貴金屬全線走弱。",
+          "startSec": 83.51,
+          "endSec": 94.99
         },
         {
           "en": "Gold dropped 1.08% to $3,564, breaking below the $3,600 mark, while silver fell 1% and copper dipped 0.33%.",
-          "zh": "黃金跌 1.08% 失守 3,600 美元大關收 3,564 美元，白銀跌 1%，銅跌 0.33%。"
+          "zh": "黃金跌 1.08% 失守 3,600 美元大關收 3,564 美元，白銀跌 1%，銅跌 0.33%。",
+          "startSec": 94.99,
+          "endSec": 108.59
         },
         {
           "en": "In Europe, trading was quiet, with London's FTSE up 0.07%, France's CAC down 0.06%, and Germany's DAX up 0.15%.",
-          "zh": "歐股交投清淡，倫敦 FTSE 漲 0.07%、法國 CAC 跌 0.06%、德國 DAX 漲 0.15%。"
+          "zh": "歐股交投清淡，倫敦 FTSE 漲 0.07%、法國 CAC 跌 0.06%、德國 DAX 漲 0.15%。",
+          "startSec": 108.59,
+          "endSec": 120.06
         }
       ]
     },
@@ -171,19 +197,25 @@
       "zh": "早報頭條聚焦一連串 AI 資安風暴。首先，Alphabet 證實 12/24–25 聖誕假期雲端測試環境遭駭，旗下兩款 AI 模型（Gemini 4 與 Carbon）程式碼遭竊；公司強調已封鎖存取且無用戶資料外洩或竄改跡象，但凸顯前沿 AI 資安隱憂。",
       "tip": "資安詞彙：breached a cloud testing environment（入侵雲端測試環境）、revoked（撤銷權限）",
       "startSec": 120.66,
-      "endSec": 145.13,
+      "endSec": 144.42,
       "points": [
         {
           "en": "Now let's look at a wave of major AI security headlines hitting markets this morning.",
-          "zh": "早報頭條聚焦一連串 AI 資安風暴。"
+          "zh": "早報頭條聚焦一連串 AI 資安風暴。",
+          "startSec": 120.66,
+          "endSec": 125.25
         },
         {
           "en": "First, Google's parent Alphabet confirmed that hackers breached a cloud testing environment over Christmas Eve and Christmas Day, stealing source code for two AI models.",
-          "zh": "首先，Alphabet 證實 12/24–25 聖誕假期雲端測試環境遭駭，旗下兩款 AI 模型（Gemini 4 與 Carbon）程式碼遭竊；"
+          "zh": "首先，Alphabet 證實 12/24–25 聖誕假期雲端測試環境遭駭，旗下兩款 AI 模型（Gemini 4 與 Carbon）程式碼遭竊；",
+          "startSec": 125.25,
+          "endSec": 134.73
         },
         {
           "en": "Alphabet stressed that access has been revoked, with no signs of tampered code or stolen user data, yet it underscores rising cybersecurity risks around frontier AI.",
-          "zh": "公司強調已封鎖存取且無用戶資料外洩或竄改跡象，但凸顯前沿 AI 資安隱憂。"
+          "zh": "公司強調已封鎖存取且無用戶資料外洩或竄改跡象，但凸顯前沿 AI 資安隱憂。",
+          "startSec": 134.73,
+          "endSec": 144.42
         }
       ]
     },
@@ -196,16 +228,20 @@
       "en": "Second, attorneys general from four U.S. states—Rhode Island, Kentucky, New Hampshire, and New Mexico—filed a joint public-nuisance lawsuit against OpenAI, Anthropic, and Meta. Citing current and former AI safety researchers, the states are asking a court for an injunction blocking all three firms from developing or releasing more advanced models until independent safety audits clear them.",
       "zh": "第二，羅德島、肯塔基、新罕布夏與新墨西哥四州檢察官聯手控告 OpenAI、Anthropic 與 Meta 違反公共妨害法，引述現離職安全研究員指控三巨頭未投入足夠資安資源，請求法院頒布禁制令，在獨立安全審查通過前禁止開發或發布更先進模型。",
       "tip": "法律財經：attorneys general（州檢察長）、injunction（禁制令）",
-      "startSec": 145.13,
-      "endSec": 168.8,
+      "startSec": 144.42,
+      "endSec": 168.05,
       "points": [
         {
           "en": "Second, attorneys general from four U.S. states—Rhode Island, Kentucky, New Hampshire, and New Mexico—filed a joint public-nuisance lawsuit against OpenAI, Anthropic, and Meta.",
-          "zh": "第二，羅德島、肯塔基、新罕布夏與新墨西哥四州檢察官聯手控告 OpenAI、Anthropic 與 Meta 違反公共妨害法。"
+          "zh": "第二，羅德島、肯塔基、新罕布夏與新墨西哥四州檢察官聯手控告 OpenAI、Anthropic 與 Meta 違反公共妨害法。",
+          "startSec": 144.42,
+          "endSec": 155.99
         },
         {
           "en": "Citing current and former AI safety researchers, the states are asking a court for an injunction blocking all three firms from developing or releasing more advanced models until independent safety audits clear them.",
-          "zh": "四州引述現離職 AI 安全研究員指控，請求法院頒布禁制令，在獨立安全審查通過前禁止三巨頭開發或發布更先進模型。"
+          "zh": "四州引述現離職 AI 安全研究員指控，請求法院頒布禁制令，在獨立安全審查通過前禁止三巨頭開發或發布更先進模型。",
+          "startSec": 155.99,
+          "endSec": 168.05
         }
       ]
     },
@@ -218,16 +254,20 @@
       "en": "Third, Anthropic's desktop Claude app ran into a privacy storm after reverse-engineering revealed an undisclosed device-scanning module that collected hardware IDs, antivirus status, proxy settings, and even keystroke and mouse counts without user consent. Anthropic said it was for anti-fraud testing and removed the module 33 hours after disclosure.",
       "zh": "第三，Anthropic 桌面版 Claude 爆出隱私風暴：逆向工程發現內建未揭露且無法關閉的設備掃描模組（Arbfinch），暗中收集硬體識別碼、防毒狀態、代理設定及鍵盤滑鼠操作次數；公司稱係反詐欺測試，於曝光 33 小時後移除。",
       "tip": "科技詞彙：reverse-engineering（逆向工程）、without user consent（未經用戶同意）",
-      "startSec": 168.8,
-      "endSec": 190.84,
+      "startSec": 168.05,
+      "endSec": 189.98,
       "points": [
         {
           "en": "Third, Anthropic's desktop Claude app ran into a privacy storm after reverse-engineering revealed an undisclosed device-scanning module that collected hardware IDs, antivirus status, proxy settings, and even keystroke and mouse counts without user consent.",
-          "zh": "第三，Anthropic 桌面版 Claude 爆出隱私風暴：逆向工程發現內建未揭露且無法關閉的設備掃描模組（Arbfinch），暗中收集硬體識別碼、防毒狀態、代理設定及鍵盤滑鼠操作次數；"
+          "zh": "第三，Anthropic 桌面版 Claude 爆出隱私風暴：逆向工程發現內建未揭露且無法關閉的設備掃描模組（Arbfinch），暗中收集硬體識別碼、防毒狀態、代理設定及鍵盤滑鼠操作次數；",
+          "startSec": 168.05,
+          "endSec": 184.62
         },
         {
           "en": "Anthropic said it was for anti-fraud testing and removed the module 33 hours after disclosure.",
-          "zh": "公司稱係反詐欺測試，於曝光 33 小時後移除。"
+          "zh": "公司稱係反詐欺測試，於曝光 33 小時後移除。",
+          "startSec": 184.62,
+          "endSec": 189.98
         }
       ]
     },
@@ -240,12 +280,14 @@
       "en": "On the political front, incoming Democratic congressional leaders summoned the CEOs of SpaceX, OpenAI, Meta, Alphabet, and Anthropic to testify on AI safety on February 9, signaling much tougher regulatory scrutiny ahead compared with the Trump White House.",
       "zh": "政治面上，即將掌權的美國民主黨國會已敲定明年 2 月 9 日舉行 AI 安全聽證會，傳喚馬斯克、奧特曼、祖克柏、皮查伊與阿莫代五大執行長作證，顯示國會對 AI 業者的監管力道將遠比川普白宮更嚴格。",
       "tip": "政經慣用：regulatory scrutiny（監管審查力道）",
-      "startSec": 190.84,
-      "endSec": 206.7,
+      "startSec": 189.98,
+      "endSec": 205.91,
       "points": [
         {
           "en": "On the political front, incoming Democratic congressional leaders summoned the CEOs of SpaceX, OpenAI, Meta, Alphabet, and Anthropic to testify on AI safety on February 9, signaling much tougher regulatory scrutiny ahead compared with the Trump White House.",
-          "zh": "政治面上，即將掌權的美國民主黨國會已敲定明年 2 月 9 日舉行 AI 安全聽證會，傳喚馬斯克、奧特曼、祖克柏、皮查伊與阿莫代五大執行長作證，顯示國會對 AI 業者的監管力道將遠比川普白宮更嚴格。"
+          "zh": "政治面上，即將掌權的美國民主黨國會已敲定明年 2 月 9 日舉行 AI 安全聽證會，傳喚馬斯克、奧特曼、祖克柏、皮查伊與阿莫代五大執行長作證，顯示國會對 AI 業者的監管力道將遠比川普白宮更嚴格。",
+          "startSec": 189.98,
+          "endSec": 205.91
         }
       ]
     },
@@ -258,16 +300,20 @@
       "en": "Meanwhile, gold is wrapping up its worst year in 13 years—down 17% year to date and snapping a three-year winning streak. Why? Markets increasingly treat gold as a liquid cash source to sell first during shocks rather than a safe haven, while high interest rates keep pressure on non-yielding assets.",
       "zh": "黃金今年大跌 17%，創 13 年來最差年度表現、終止 2023–2025 連三年漲勢。主因市場越來越把黃金當「提款機（流動性資產）」遇震盪先變現，加上高利率環境持續壓抑無息資產。",
       "tip": "市場用語：snapping a three-year winning streak（終止連三年漲勢）、non-yielding assets（無息資產）",
-      "startSec": 206.7,
+      "startSec": 205.91,
       "endSec": 225.07,
       "points": [
         {
           "en": "Meanwhile, gold is wrapping up its worst year in 13 years—down 17% year to date and snapping a three-year winning streak.",
-          "zh": "黃金今年大跌 17%，創 13 年來最差年度表現、終止 2023–2025 連三年漲勢。"
+          "zh": "黃金今年大跌 17%，創 13 年來最差年度表現、終止 2023–2025 連三年漲勢。",
+          "startSec": 205.91,
+          "endSec": 214.58
         },
         {
           "en": "Why? Markets increasingly treat gold as a liquid cash source to sell first during shocks rather than a safe haven, while high interest rates keep pressure on non-yielding assets.",
-          "zh": "主因市場越來越把黃金當「提款機（流動性資產）」遇震盪先變現，加上高利率環境持續壓抑無息資產。"
+          "zh": "主因市場越來越把黃金當「提款機（流動性資產）」遇震盪先變現，加上高利率環境持續壓抑無息資產。",
+          "startSec": 214.58,
+          "endSec": 225.07
         }
       ]
     },
@@ -285,7 +331,9 @@
       "points": [
         {
           "en": "Looking into 2027, Wall Street agrees the Federal Reserve will hike rates again, but disagrees sharply on the path: BlackRock is the most hawkish, projecting three straight 25-basis-point hikes early next year; UBS expects hikes in January and March; Goldman Sachs sees two hikes followed by a November cut; and Citigroup forecasts just one hike before three consecutive cuts.",
-          "zh": "展望 2027 利率，華爾街一致認為聯準會將再升息但路徑分歧：貝萊德最鷹（年初連升三碼 75 bps）、瑞銀估 1 月與 3 月各升一碼、高盛估升兩碼後 11 月轉降息、花旗則估僅升一碼後連降三碼。"
+          "zh": "展望 2027 利率，華爾街一致認為聯準會將再升息但路徑分歧：貝萊德最鷹（年初連升三碼 75 bps）、瑞銀估 1 月與 3 月各升一碼、高盛估升兩碼後 11 月轉降息、花旗則估僅升一碼後連降三碼。",
+          "startSec": 225.07,
+          "endSec": 248.47
         }
       ]
     },
@@ -303,23 +351,33 @@
       "points": [
         {
           "en": "Next, UBS released its annual survey of 111 billionaires for 2027.",
-          "zh": "瑞銀公布 2027 年 111 位十億美元富豪年度調查。"
+          "zh": "瑞銀公布 2027 年 111 位十億美元富豪年度調查。",
+          "startSec": 249.07,
+          "endSec": 254.76
         },
         {
           "en": "54% plan to add developed-market equities, 44% favor emerging-market stocks, 41% are adding infrastructure, and 39% each are adding gold and hedge funds.",
-          "zh": "54% 計畫加碼已開發市場股市、44% 青睞新興市場、41% 加碼基建，黃金與避險基金各佔 39%。"
+          "zh": "54% 計畫加碼已開發市場股市、44% 青睞新興市場、41% 加碼基建，黃金與避險基金各佔 39%。",
+          "startSec": 254.76,
+          "endSec": 267.12
         },
         {
           "en": "The big standout on the downside?",
-          "zh": "最明顯被減碼的資產是什麼？"
+          "zh": "最明顯被減碼的資產是什麼？",
+          "startSec": 267.12,
+          "endSec": 269.1
         },
         {
           "en": "Private credit—fewer than 20% plan to add, while 34% plan to cut exposure, the steepest pullback of any asset class.",
-          "zh": "就是「私募信貸（private credit）」——不到 20% 打算加碼，卻有高達 34% 計畫減碼，居各類資產之冠。"
+          "zh": "就是「私募信貸（private credit）」——不到 20% 打算加碼，卻有高達 34% 計畫減碼，居各類資產之冠。",
+          "startSec": 269.1,
+          "endSec": 277.54
         },
         {
           "en": "That could tighten funding for smaller neoclouds that rely heavily on private credit.",
-          "zh": "這可能讓高度仰賴私募信貸融資的新創雲端公司（neoclouds）面臨資金吃緊。"
+          "zh": "這可能讓高度仰賴私募信貸融資的新創雲端公司（neoclouds）面臨資金吃緊。",
+          "startSec": 277.54,
+          "endSec": 282.2
         }
       ]
     },
@@ -337,11 +395,15 @@
       "points": [
         {
           "en": "Over a five-year horizon, 67% of billionaires are bullish on North America, 51% on Asia-Pacific, and 43% on Greater China including Taiwan.",
-          "zh": "拉長至五年，67% 富豪看好北美、51% 亞太、43% 看好含台灣在內的大中華；"
+          "zh": "拉長至五年，67% 富豪看好北美、51% 亞太、43% 看好含台灣在內的大中華；",
+          "startSec": 282.2,
+          "endSec": 292.54
         },
         {
           "en": "Beyond five years, 75% are betting on moonshot themes like space, AI robotics, and human longevity biotech.",
-          "zh": "五年以上則有 75% 看好太空、AI 機器人與延長人類壽命生技等「登月型」前沿題材。"
+          "zh": "五年以上則有 75% 看好太空、AI 機器人與延長人類壽命生技等「登月型」前沿題材。",
+          "startSec": 292.54,
+          "endSec": 300.4
         }
       ]
     },
@@ -359,11 +421,15 @@
       "points": [
         {
           "en": "In corporate finance, Amazon secured an $80 billion five-year credit facility starting in January that it can draw on through 2028.",
-          "zh": "企業融資面，亞馬遜明年 1 月起取得總額 800 億美元、至 2028 年可隨時動用的 5 年期信貸額度；"
+          "zh": "企業融資面，亞馬遜明年 1 月起取得總額 800 億美元、至 2028 年可隨時動用的 5 年期信貸額度；",
+          "startSec": 300.4,
+          "endSec": 308.9
         },
         {
           "en": "However, a short-seller report alleged the financing traces back to NVIDIA, reigniting concerns over circular financing across the AI ecosystem.",
-          "zh": "但放空機構質疑資金來源指向輝達，再度引爆市場對 AI 生態圈「循環融資（circular financing）」的擔憂。"
+          "zh": "但放空機構質疑資金來源指向輝達，再度引爆市場對 AI 生態圈「循環融資（circular financing）」的擔憂。",
+          "startSec": 308.9,
+          "endSec": 317.87
         }
       ]
     },
@@ -377,11 +443,13 @@
       "zh": "上海市公布新版 AI 發展方案，目標總產值達 8,500 億人民幣，重點領域 AI 代理普及率 85%，投入逾 2 萬台具身智慧人形機器人、培育 3,000 家新創與千萬台智慧終端裝置。",
       "tip": "科技政策：unveiled an ambitious roadmap（揭曉雄心勃勃的藍圖）",
       "startSec": 317.87,
-      "endSec": 343.28,
+      "endSec": 335.66,
       "points": [
         {
           "en": "Over in China, Shanghai unveiled an ambitious new AI roadmap targeting 850 billion yuan in AI industry output, 85% AI agent adoption across key sectors, over 20,000 deployed humanoid robots, 3,000 startups, and more than 10 million smart edge devices.",
-          "zh": "上海市公布新版 AI 發展方案，目標總產值達 8,500 億人民幣，重點領域 AI 代理普及率 85%，投入逾 2 萬台具身智慧人形機器人、培育 3,000 家新創與千萬台智慧終端裝置。"
+          "zh": "上海市公布新版 AI 發展方案，目標總產值達 8,500 億人民幣，重點領域 AI 代理普及率 85%，投入逾 2 萬台具身智慧人形機器人、培育 3,000 家新創與千萬台智慧終端裝置。",
+          "startSec": 317.87,
+          "endSec": 335.66
         }
       ]
     },
@@ -394,16 +462,20 @@
       "en": "Meanwhile, the Pentagon officially delisted China's CXMT from its Section 1260H blacklist following the federal court ruling. Because that list would have barred third-party procurement starting in 2027, investors are now asking whether Apple could eventually source memory from CXMT—sending memory stocks lower for a second straight day, with Micron down 4.54% and SK Hynix off 3.42%.",
       "zh": "五角大廈依聯邦法院裁決正式將長鑫存儲除名；因 1260H 原將於 2027 年禁止第三方採購，市場熱議蘋果是否可能採購長鑫記憶體，拖累記憶體股連兩日重挫（美光 -4.54%、SK 海力士 -3.42%）。",
       "tip": "供應鏈詞彙：third-party procurement（第三方採購）、source memory from（向…採購記憶體）",
-      "startSec": 343.28,
-      "endSec": 372.61,
+      "startSec": 335.66,
+      "endSec": 361.42,
       "points": [
         {
           "en": "Meanwhile, the Pentagon officially delisted China's CXMT from its Section 1260H blacklist following the federal court ruling.",
-          "zh": "五角大廈依聯邦法院裁決正式將長鑫存儲除名；"
+          "zh": "五角大廈依聯邦法院裁決正式將長鑫存儲除名；",
+          "startSec": 335.66,
+          "endSec": 343.28
         },
         {
           "en": "Because that list would have barred third-party procurement starting in 2027, investors are now asking whether Apple could eventually source memory from CXMT—sending memory stocks lower for a second straight day, with Micron down 4.54% and SK Hynix off 3.42%.",
-          "zh": "因 1260H 原將於 2027 年禁止第三方採購，市場熱議蘋果是否可能採購長鑫記憶體，拖累記憶體股連兩日重挫（美光 -4.54%、SK 海力士 -3.42%）。"
+          "zh": "因 1260H 原將於 2027 年禁止第三方採購，市場熱議蘋果是否可能採購長鑫記憶體，拖累記憶體股連兩日重挫（美光 -4.54%、SK 海力士 -3.42%）。",
+          "startSec": 343.28,
+          "endSec": 361.42
         }
       ]
     },
@@ -416,20 +488,26 @@
       "en": "Finally, Asian equities closed higher yesterday: Shanghai rose 0.25%, Shenzhen gained 0.42%, and Hong Kong's Hang Seng added 0.5%. In Taipei, the TAIEX opened higher and surged 904 points, or 2.39%, to 38,774 on thin turnover of NT$545.1 billion—a third straight day below NT$600 billion—while OTC jumped 4.14%. Overnight, Taiwan index futures pulled back 370 points to 38,709, and Academia Sinica forecast a strong 7.16% GDP growth rate for Taiwan next year.",
       "zh": "昨日亞股齊揚（上證 +0.25%、深證 +0.42%、恆生 +0.5%）。台股開高走高大漲 904 點（+2.39%）收 38,774 點，量縮 5,451 億連三日低於 6,000 億，OTC 勁揚 4.14%；夜盤隨美股拉回 370 點收 38,709 點；中研院最新預估台灣明年 GDP 成長率達 7.16%。",
       "tip": "盤面句型：opened higher and surged（開高走高大漲）、pulled back（拉回修正）",
-      "startSec": 372.61,
+      "startSec": 361.42,
       "endSec": 403.17,
       "points": [
         {
           "en": "Finally, Asian equities closed higher yesterday: Shanghai rose 0.25%, Shenzhen gained 0.42%, and Hong Kong's Hang Seng added 0.5%.",
-          "zh": "最後看到昨日亞股齊揚：上證漲 0.25%、深證漲 0.42%、香港恆生漲 0.5%。"
+          "zh": "最後看到昨日亞股齊揚：上證漲 0.25%、深證漲 0.42%、香港恆生漲 0.5%。",
+          "startSec": 361.42,
+          "endSec": 372.61
         },
         {
           "en": "In Taipei, the TAIEX opened higher and surged 904 points, or 2.39%, to 38,774 on thin turnover of NT$545.1 billion—a third straight day below NT$600 billion—while OTC jumped 4.14%.",
-          "zh": "台股開高走高大漲 904 點（+2.39%）收 38,774 點，成交量僅 5,451 億連三日低於 6,000 億，OTC 櫃買指數勁揚 4.14%。"
+          "zh": "台股開高走高大漲 904 點（+2.39%）收 38,774 點，成交量僅 5,451 億連三日低於 6,000 億，OTC 櫃買指數勁揚 4.14%。",
+          "startSec": 372.61,
+          "endSec": 390.57
         },
         {
           "en": "Overnight, Taiwan index futures pulled back 370 points to 38,709, and Academia Sinica forecast a strong 7.16% GDP growth rate for Taiwan next year.",
-          "zh": "夜盤台指期隨美股拉回 370 點收 38,709 點；中研院最新預估台灣明年 GDP 成長率達 7.16%。"
+          "zh": "夜盤台指期隨美股拉回 370 點收 38,709 點；中研院最新預估台灣明年 GDP 成長率達 7.16%。",
+          "startSec": 390.57,
+          "endSec": 403.17
         }
       ]
     },
@@ -447,15 +525,21 @@
       "points": [
         {
           "en": "Welcome back! Joining us is securities and futures analyst Weng Wei-Chieh.",
-          "zh": "歡迎回來！今天邀請到證期雙照分析師翁偉捷。"
+          "zh": "歡迎回來！今天邀請到證期雙照分析師翁偉捷。",
+          "startSec": 0.0,
+          "endSec": 5.03
         },
         {
           "en": "Yesterday the TAIEX rallied 904 points to 38,774 on thin turnover of NT$545 billion, while OTC jumped over 4%—then night futures slipped 370 points after Wall Street fell again.",
-          "zh": "台股昨天量縮 5,451 億大漲 904 點、OTC 漲逾 4%，但凌晨隨美股連跌，夜盤回吐 370 點。"
+          "zh": "台股昨天量縮 5,451 億大漲 904 點、OTC 漲逾 4%，但凌晨隨美股連跌，夜盤回吐 370 點。",
+          "startSec": 5.03,
+          "endSec": 22.59
         },
         {
           "en": "With just two trading days left before New Year's, how do you read Taipei's setup heading into 2027?",
-          "zh": "距離跨年只剩兩個交易日，進入 2027 年的台股格局你怎麼看？"
+          "zh": "距離跨年只剩兩個交易日，進入 2027 年的台股格局你怎麼看？",
+          "startSec": 22.59,
+          "endSec": 28.45
         }
       ]
     },
@@ -473,23 +557,33 @@
       "points": [
         {
           "en": "Happy New Year, everyone!",
-          "zh": "大家新年快樂！"
+          "zh": "大家新年快樂！",
+          "startSec": 28.45,
+          "endSec": 29.93
         },
         {
           "en": "Right now Taipei is in a classic low-volume consolidation.",
-          "zh": "台股目前正處於典型的量縮震盪整理格局。"
+          "zh": "台股目前正處於典型的量縮震盪整理格局。",
+          "startSec": 29.93,
+          "endSec": 34.14
         },
         {
           "en": "Thin volume in late December and ahead of Lunar New Year is completely normal over the past 10 to 15 years.",
-          "zh": "近 10 到 15 年來，12 月底與農曆年前量縮都是完全正常的現象。"
+          "zh": "近 10 到 15 年來，12 月底與農曆年前量縮都是完全正常的現象。",
+          "startSec": 34.14,
+          "endSec": 39.93
         },
         {
           "en": "Without volume, though, you can't expect prices to punch straight through heavy overhead resistance at 38,000, 42,000, or 46,000—each level is roughly 2,000 points apart.",
-          "zh": "不過沒量就別期待指數直接衝破 38,000、42,000、46,000 每關相距約 2,000 點的沉重上檔反壓。"
+          "zh": "不過沒量就別期待指數直接衝破 38,000、42,000、46,000 每關相距約 2,000 點的沉重上檔反壓。",
+          "startSec": 39.93,
+          "endSec": 50.96
         },
         {
           "en": "It's much healthier to digest that trapped supply with time rather than forcing a breakout.",
-          "zh": "與其強行突破，不如「以時間換取空間」慢慢消化套牢賣壓，走法會健康得多。"
+          "zh": "與其強行突破，不如「以時間換取空間」慢慢消化套牢賣壓，走法會健康得多。",
+          "startSec": 50.96,
+          "endSec": 55.86
         }
       ]
     },
@@ -507,7 +601,9 @@
       "points": [
         {
           "en": "So you wouldn't call the rebound since November 6 a confirmed bottom yet?",
-          "zh": "所以 11 月 6 日見低點反彈至今，你還不認為這是確認打底成功？"
+          "zh": "所以 11 月 6 日見低點反彈至今，你還不認為這是確認打底成功？",
+          "startSec": 55.86,
+          "endSec": 60.17
         }
       ]
     },
@@ -525,23 +621,33 @@
       "points": [
         {
           "en": "Not yet! To confirm a real double bottom, we need to break the bearish pattern by clearing prior swing highs—first the July 30 M-top neckline around 39,400, and ideally 40,000 to 42,000.",
-          "zh": "還沒！要確認真正的雙腳底，必須先打破空方慣性並突破前高——首先是 7/30 M 頭頸線 39,400，最好站穩 40,000 到 42,000。"
+          "zh": "還沒！要確認真正的雙腳底，必須先打破空方慣性並突破前高——首先是 7/30 M 頭頸線 39,400，最好站穩 40,000 到 42,000。",
+          "startSec": 60.17,
+          "endSec": 73.19
         },
         {
           "en": "Right now I joke that it looks like a Captain Hook bottom—only one leg up to the knee!",
-          "zh": "現在我都開玩笑說這像「虎克船長底」——只有一隻腳而且只到膝蓋！"
+          "zh": "現在我都開玩笑說這像「虎克船長底」——只有一隻腳而且只到膝蓋！",
+          "startSec": 73.19,
+          "endSec": 78.52
         },
         {
           "en": "Even more importantly, zoom out to the weekly chart: Taipei is forming a broad head-and-shoulders right shoulder.",
-          "zh": "更重要的是拉大看週線格局：台股目前正在構築大型頭肩頂的右肩。"
+          "zh": "更重要的是拉大看週線格局：台股目前正在構築大型頭肩頂的右肩。",
+          "startSec": 78.52,
+          "endSec": 85.97
         },
         {
           "en": "That makes 36,000—and the December low near 34,847—a must-hold floor.",
-          "zh": "這讓 36,000（以及 12 月低點 34,847 附近）成為必守防線。"
+          "zh": "這讓 36,000（以及 12 月低點 34,847 附近）成為必守防線。",
+          "startSec": 85.97,
+          "endSec": 92.41
         },
         {
           "en": "If 36,000 breaks cleanly, a major weekly top gets confirmed.",
-          "zh": "一旦 36,000 明確跌破，週線大型頭部就會正式確立。"
+          "zh": "一旦 36,000 明確跌破，週線大型頭部就會正式確立。",
+          "startSec": 92.41,
+          "endSec": 96.76
         }
       ]
     },
@@ -555,11 +661,13 @@
       "zh": "跨完年後如果要打破這種量縮磨人的僵局，需要哪些關鍵條件？",
       "tip": "道地問句：break out of this stalemate（打破僵局）",
       "startSec": 96.76,
-      "endSec": 99.98,
+      "endSec": 101.09,
       "points": [
         {
           "en": "What will it take after New Year's to break out of this stalemate?",
-          "zh": "跨完年後如果要打破這種量縮磨人的僵局，需要哪些關鍵條件？"
+          "zh": "跨完年後如果要打破這種量縮磨人的僵局，需要哪些關鍵條件？",
+          "startSec": 96.76,
+          "endSec": 101.09
         }
       ]
     },
@@ -572,16 +680,20 @@
       "en": "Three things: first, foreign investors returning with real volume; second, the Taiwan dollar holding firmer than 33.2 per U.S. dollar so we know capital isn't fleeing; and third, financials stepping up alongside tech. Lately financials have barely matched the broader index—pressured by rising funding costs squeezing net interest margins, rich price-to-book valuations, and mounting cybersecurity worries.",
       "zh": "三件事：一、外資歸隊連續回補放大成交量；二、新台幣不能貶破 33.2（前低 33.19）確認資金未外流；三、電子金融雙主軸並進。但近期金融股明顯偏弱，受利率創 17 年高壓縮利差、股價淨值比偏高與資安疑慮三重夾擊。",
       "tip": "基本面句型：squeezing net interest margins（壓縮淨利差）、rich price-to-book valuations（股價淨值比偏高）",
-      "startSec": 99.98,
+      "startSec": 101.09,
       "endSec": 127.37,
       "points": [
         {
           "en": "Three things: first, foreign investors returning with real volume; second, the Taiwan dollar holding firmer than 33.2 per U.S. dollar so we know capital isn't fleeing; and third, financials stepping up alongside tech.",
-          "zh": "看三件事：第一，外資歸隊帶動實質成交量；第二，新台幣守穩 33.2 以上確認資金沒外逃；第三，金融股與電子股同步轉強。"
+          "zh": "看三件事：第一，外資歸隊帶動實質成交量；第二，新台幣守穩 33.2 以上確認資金沒外逃；第三，金融股與電子股同步轉強。",
+          "startSec": 101.09,
+          "endSec": 116.42
         },
         {
           "en": "Lately financials have barely matched the broader index—pressured by rising funding costs squeezing net interest margins, rich price-to-book valuations, and mounting cybersecurity worries.",
-          "zh": "但近期金融股表現連大盤都跟不上，受到資金成本上升壓縮利差、股價淨值比偏高，以及資安疑慮升溫的三重夾擊。"
+          "zh": "但近期金融股表現連大盤都跟不上，受到資金成本上升壓縮利差、股價淨值比偏高，以及資安疑慮升溫的三重夾擊。",
+          "startSec": 116.42,
+          "endSec": 127.37
         }
       ]
     },
@@ -599,11 +711,15 @@
       "points": [
         {
           "en": "Let me clarify one point on financials: banks' current earnings are still solid, yet eight of the top ten U.S. banks have fallen into a bear market!",
-          "zh": "補充說明金融股：銀行目前獲利依然亮眼，但美國前十大銀行竟有八家股價跌入熊市！"
+          "zh": "補充說明金融股：銀行目前獲利依然亮眼，但美國前十大銀行竟有八家股價跌入熊市！",
+          "startSec": 127.97,
+          "endSec": 136.13
         },
         {
           "en": "That's because investors fear banks will be the first major target of AI-era cyberattacks, forcing huge cybersecurity spending with no guarantee of full protection.",
-          "zh": "主因市場擔心銀行首當其衝成為 AI 時代駭客攻擊目標，被迫大幅加碼資安支出卻未必防得住。"
+          "zh": "主因市場擔心銀行首當其衝成為 AI 時代駭客攻擊目標，被迫大幅加碼資安支出卻未必防得住。",
+          "startSec": 136.13,
+          "endSec": 144.51
         }
       ]
     },
@@ -621,23 +737,33 @@
       "points": [
         {
           "en": "Exactly—that's the forward threat markets are pricing in.",
-          "zh": "沒錯，市場正在提前定價這個未來的威脅。"
+          "zh": "沒錯，市場正在提前定價這個未來的威脅。",
+          "startSec": 144.51,
+          "endSec": 147.92
         },
         {
           "en": "And now look at tech for 2027: we're seeing a fascinating paradox.",
-          "zh": "再看到 2027 年的科技股：目前出現一個很有趣的悖論。"
+          "zh": "再看到 2027 年的科技股：目前出現一個很有趣的悖論。",
+          "startSec": 147.92,
+          "endSec": 152.55
         },
         {
           "en": "Wall Street still forecasts solid double-digit EPS growth for AI and tech, yet forward price-to-earnings multiples refuse to expand.",
-          "zh": "華爾街仍預估 AI 與科技股 EPS 維持雙位數成長，但前瞻本益比（forward P/E）卻遲遲無法擴張。"
+          "zh": "華爾街仍預估 AI 與科技股 EPS 維持雙位數成長，但前瞻本益比（forward P/E）卻遲遲無法擴張。",
+          "startSec": 152.55,
+          "endSec": 160.99
         },
         {
           "en": "Why? Because of regulatory and political valuation discounts!",
-          "zh": "為什麼？因為面臨「監管與政治估值折價」！"
+          "zh": "為什麼？因為面臨「監管與政治估值折價」！",
+          "startSec": 160.99,
+          "endSec": 164.41
         },
         {
           "en": "With the strict chip export bill taking effect after New Year's and an incoming Democratic Congress scrutinizing AI safety and data-center rules, tech earnings can keep growing while stock prices struggle to beat 2026 highs.",
-          "zh": "隨著嚴格的晶片出口法案元旦後上路，加上即將掌權的民主黨國會緊盯 AI 安全與資料中心規範，科技股獲利雖能續增，股價卻很難突破 2026 年高點。"
+          "zh": "隨著嚴格的晶片出口法案元旦後上路，加上即將掌權的民主黨國會緊盯 AI 安全與資料中心規範，科技股獲利雖能續增，股價卻很難突破 2026 年高點。",
+          "startSec": 164.41,
+          "endSec": 176.65
         }
       ]
     },
@@ -655,7 +781,9 @@
       "points": [
         {
           "en": "Yet most Wall Street houses still have fairly upbeat S&P 500 targets for next year, don't they?",
-          "zh": "不過多數華爾街投行對明年標普 500 的目標價看起來還是偏樂觀，對吧？"
+          "zh": "不過多數華爾街投行對明年標普 500 的目標價看起來還是偏樂觀，對吧？",
+          "startSec": 176.65,
+          "endSec": 182.64
         }
       ]
     },
@@ -669,15 +797,19 @@
       "zh": "沒錯，多數落在 7,800–8,000 以上，德銀最樂觀看 9,000，僅美銀 Hartnett 保守看 6,666、極端經濟學家看 5,500。但關鍵在於多頭敘事已從「估值擴張」轉為檢驗「能否大規模變現（monetization）」。",
       "tip": "年度轉折句：no longer about A — it's about B（不再是關於 A，而是關於 B）",
       "startSec": 182.64,
-      "endSec": 202.07,
+      "endSec": 205.17,
       "points": [
         {
           "en": "They do—most sit around 7,800 to 8,000-plus, with Deutsche Bank way up at 9,000, while Bank of America's Michael Hartnett is cautious at 6,666 and one extreme economist sees 5,500.",
-          "zh": "沒錯，多數落在 7,800–8,000 以上，德銀最樂觀看 9,000，僅美銀 Hartnett 保守看 6,666、極端經濟學家看 5,500。"
+          "zh": "沒錯，多數落在 7,800–8,000 以上，德銀最樂觀看 9,000，僅美銀 Hartnett 保守看 6,666、極端經濟學家看 5,500。",
+          "startSec": 182.64,
+          "endSec": 195.59
         },
         {
           "en": "But notice the shift inside that bullish narrative: 2027 is no longer about valuation expansion—it's about proving large-scale AI monetization.",
-          "zh": "但關鍵在於多頭敘事已從「估值擴張」轉為檢驗「能否大規模變現（monetization）」。"
+          "zh": "但關鍵在於多頭敘事已從「估值擴張」轉為檢驗「能否大規模變現（monetization）」。",
+          "startSec": 195.59,
+          "endSec": 205.17
         }
       ]
     },
@@ -690,12 +822,14 @@
       "en": "And beyond AI software monetization, you're also watching cybersecurity and U.S. power grids closely?",
       "zh": "除了 AI 軟體變現之外，你也非常關注資安與美國電網設備汰換？",
       "tip": "銜接問句：beyond A, you're also watching B closely",
-      "startSec": 202.07,
+      "startSec": 205.17,
       "endSec": 211.26,
       "points": [
         {
           "en": "And beyond AI software monetization, you're also watching cybersecurity and U.S. power grids closely?",
-          "zh": "除了 AI 軟體變現之外，你也非常關注資安與美國電網設備汰換？"
+          "zh": "除了 AI 軟體變現之外，你也非常關注資安與美國電網設備汰換？",
+          "startSec": 205.17,
+          "endSec": 211.26
         }
       ]
     },
@@ -713,11 +847,15 @@
       "points": [
         {
           "en": "Yes! Aging U.S. transmission lines lose huge amounts of electricity during delivery, and peak winter demand could expose that bottleneck fast.",
-          "zh": "對！美國老舊輸配電網在電力傳輸過程中耗損嚴重，冬季用電尖峰恐讓缺電瓶頸迅速浮現。"
+          "zh": "對！美國老舊輸配電網在電力傳輸過程中耗損嚴重，冬季用電尖峰恐讓缺電瓶頸迅速浮現。",
+          "startSec": 211.26,
+          "endSec": 219.21
         },
         {
           "en": "Replacing grid equipment and building dedicated power for data centers is a massive opportunity—just watch out for supply-chain bottlenecks in heavy electrical gear that could delay project timelines.",
-          "zh": "汰換電網設備與為資料中心打造專屬電力是龐大商機，但要留意重電設備供應鏈產能瓶頸可能導致專案時程遞延。"
+          "zh": "汰換電網設備與為資料中心打造專屬電力是龐大商機，但要留意重電設備供應鏈產能瓶頸可能導致專案時程遞延。",
+          "startSec": 219.21,
+          "endSec": 228.81
         }
       ]
     },
@@ -735,7 +873,9 @@
       "points": [
         {
           "en": "So if tech multiples are capped by regulatory discounts, how are Wall Street investment banks actually positioning equity portfolios for 2027?",
-          "zh": "既然科技股估值受監管折價壓抑，華爾街投行 2027 年的股票投資組合實際上是怎麼配置的？"
+          "zh": "既然科技股估值受監管折價壓抑，華爾街投行 2027 年的股票投資組合實際上是怎麼配置的？",
+          "startSec": 229.41,
+          "endSec": 238.27
         }
       ]
     },
@@ -753,11 +893,15 @@
       "points": [
         {
           "en": "They're trimming their tech overweight from 2026 and spreading equity exposure evenly across five sectors—roughly 20% each in tech, healthcare, industrials, financials, and energy.",
-          "zh": "他們普遍下修 2026 年過高的科技股比重，把股票部位平均分散到五大板塊：科技、醫療、工業、金融、能源各約 20%。"
+          "zh": "他們普遍下修 2026 年過高的科技股比重，把股票部位平均分散到五大板塊：科技、醫療、工業、金融、能源各約 20%。",
+          "startSec": 238.27,
+          "endSec": 249.67
         },
         {
           "en": "Instead of going all-in on tech, diversification is the name of the game.",
-          "zh": "不再單押科技，全面分散才是明年主軸。"
+          "zh": "不再單押科技，全面分散才是明年主軸。",
+          "startSec": 249.67,
+          "endSec": 253.47
         }
       ]
     },
@@ -771,15 +915,19 @@
       "zh": "那總經行事曆呢？你特別點出 2027 年前四個月將是金融市場的密集壓力測試。",
       "tip": "總經詞彙：macro calendar（總經行事曆）、stress test（壓力測試）",
       "startSec": 253.47,
-      "endSec": 263.48,
+      "endSec": 259.43,
       "points": [
         {
           "en": "And what about the macro calendar?",
-          "zh": "那總經行事曆呢？"
+          "zh": "那總經行事曆呢？",
+          "startSec": 253.47,
+          "endSec": 255.6
         },
         {
           "en": "You flagged the first four months of 2027 as a major stress test for financial markets.",
-          "zh": "你特別點出 2027 年前四個月將是金融市場的密集壓力測試。"
+          "zh": "你特別點出 2027 年前四個月將是金融市場的密集壓力測試。",
+          "startSec": 255.6,
+          "endSec": 259.43
         }
       ]
     },
@@ -792,28 +940,38 @@
       "en": "Right—look at how packed January through April is. In January, we get Democratic tariff hearings, the chip bill taking effect, and the January 27 Fed meeting where markets expect a rate hike. Most forecasts expect hikes to wrap up by spring and cuts to start in the second half—though personally I doubt the Fed cuts next year. Then in March, we hit the U.S. debt-ceiling X-date around March 19, risking a government shutdown deadlock that could drag on until August or even October, alongside another Fed meeting. And in April, France's presidential election brings Eurozone fiscal worries right back to the surface, plus yet another Fed meeting.",
       "zh": "1 到 4 月考驗超密集：1 月有民主黨關稅聽證、晶片法案生效與 1/27 聯準會會議（市場估升息，我個人認為明年難降息）；3/19 撞上美國債務上限耗盡日，關門僵局恐一路拖到 8 月甚至 10 月；4 月又有法國總統大選與歐元區財政隱憂加上 FOMC。",
       "tip": "政經關鍵字：debt-ceiling X-date（債務上限耗盡日）、government shutdown deadlock（政府關門僵局）",
-      "startSec": 263.48,
+      "startSec": 259.43,
       "endSec": 295.33,
       "points": [
         {
           "en": "Right—look at how packed January through April is.",
-          "zh": "沒錯，看看明年 1 月到 4 月行程有多密集。"
+          "zh": "沒錯，看看明年 1 月到 4 月行程有多密集。",
+          "startSec": 259.43,
+          "endSec": 263.48
         },
         {
           "en": "In January, we get Democratic tariff hearings, the chip bill taking effect, and the January 27 Fed meeting where markets expect a rate hike.",
-          "zh": "1 月有民主黨關稅聽證會、晶片法案生效，以及市場預期會升息的 1/27 聯準會會議。"
+          "zh": "1 月有民主黨關稅聽證會、晶片法案生效，以及市場預期會升息的 1/27 聯準會會議。",
+          "startSec": 263.48,
+          "endSec": 271.3
         },
         {
           "en": "Most forecasts expect hikes to wrap up by spring and cuts to start in the second half—though personally I doubt the Fed cuts next year.",
-          "zh": "多數預測認為升息將在春季結束、下半年轉向降息——但我個人懷疑聯準會明年根本不會降息。"
+          "zh": "多數預測認為升息將在春季結束、下半年轉向降息——但我個人懷疑聯準會明年根本不會降息。",
+          "startSec": 271.3,
+          "endSec": 278.58
         },
         {
           "en": "Then in March, we hit the U.S. debt-ceiling X-date around March 19, risking a government shutdown deadlock that could drag on until August or even October, alongside another Fed meeting.",
-          "zh": "接著 3/19 附近會撞上美國債務上限 X-date，引發可能一路拖到 8 月甚至 10 月的政府關門僵局，同月還有一場 FOMC 會議。"
+          "zh": "接著 3/19 附近會撞上美國債務上限 X-date，引發可能一路拖到 8 月甚至 10 月的政府關門僵局，同月還有一場 FOMC 會議。",
+          "startSec": 278.58,
+          "endSec": 288.3
         },
         {
           "en": "And in April, France's presidential election brings Eurozone fiscal worries right back to the surface, plus yet another Fed meeting.",
-          "zh": "到了 4 月，法國總統大選將讓歐元區財政隱憂再度浮上檯面，而且當月又有一場聯準會會議。"
+          "zh": "到了 4 月，法國總統大選將讓歐元區財政隱憂再度浮上檯面，而且當月又有一場聯準會會議。",
+          "startSec": 288.3,
+          "endSec": 295.33
         }
       ]
     },
@@ -831,7 +989,9 @@
       "points": [
         {
           "en": "With rising borrowing costs and all those fiscal flashpoints, how should investors handle bonds?",
-          "zh": "在借貸成本攀升加上這麼多財政未爆彈下，債券部位該怎麼操作？"
+          "zh": "在借貸成本攀升加上這麼多財政未爆彈下，債券部位該怎麼操作？",
+          "startSec": 295.33,
+          "endSec": 301.3
         }
       ]
     },
@@ -849,19 +1009,27 @@
       "points": [
         {
           "en": "Stay away from long-duration bonds!",
-          "zh": "務必避開長天期債券！"
+          "zh": "務必避開長天期債券！",
+          "startSec": 301.3,
+          "endSec": 303.35
         },
         {
           "en": "Recent two-year, five-year, and seven-year Treasury auctions were all weak—clearing at 4.86% for the two-year, 4.88% for the five-year, and nearly 5% for the seven-year, right up against a 5.1% ten-year yield.",
-          "zh": "近期 2 年、5 年、7 年期美債拍賣皆偏弱——2 年期得標利率 4.86%、5 年期 4.88%、7 年期逼近 5%，已緊貼 10 年期 5.1% 的水準。"
+          "zh": "近期 2 年、5 年、7 年期美債拍賣皆偏弱——2 年期得標利率 4.86%、5 年期 4.88%、7 年期逼近 5%，已緊貼 10 年期 5.1% 的水準。",
+          "startSec": 303.35,
+          "endSec": 316.12
         },
         {
           "en": "As short-end yields surge on Fed hike bets, the curve is flattening toward renewed inversion, risking tighter corporate funding and liquidity.",
-          "zh": "隨著升息預期推升短端利率，殖利率曲線再度趨平並逼近倒掛，恐威脅企業融資與市場流動性。"
+          "zh": "隨著升息預期推升短端利率，殖利率曲線再度趨平並逼近倒掛，恐威脅企業融資與市場流動性。",
+          "startSec": 316.12,
+          "endSec": 323.2
         },
         {
           "en": "Wall Street's clear preference for 2027 is short-duration—one to three years—in Treasuries and high-grade corporate bonds.",
-          "zh": "華爾街對 2027 年債市的明確首選是 1–3 年期短天期（short-duration）美債與高評級企業債。"
+          "zh": "華爾街對 2027 年債市的明確首選是 1–3 年期短天期（short-duration）美債與高評級企業債。",
+          "startSec": 323.2,
+          "endSec": 329.42
         }
       ]
     }
