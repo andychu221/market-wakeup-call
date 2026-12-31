@@ -1,0 +1,1219 @@
+{
+  "date": "2026-12-31",
+  "displayDate": "2026.12.31 週四",
+  "title": "安聯胡韡耀談「一週美股瞭望：多便宜才算便宜、AI 胃納量與 2027 資本紀律」",
+  "subtitle": "第一段：陳鳳馨 金融市場財經新聞即時評析（鷹派 FOMC 紀要、2027 十大灰天鵝、Google TPU 逼平輝達）× 第二段：安聯投信產品經理 胡韡耀 Jeffrey〈一週美股瞭望〉",
+  "host": "陳鳳馨",
+  "guest": "安聯投信產品經理 胡韡耀 Jeffrey",
+  "youtubeUrl": "https://www.youtube.com/watch?v=loPaQeGc7BI",
+  "coachIntro": "2026 跨年封關完整 51 分鐘節目全覆蓋版（第一段 06:26 + 第二段 05:04 + 老師完整帶讀 10 單字與 5 文法 05:47），採用逐句中英條列＋口語數字靜音精準對齊，支援 60fps 橘色粗體單字同步高亮與自動捲動，預設 0.90x（0.70x–1.00x 滑軌），附 7 題全英文實戰測驗。",
+  "snapshot": [
+    {
+      "label": "道瓊 / S&P 500",
+      "value": "49,962",
+      "sub": "(-0.98% / SOX -1.49%)",
+      "color": "rose"
+    },
+    {
+      "label": "DXY / WTI 原油",
+      "value": "106.90",
+      "sub": "/ WTI $76.36 (-3.26%)",
+      "color": "amber"
+    },
+    {
+      "label": "台股昨量縮拉尾盤",
+      "value": "39,075",
+      "sub": "(+301 / 量 4,750 億)",
+      "color": "emerald"
+    },
+    {
+      "label": "封關夜盤 / 人民幣",
+      "value": "-720 點",
+      "sub": "/ CNY 6.6998 (4.5年高)",
+      "color": "sky"
+    }
+  ],
+  "audioDurations": {
+    "part1": "06:26",
+    "part2": "05:04",
+    "coach": "05:47"
+  },
+  "transcript": [
+    {
+      "id": "p1-1",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "2026 跨年夜天氣：白天晴暖看夕陽、入夜北東轉濕冷",
+      "tip": "天氣表達：a great shot at（很有希望看到）、turn wet and sharply colder（轉濕且驟冷）",
+      "points": [
+        {
+          "en": "Good morning, everyone, and welcome to Thursday, December 31—the final day of 2026!",
+          "zh": "大家早安，今天是 12 月 31 日星期四，2026 年的最後一天！",
+          "startSec": 0.0,
+          "endSec": 6.05
+        },
+        {
+          "en": "Daytime weather across Taiwan stays sunny and mild, with highs from 17 to 27 degrees and low rain chances, giving central and southern Taiwan a great shot at seeing the year's last sunset.",
+          "zh": "今天白天全台晴朗穩定，高溫約 17 到 27 度且降雨機率低，中南部很有機會看到今年最後一道夕陽。",
+          "startSec": 6.05,
+          "endSec": 16.83
+        },
+        {
+          "en": "Heading into tonight's New Year's Eve countdown, though, northern and eastern Taiwan turn wet and sharply colder, with rain chances jumping to 70% to 80% and lows dropping to 13 or 14 degrees—so dress warmly if you're heading out!",
+          "zh": "不過今晚跨年北部與東部會轉雨且氣溫驟降，降雨機率衝高至 70%–80%、低溫下探 13–14 度，外出跨年務必穿暖！",
+          "startSec": 16.83,
+          "endSec": 30.02
+        }
+      ],
+      "en": "Good morning, everyone, and welcome to Thursday, December 31—the final day of 2026! Daytime weather across Taiwan stays sunny and mild, with highs from 17 to 27 degrees and low rain chances, giving central and southern Taiwan a great shot at seeing the year's last sunset. Heading into tonight's New Year's Eve countdown, though, northern and eastern Taiwan turn wet and sharply colder, with rain chances jumping to 70% to 80% and lows dropping to 13 or 14 degrees—so dress warmly if you're heading out!",
+      "zh": "大家早安，今天是 12 月 31 日星期四，2026 年的最後一天！今天白天全台晴朗穩定，高溫約 17 到 27 度且降雨機率低，中南部很有機會看到今年最後一道夕陽。不過今晚跨年北部與東部會轉雨且氣溫驟降，降雨機率衝高至 70%–80%、低溫下探 13–14 度，外出跨年務必穿暖！",
+      "startSec": 0.0,
+      "endSec": 30.02
+    },
+    {
+      "id": "p1-2",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "美股開平高走低收黑、道瓊跌破五萬點、費半跌 1.49%",
+      "tip": "盤面慣用法：opened flat to higher before sliding into the close（開平高盤後一路走低收黑）",
+      "points": [
+        {
+          "en": "Turning to Wall Street, all four major U.S. indexes opened flat to higher before sliding into the close.",
+          "zh": "看到華爾街，美股四大指數開平高盤後一路走低、全數收黑。",
+          "startSec": 30.02,
+          "endSec": 35.81
+        },
+        {
+          "en": "The Dow tumbled 493 points, or 0.98%, to 49,962, slipping back below 50,000.",
+          "zh": "道瓊大跌 493 點（-0.98%）收 49,962 點，跌破五萬點大關。",
+          "startSec": 35.81,
+          "endSec": 43.93
+        },
+        {
+          "en": "The Nasdaq fell 0.83% to 24,729, the S&P 500 lost 0.84% to 7,331, and the SOX Index dropped 1.49% to 9,491.",
+          "zh": "那斯達克跌 0.83% 收 24,729 點、標普 500 跌 0.84% 收 7,331 點、費半（SOX Index）跌 1.49% 收 9,491 點。",
+          "startSec": 43.93,
+          "endSec": 58.28
+        }
+      ],
+      "en": "Turning to Wall Street, all four major U.S. indexes opened flat to higher before sliding into the close. The Dow tumbled 493 points, or 0.98%, to 49,962, slipping back below 50,000. The Nasdaq fell 0.83% to 24,729, the S&P 500 lost 0.84% to 7,331, and the SOX Index dropped 1.49% to 9,491.",
+      "zh": "看到華爾街，美股四大指數開平高盤後一路走低、全數收黑。道瓊大跌 493 點（-0.98%）收 49,962 點，跌破五萬點大關。那斯達克跌 0.83% 收 24,729 點、標普 500 跌 0.84% 收 7,331 點、費半（SOX Index）跌 1.49% 收 9,491 點。",
+      "startSec": 30.02,
+      "endSec": 58.28
+    },
+    {
+      "id": "p1-3",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "聯準會 12 月會議紀要明顯偏鷹：幾乎全體預估續升息",
+      "tip": "總經結構：driven not by A, but by B（並非由 A 驅動，而是由 B 帶動）",
+      "points": [
+        {
+          "en": "What spooked the market? The Federal Reserve just released the minutes from its December 9 meeting, and the tone was decidedly hawkish.",
+          "zh": "是什麼嚇到市場？聯準會剛公布 12 月 9 日會議紀要，整體基調明顯偏鷹。",
+          "startSec": 58.28,
+          "endSec": 66.06
+        },
+        {
+          "en": "Nearly all participants agreed that further rate hikes are likely under the baseline outlook—driven not by temporary oil or tariff spikes, but by persistently strong economic growth keeping inflation elevated.",
+          "zh": "幾乎所有與會官員都認為基準展望下仍須進一步升息——且驅動力並非短期油價或關稅衝擊，而是過於強勁的經濟成長讓通膨居高不下。",
+          "startSec": 66.06,
+          "endSec": 77.87
+        }
+      ],
+      "en": "What spooked the market? The Federal Reserve just released the minutes from its December 9 meeting, and the tone was decidedly hawkish. Nearly all participants agreed that further rate hikes are likely under the baseline outlook—driven not by temporary oil or tariff spikes, but by persistently strong economic growth keeping inflation elevated.",
+      "zh": "是什麼嚇到市場？聯準會剛公布 12 月 9 日會議紀要，整體基調明顯偏鷹。幾乎所有與會官員都認為基準展望下仍須進一步升息——且驅動力並非短期油價或關稅衝擊，而是過於強勁的經濟成長讓通膨居高不下。",
+      "startSec": 58.28,
+      "endSec": 77.87
+    },
+    {
+      "id": "p1-4",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "至少兩位官員提議升息兩碼、多人主張調升「中性利率」",
+      "tip": "央行術語：a 50-basis-point hike（升息兩碼）、neutral rate（中性利率）",
+      "points": [
+        {
+          "en": "Even more striking, at least two Fed officials floated considering a 50-basis-point hike, while several argued that surging AI investment and productivity gains warrant raising estimates of the neutral rate.",
+          "zh": "更驚人的是，至少有兩位官員提出應考慮一次升息兩碼（50 bps），且多位官員認為 AI 投資帶動的生產力成長足以支持上調「中性利率」預估。",
+          "startSec": 77.87,
+          "endSec": 89.37
+        },
+        {
+          "en": "Remember, the neutral rate is the dynamic sweet spot that curbs inflation without triggering a recession—and moving it higher signals a structurally higher interest-rate path ahead.",
+          "zh": "中性利率是既能壓抑通膨、又不致引發衰退的動態甜蜜點，上調中性利率代表未來利率路徑將結構性走高。",
+          "startSec": 89.37,
+          "endSec": 99.33
+        }
+      ],
+      "en": "Even more striking, at least two Fed officials floated considering a 50-basis-point hike, while several argued that surging AI investment and productivity gains warrant raising estimates of the neutral rate. Remember, the neutral rate is the dynamic sweet spot that curbs inflation without triggering a recession—and moving it higher signals a structurally higher interest-rate path ahead.",
+      "zh": "更驚人的是，至少有兩位官員提出應考慮一次升息兩碼（50 bps），且多位官員認為 AI 投資帶動的生產力成長足以支持上調「中性利率」預估。中性利率是既能壓抑通膨、又不致引發衰退的動態甜蜜點，上調中性利率代表未來利率路徑將結構性走高。",
+      "startSec": 77.87,
+      "endSec": 99.33
+    },
+    {
+      "id": "p1-5",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "美國原油庫存暴增 500 萬桶壓垮油價跌逾 3%、美元升至 106.90",
+      "tip": "商品慣用法：a surprise 5-million-barrel surge（意外大增 500 萬桶）",
+      "points": [
+        {
+          "en": "Over in commodities, despite Houthi attacks on Saudi energy facilities and U.S. strikes on Cuba, a surprise 5-million-barrel surge in weekly U.S. crude inventories pulled oil down more than 3%.",
+          "zh": "大宗商品方面，雖有胡塞攻擊沙烏地能源設施與美軍打擊古巴消息，但美國單週原油庫存意外暴增 500 萬桶，拖累油價重挫逾 3%。",
+          "startSec": 99.93,
+          "endSec": 110.78
+        },
+        {
+          "en": "WTI crude fell 3.26% to $76.36, and Brent dropped 3.28% to $84.32, while soybeans edged down 0.08%.",
+          "zh": "紐約 WTI 原油跌 3.26% 收 76.36 美元、布蘭特跌 3.28% 收 84.32 美元，芝加哥黃豆微跌 0.08%。",
+          "startSec": 110.78,
+          "endSec": 121.73
+        },
+        {
+          "en": "Gold slipped 0.86% to $3,533, silver fell 2.18%, platinum lost 3.29%, and copper gained 0.81%.",
+          "zh": "貴金屬方面，黃金跌 0.86% 收 3,533 美元、白銀跌 2.18%、白金跌 3.29%，僅銅期貨逆勢漲 0.81%。",
+          "startSec": 121.73,
+          "endSec": 132.01
+        },
+        {
+          "en": "On the hawkish Fed minutes, the U.S. Dollar Index climbed 0.13% to 106.90, while European stocks closed slightly higher across London, Paris, and Frankfurt.",
+          "zh": "受鷹派紀要推升，美元指數再漲 0.13% 至 106.90；歐股三大指數則全面小幅收紅。",
+          "startSec": 132.01,
+          "endSec": 141.56
+        }
+      ],
+      "en": "Over in commodities, despite Houthi attacks on Saudi energy facilities and U.S. strikes on Cuba, a surprise 5-million-barrel surge in weekly U.S. crude inventories pulled oil down more than 3%. WTI crude fell 3.26% to $76.36, and Brent dropped 3.28% to $84.32, while soybeans edged down 0.08%. Gold slipped 0.86% to $3,533, silver fell 2.18%, platinum lost 3.29%, and copper gained 0.81%. On the hawkish Fed minutes, the U.S. Dollar Index climbed 0.13% to 106.90, while European stocks closed slightly higher across London, Paris, and Frankfurt.",
+      "zh": "大宗商品方面，雖有胡塞攻擊沙烏地能源設施與美軍打擊古巴消息，但美國單週原油庫存意外暴增 500 萬桶，拖累油價重挫逾 3%。紐約 WTI 原油跌 3.26% 收 76.36 美元、布蘭特跌 3.28% 收 84.32 美元，芝加哥黃豆微跌 0.08%。貴金屬方面，黃金跌 0.86% 收 3,533 美元、白銀跌 2.18%、白金跌 3.29%，僅銅期貨逆勢漲 0.81%。受鷹派紀要推升，美元指數再漲 0.13% 至 106.90；歐股三大指數則全面小幅收紅。",
+      "startSec": 99.93,
+      "endSec": 141.56
+    },
+    {
+      "id": "p1-6",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "英國 ASR 策略長點名 2027 十大灰天鵝（一）：經濟斷鏈、美元劇震、私募信貸",
+      "tip": "總經名詞：gray swans（灰天鵝）、economic fragmentation（經濟斷鏈）、non-bank financial institutions（非銀金融機構）",
+      "points": [
+        {
+          "en": "Looking ahead to 2027, UK macro research firm Absolute Strategy Research released strategist Ian Harnett's ten Gray Swans for investors to watch.",
+          "zh": "展望 2027 年，英國獨立總經機構 ASR 投資策略長哈奈特提出投資人必看的十大「灰天鵝」。",
+          "startSec": 141.56,
+          "endSec": 150.2
+        },
+        {
+          "en": "First is global economic fragmentation, with Europe pushing for its own independent supply chain alongside the U.S. and China.",
+          "zh": "第一是全球經濟斷鏈，除了美中兩強，歐洲也試圖建立獨立供應鏈。",
+          "startSec": 150.2,
+          "endSec": 156.64
+        },
+        {
+          "en": "Second is violent U.S. dollar volatility: after surging 8.6% this year, the greenback could climb further on Fed hikes before reversing sharply if a new currency accord or an AI tech selloff hits.",
+          "zh": "第二是美元劇烈震盪：今年已大漲 8.6%，明年上半年隨升息恐再衝高，但若各國達成新匯率協議或 AI 股大跌，可能先升後急墜。",
+          "startSec": 156.64,
+          "endSec": 167.93
+        },
+        {
+          "en": "Third through fifth are funding stress at non-bank financial institutions as private credit tightens, tougher AI regulation, and geopolitical supply shocks reigniting core inflation.",
+          "zh": "第三至第五依序為：私募信貸收緊衝擊非銀金融機構、更嚴格的 AI 監管，以及地緣政治供給衝擊重燃核心通膨。",
+          "startSec": 167.93,
+          "endSec": 178.09
+        }
+      ],
+      "en": "Looking ahead to 2027, UK macro research firm Absolute Strategy Research released strategist Ian Harnett's ten Gray Swans for investors to watch. First is global economic fragmentation, with Europe pushing for its own independent supply chain alongside the U.S. and China. Second is violent U.S. dollar volatility: after surging 8.6% this year, the greenback could climb further on Fed hikes before reversing sharply if a new currency accord or an AI tech selloff hits. Third through fifth are funding stress at non-bank financial institutions as private credit tightens, tougher AI regulation, and geopolitical supply shocks reigniting core inflation.",
+      "zh": "展望 2027 年，英國獨立總經機構 ASR 投資策略長哈奈特提出投資人必看的十大「灰天鵝」。第一是全球經濟斷鏈，除了美中兩強，歐洲也試圖建立獨立供應鏈。第二是美元劇烈震盪：今年已大漲 8.6%，明年上半年隨升息恐再衝高，但若各國達成新匯率協議或 AI 股大跌，可能先升後急墜。第三至第五依序為：私募信貸收緊衝擊非銀金融機構、更嚴格的 AI 監管，以及地緣政治供給衝擊重燃核心通膨。",
+      "startSec": 141.56,
+      "endSec": 178.09
+    },
+    {
+      "id": "p1-7",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "2027 十大灰天鵝（二）：美債殖利率衝 6%、企業盈餘轉負、歐盟共同債",
+      "tip": "金融詞彙：mutualized debt（共同債務）、cascading fund drawdowns（基金連鎖回撤）",
+      "points": [
+        {
+          "en": "Harnett's remaining five Gray Swans are just as sobering.",
+          "zh": "哈奈特點出的後五隻灰天鵝同樣發人深省。",
+          "startSec": 178.09,
+          "endSec": 181.33
+        },
+        {
+          "en": "Number six: 10-year U.S. Treasury yields—already up from 4.1% to 5.1% this year—could push toward 6% in 2027.",
+          "zh": "第六，今年已從 4.1% 升至 5.1% 的十年期美債殖利率，2027 年恐進一步衝向 6%。",
+          "startSec": 181.33,
+          "endSec": 189.75
+        },
+        {
+          "en": "Number seven: corporate earnings could unexpectedly stall or turn negative, delivering the year's biggest fundamental shock.",
+          "zh": "第七，市場目前極度樂觀的企業盈餘恐意外停滯甚至轉負，成為明年最大基本面震撼。",
+          "startSec": 189.75,
+          "endSec": 196.06
+        },
+        {
+          "en": "Rounding out the list are French political turmoil sparking a push for mutualized European Union debt, cascading fund drawdowns if crowded tech trades unwind, and emerging markets forging new growth models.",
+          "zh": "最後三項則是：法國政局動盪催生歐盟共同債務、擁擠的科技股若拉回引發基金連鎖重創，以及新興市場走出新成長模式與指標。",
+          "startSec": 196.06,
+          "endSec": 206.85
+        }
+      ],
+      "en": "Harnett's remaining five Gray Swans are just as sobering. Number six: 10-year U.S. Treasury yields—already up from 4.1% to 5.1% this year—could push toward 6% in 2027. Number seven: corporate earnings could unexpectedly stall or turn negative, delivering the year's biggest fundamental shock. Rounding out the list are French political turmoil sparking a push for mutualized European Union debt, cascading fund drawdowns if crowded tech trades unwind, and emerging markets forging new growth models.",
+      "zh": "哈奈特點出的後五隻灰天鵝同樣發人深省。第六，今年已從 4.1% 升至 5.1% 的十年期美債殖利率，2027 年恐進一步衝向 6%。第七，市場目前極度樂觀的企業盈餘恐意外停滯甚至轉負，成為明年最大基本面震撼。最後三項則是：法國政局動盪催生歐盟共同債務、擁擠的科技股若拉回引發基金連鎖重創，以及新興市場走出新成長模式與指標。",
+      "startSec": 178.09,
+      "endSec": 206.85
+    },
+    {
+      "id": "p1-8",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "AI 資安連環爆：Google 遭駭後，OpenAI 亦遭同類型駭客盯上但成功擋下",
+      "tip": "資安表達：blocked the intrusion（擋下入侵）、probing AI labs（持續試探 AI 實驗室漏洞）",
+      "points": [
+        {
+          "en": "In tech and AI security news, right after Alphabet confirmed hackers stole source code for two frontier models—Gemini 4 Hydrogen and Carbon—without touching user data, OpenAI revealed it was targeted by similar attackers.",
+          "zh": "科技資安焦點：就在 Alphabet 證實兩款前沿模型（Gemini 4 Hydrogen 與 Carbon）程式碼遭竊、但未波及用戶資料後，OpenAI 也揭露遭到同類型駭客盯上。",
+          "startSec": 206.85,
+          "endSec": 220.8
+        },
+        {
+          "en": "OpenAI says its defenses blocked the intrusion with zero data leaked, underscoring how relentlessly hackers are probing AI labs right now.",
+          "zh": "OpenAI 宣稱成功擋下入侵且零資料外洩，凸顯駭客正日以繼夜測試各大 AI 實驗室漏洞。",
+          "startSec": 220.8,
+          "endSec": 228.57
+        }
+      ],
+      "en": "In tech and AI security news, right after Alphabet confirmed hackers stole source code for two frontier models—Gemini 4 Hydrogen and Carbon—without touching user data, OpenAI revealed it was targeted by similar attackers. OpenAI says its defenses blocked the intrusion with zero data leaked, underscoring how relentlessly hackers are probing AI labs right now.",
+      "zh": "科技資安焦點：就在 Alphabet 證實兩款前沿模型（Gemini 4 Hydrogen 與 Carbon）程式碼遭竊、但未波及用戶資料後，OpenAI 也揭露遭到同類型駭客盯上。OpenAI 宣稱成功擋下入侵且零資料外洩，凸顯駭客正日以繼夜測試各大 AI 實驗室漏洞。",
+      "startSec": 206.85,
+      "endSec": 228.57
+    },
+    {
+      "id": "p1-9",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "Google 2027 自研 TPU 產量逼平輝達、Meta 轉向租用 Google-黑石 TPU 算力",
+      "tip": "產業慣用法：in-house TPU（自研 TPU）、diversifying away from（分散對單一供應商的依賴）",
+      "points": [
+        {
+          "en": "Meanwhile, NVIDIA is facing mounting competition from its own biggest customers.",
+          "zh": "與此同時，輝達正面臨來自自家最大客戶日益升溫的競爭壓力。",
+          "startSec": 229.17,
+          "endSec": 233.99
+        },
+        {
+          "en": "Reuters reports that Google expects its in-house TPU production volume in 2027 to roughly match NVIDIA's total AI chip output—even if revenue and market share still trail.",
+          "zh": "路透社報導，Google 預期 2027 年自研 TPU 總產量將與輝達 AI 晶片整體產量大致相當（即便營收與市占仍落後）。",
+          "startSec": 233.99,
+          "endSec": 245.28
+        },
+        {
+          "en": "Adding to the pressure, Meta agreed to rent Google TPU compute from a Google and Blackstone joint venture, showing hyperscalers are actively diversifying away from NVIDIA.",
+          "zh": "更添壓力的是，Meta 已同意向 Google 與黑石集團的合資公司租用 TPU 算力，顯示雲端巨頭正積極去輝達化。",
+          "startSec": 245.28,
+          "endSec": 254.92
+        }
+      ],
+      "en": "Meanwhile, NVIDIA is facing mounting competition from its own biggest customers. Reuters reports that Google expects its in-house TPU production volume in 2027 to roughly match NVIDIA's total AI chip output—even if revenue and market share still trail. Adding to the pressure, Meta agreed to rent Google TPU compute from a Google and Blackstone joint venture, showing hyperscalers are actively diversifying away from NVIDIA.",
+      "zh": "與此同時，輝達正面臨來自自家最大客戶日益升溫的競爭壓力。路透社報導，Google 預期 2027 年自研 TPU 總產量將與輝達 AI 晶片整體產量大致相當（即便營收與市占仍落後）。更添壓力的是，Meta 已同意向 Google 與黑石集團的合資公司租用 TPU 算力，顯示雲端巨頭正積極去輝達化。",
+      "startSec": 229.17,
+      "endSec": 254.92
+    },
+    {
+      "id": "p1-10",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "甲骨文擬借 157 億美元買 OpenAI-博通客製晶片回租、AWS B200 算力第五度漲價",
+      "tip": "商業動詞：co-developed（共同開發）、lease right back to（隨即回租給）",
+      "points": [
+        {
+          "en": "Two more big AI infrastructure headlines caught Wall Street's eye.",
+          "zh": "另有兩則重磅 AI 基建新聞吸引華爾街目光。",
+          "startSec": 254.92,
+          "endSec": 258.47
+        },
+        {
+          "en": "First, Oracle reportedly plans to borrow $15.7 billion to buy custom AI chips co-developed by OpenAI and Broadcom, then lease the resulting data center right back to OpenAI.",
+          "zh": "首先，傳出甲骨文計畫借款 157 億美元，採購 OpenAI 與博通共同開發的客製化晶片，建成資料中心後立刻轉租給 OpenAI。",
+          "startSec": 258.47,
+          "endSec": 270.11
+        },
+        {
+          "en": "Second, Amazon AWS is raising prices by 10% starting January 7 on its NVIDIA Blackwell B200 compute instances—its fifth price hike since May 2025, taking hourly GPU pricing from $8.14 up to $15.60.",
+          "zh": "其次，亞馬遜 AWS 將於 1/7 起調漲輝達 Blackwell B200 算力價格 10%，這是 2025 年 5 月以來第五度漲價，每小時 GPU 單價已從 8.14 美元漲至 15.60 美元。",
+          "startSec": 270.11,
+          "endSec": 287.05
+        }
+      ],
+      "en": "Two more big AI infrastructure headlines caught Wall Street's eye. First, Oracle reportedly plans to borrow $15.7 billion to buy custom AI chips co-developed by OpenAI and Broadcom, then lease the resulting data center right back to OpenAI. Second, Amazon AWS is raising prices by 10% starting January 7 on its NVIDIA Blackwell B200 compute instances—its fifth price hike since May 2025, taking hourly GPU pricing from $8.14 up to $15.60.",
+      "zh": "另有兩則重磅 AI 基建新聞吸引華爾街目光。首先，傳出甲骨文計畫借款 157 億美元，採購 OpenAI 與博通共同開發的客製化晶片，建成資料中心後立刻轉租給 OpenAI。其次，亞馬遜 AWS 將於 1/7 起調漲輝達 Blackwell B200 算力價格 10%，這是 2025 年 5 月以來第五度漲價，每小時 GPU 單價已從 8.14 美元漲至 15.60 美元。",
+      "startSec": 254.92,
+      "endSec": 287.05
+    },
+    {
+      "id": "p1-11",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "深圳華強北二手記憶體模組 10 月來腰斬 50%、美光與海力士續跌",
+      "tip": "產業名詞：bellwether electronics market（電子零組件風向球市場）",
+      "points": [
+        {
+          "en": "Yet while AI compute prices keep climbing, consumer and standard server memory prices are tumbling.",
+          "zh": "然而在 AI 算力不斷漲價之際，一般消費與傳統伺服器記憶體報價卻正在跳水。",
+          "startSec": 287.05,
+          "endSec": 293.08
+        },
+        {
+          "en": "In Shenzhen's Huaqiangbei—the world's bellwether electronics market—used memory module prices plunged 30% to 40% in early December, bringing the drop since October to 50%.",
+          "zh": "全球零組件價格風向球「深圳華強北」傳出，12 月上半月二手記憶體模組大跌三至四成，自 10 月初以來累計跌幅高達五成。",
+          "startSec": 293.08,
+          "endSec": 303.83
+        },
+        {
+          "en": "DDR4 server modules fell 7% to 8% and LPDDR4 slipped 2%, while LPDDR5X held flat, explaining why Micron and SK Hynix stayed under pressure overnight.",
+          "zh": "DDR4 伺服器模組全面跌 7%–8%、LPDDR4 跌 2%，僅 LPDDR5X 持平，解釋了為何美光與 SK 海力士凌晨持續承壓。",
+          "startSec": 303.83,
+          "endSec": 315.76
+        }
+      ],
+      "en": "Yet while AI compute prices keep climbing, consumer and standard server memory prices are tumbling. In Shenzhen's Huaqiangbei—the world's bellwether electronics market—used memory module prices plunged 30% to 40% in early December, bringing the drop since October to 50%. DDR4 server modules fell 7% to 8% and LPDDR4 slipped 2%, while LPDDR5X held flat, explaining why Micron and SK Hynix stayed under pressure overnight.",
+      "zh": "然而在 AI 算力不斷漲價之際，一般消費與傳統伺服器記憶體報價卻正在跳水。全球零組件價格風向球「深圳華強北」傳出，12 月上半月二手記憶體模組大跌三至四成，自 10 月初以來累計跌幅高達五成。DDR4 伺服器模組全面跌 7%–8%、LPDDR4 跌 2%，僅 LPDDR5X 持平，解釋了為何美光與 SK 海力士凌晨持續承壓。",
+      "startSec": 287.05,
+      "endSec": 315.76
+    },
+    {
+      "id": "p1-12",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "日本實驗震撼發現：AI 讀規則看影片即可自學開車，免靠龐大模仿訓練",
+      "tip": "科技片語：shorten learning curves（大幅縮短學習曲線）",
+      "points": [
+        {
+          "en": "In a fascinating AI breakthrough, a Japanese experiment showed that multimodal models from OpenAI and Google taught themselves how to drive simply by studying traffic rules and watching videos—without massive human-imitation training.",
+          "zh": "一項有趣的日本 AI 實驗顯示，OpenAI 與 Google 的多模態模型只要學習交通規則並觀看影片，就能無須海量人類行為模仿而自學開車。",
+          "startSec": 315.76,
+          "endSec": 329.27
+        },
+        {
+          "en": "That leap could dramatically shorten learning curves for both autonomous vehicles and humanoid robots.",
+          "zh": "這項突破可能大幅縮短未來自駕車與人形機器人的訓練時間。",
+          "startSec": 329.27,
+          "endSec": 334.68
+        }
+      ],
+      "en": "In a fascinating AI breakthrough, a Japanese experiment showed that multimodal models from OpenAI and Google taught themselves how to drive simply by studying traffic rules and watching videos—without massive human-imitation training. That leap could dramatically shorten learning curves for both autonomous vehicles and humanoid robots.",
+      "zh": "一項有趣的日本 AI 實驗顯示，OpenAI 與 Google 的多模態模型只要學習交通規則並觀看影片，就能無須海量人類行為模仿而自學開車。這項突破可能大幅縮短未來自駕車與人形機器人的訓練時間。",
+      "startSec": 315.76,
+      "endSec": 334.68
+    },
+    {
+      "id": "p1-13",
+      "part": "part1",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "人民幣中間價創 4.5 年新高、台股昨量縮拉尾盤漲 301 點但夜盤重挫 720 點",
+      "tip": "盤面表達：staged a late-session rally（尾盤急拉收紅）、setting up a tense final trading day（為封關日埋下緊張氣氛）",
+      "points": [
+        {
+          "en": "Finally, in Asia and foreign exchange, China's yuan midpoint broke past 6.70 to 6.6998 per dollar—a four-and-a-half-year high—up 4.91% this year even as the dollar index surged 8.6%.",
+          "zh": "最後看匯市與亞股：人民幣中間價升破 6.70 至 6.6998 兌 1 美元創四年半新高，在美元今年強升 8.6% 下仍逆勢升值 4.91%。",
+          "startSec": 334.68,
+          "endSec": 345.42
+        },
+        {
+          "en": "Shanghai gained 0.59%, Shenzhen edged up 0.06%, and Hong Kong's Hang Seng rose 1.01% to 27,203.",
+          "zh": "陸港股齊紅：上證漲 0.59%、深證小漲 0.06%、香港恆生漲 1.01% 收 27,203 點。",
+          "startSec": 345.42,
+          "endSec": 359.18
+        },
+        {
+          "en": "Yesterday in Taipei, the TAIEX staged a late-session rally, opening lower before closing up 301 points, or 0.78%, at 39,075 on thin turnover of NT$475 billion, while OTC slipped 0.26% and foreign investors sold NT$16.4 billion net.",
+          "zh": "台股昨天開低走高拉尾盤，收漲 301 點（+0.78%）報 39,075 點，成交量縮至 4,750 億；OTC 跌 0.26%、外資賣超 164 億。",
+          "startSec": 359.18,
+          "endSec": 377.59
+        },
+        {
+          "en": "Overnight, however, Taiwan index futures tumbled 720 points as Wall Street faded—setting up a tense final trading day of 2026.",
+          "zh": "然而凌晨台指期夜盤隨美股走低重挫 720 點，讓今天 2026 年封關日面臨嚴峻考驗。",
+          "startSec": 377.59,
+          "endSec": 385.5
+        }
+      ],
+      "en": "Finally, in Asia and foreign exchange, China's yuan midpoint broke past 6.70 to 6.6998 per dollar—a four-and-a-half-year high—up 4.91% this year even as the dollar index surged 8.6%. Shanghai gained 0.59%, Shenzhen edged up 0.06%, and Hong Kong's Hang Seng rose 1.01% to 27,203. Yesterday in Taipei, the TAIEX staged a late-session rally, opening lower before closing up 301 points, or 0.78%, at 39,075 on thin turnover of NT$475 billion, while OTC slipped 0.26% and foreign investors sold NT$16.4 billion net. Overnight, however, Taiwan index futures tumbled 720 points as Wall Street faded—setting up a tense final trading day of 2026.",
+      "zh": "最後看匯市與亞股：人民幣中間價升破 6.70 至 6.6998 兌 1 美元創四年半新高，在美元今年強升 8.6% 下仍逆勢升值 4.91%。陸港股齊紅：上證漲 0.59%、深證小漲 0.06%、香港恆生漲 1.01% 收 27,203 點。台股昨天開低走高拉尾盤，收漲 301 點（+0.78%）報 39,075 點，成交量縮至 4,750 億；OTC 跌 0.26%、外資賣超 164 億。然而凌晨台指期夜盤隨美股走低重挫 720 點，讓今天 2026 年封關日面臨嚴峻考驗。",
+      "startSec": 334.68,
+      "endSec": 385.5
+    },
+    {
+      "id": "p2-1",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "2026 封關日美股連跌三月但全年仍紅，估值變便宜為何市場仍不安？",
+      "tip": "財經動詞：logged three straight down months（連跌三個月）",
+      "points": [
+        {
+          "en": "Welcome back to our weekly U.S. equities outlook! Joining us is Jeffrey Hu, product manager at Allianz Global Investors.",
+          "zh": "歡迎回到每週四《一週美股瞭望》！現場邀請到安聯投信產品經理胡韡耀 Jeffrey。",
+          "startSec": 0.0,
+          "endSec": 6.81
+        },
+        {
+          "en": "With Taiwan night futures plunging 720 points on 2026's final trading day and Wall Street logging three straight down months—even though stocks are still up for the year—valuations have gotten dramatically cheaper, yet investors still feel uneasy.",
+          "zh": "今天是 2026 封關日，台指期夜盤重挫 720 點，美股雖全年仍上漲但已連跌三個月，本益比變得非常便宜，市場卻依然不放心。",
+          "startSec": 6.81,
+          "endSec": 20.67
+        },
+        {
+          "en": "How cheap is cheap enough?",
+          "zh": "股票到底要跌到多便宜才值得進場？",
+          "startSec": 20.67,
+          "endSec": 22.35
+        }
+      ],
+      "en": "Welcome back to our weekly U.S. equities outlook! Joining us is Jeffrey Hu, product manager at Allianz Global Investors. With Taiwan night futures plunging 720 points on 2026's final trading day and Wall Street logging three straight down months—even though stocks are still up for the year—valuations have gotten dramatically cheaper, yet investors still feel uneasy. How cheap is cheap enough?",
+      "zh": "歡迎回到每週四《一週美股瞭望》！現場邀請到安聯投信產品經理胡韡耀 Jeffrey。今天是 2026 封關日，台指期夜盤重挫 720 點，美股雖全年仍上漲但已連跌三個月，本益比變得非常便宜，市場卻依然不放心。股票到底要跌到多便宜才值得進場？",
+      "startSec": 0.0,
+      "endSec": 22.35
+    },
+    {
+      "id": "p2-2",
+      "part": "part2",
+      "speaker": "來賓 胡韡耀 Jeffrey",
+      "role": "guest",
+      "tag": "展望 2027 三大核心自問：多便宜才算便宜、AI 變現、聯準會真正該看什麼",
+      "tip": "交易詞彙：algorithmic knee-jerk reactions（高頻演算法的反射性賣壓）",
+      "points": [
+        {
+          "en": "Good morning, everyone! Heading into 2027, I keep coming back to three core questions: first, how cheap does a stock have to be to truly count as cheap?",
+          "zh": "大家早安！展望 2027 年，有三個核心問題我一直在反覆問自己：第一，股票要多便宜才算真的便宜？",
+          "startSec": 22.35,
+          "endSec": 32.39
+        },
+        {
+          "en": "Second, how does AI demand actually convert into real cash flow?",
+          "zh": "第二，AI 需求要如何轉換成真金白銀的獲利？",
+          "startSec": 32.39,
+          "endSec": 36.62
+        },
+        {
+          "en": "And third, what should we really be watching at the Federal Reserve—beyond algorithmic knee-jerk reactions to yesterday's December 9 FOMC minutes?",
+          "zh": "第三，扣除高頻交易對 12/9 會議紀要的膝跳反射賣壓外，聯準會真正該觀察的重點是什麼？",
+          "startSec": 36.62,
+          "endSec": 45.79
+        }
+      ],
+      "en": "Good morning, everyone! Heading into 2027, I keep coming back to three core questions: first, how cheap does a stock have to be to truly count as cheap? Second, how does AI demand actually convert into real cash flow? And third, what should we really be watching at the Federal Reserve—beyond algorithmic knee-jerk reactions to yesterday's December 9 FOMC minutes?",
+      "zh": "大家早安！展望 2027 年，有三個核心問題我一直在反覆問自己：第一，股票要多便宜才算真的便宜？第二，AI 需求要如何轉換成真金白銀的獲利？第三，扣除高頻交易對 12/9 會議紀要的膝跳反射賣壓外，聯準會真正該觀察的重點是什麼？",
+      "startSec": 22.35,
+      "endSec": 45.79
+    },
+    {
+      "id": "p2-3",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "先看第一題：獲利明明在成長，為何市場對估值的信心卻大打折扣？",
+      "tip": "口語表達：taken such a beating（遭受如此重創）",
+      "points": [
+        {
+          "en": "Let's dive right into question one.",
+          "zh": "我們直接切入第一個問題。",
+          "startSec": 45.79,
+          "endSec": 47.63
+        },
+        {
+          "en": "Why has valuation confidence taken such a beating even when earnings are still growing?",
+          "zh": "為什麼企業獲利還在成長，市場對價值面的信心卻遭受如此重創？",
+          "startSec": 47.63,
+          "endSec": 52.25
+        }
+      ],
+      "en": "Let's dive right into question one. Why has valuation confidence taken such a beating even when earnings are still growing?",
+      "zh": "我們直接切入第一個問題。為什麼企業獲利還在成長，市場對價值面的信心卻遭受如此重創？",
+      "startSec": 45.79,
+      "endSec": 52.25
+    },
+    {
+      "id": "p2-4",
+      "part": "part2",
+      "speaker": "來賓 胡韡耀 Jeffrey",
+      "role": "guest",
+      "tag": "美股最大悖論：資金成本升＋監管＋ROI 下修，成長股本益比竟比 2022 低點還低",
+      "tip": "財經用語：squeezed the spread（壓縮利差／回報空間）、2022 bear-market lows（2022 熊市低點）",
+      "points": [
+        {
+          "en": "That's the biggest paradox in U.S. equities this year: corporate earnings and AI demand are both expanding, yet rising funding costs, regulatory risk, and lower ROI expectations have squeezed the spread between borrowing costs and returns.",
+          "zh": "這正是今年美股最大悖論：企業獲利與 AI 需求都在成長，但資金成本上修、監管風險與投資回報預期下修，突然壓縮了借貸成本與回報間的差距。",
+          "startSec": 52.25,
+          "endSec": 66.13
+        },
+        {
+          "en": "As a result, valuation confidence has virtually collapsed—Russell 1000 Growth and tech multiples are now even cheaper than their 2022 bear-market lows!",
+          "zh": "結果造成價值面信心幾近崩潰——羅素 1000 成長指數與科技股的本益比，現在甚至比 2022 年熊市低點還要便宜！",
+          "startSec": 66.13,
+          "endSec": 75.43
+        }
+      ],
+      "en": "That's the biggest paradox in U.S. equities this year: corporate earnings and AI demand are both expanding, yet rising funding costs, regulatory risk, and lower ROI expectations have squeezed the spread between borrowing costs and returns. As a result, valuation confidence has virtually collapsed—Russell 1000 Growth and tech multiples are now even cheaper than their 2022 bear-market lows!",
+      "zh": "這正是今年美股最大悖論：企業獲利與 AI 需求都在成長，但資金成本上修、監管風險與投資回報預期下修，突然壓縮了借貸成本與回報間的差距。結果造成價值面信心幾近崩潰——羅素 1000 成長指數與科技股的本益比，現在甚至比 2022 年熊市低點還要便宜！",
+      "startSec": 52.25,
+      "endSec": 75.43
+    },
+    {
+      "id": "p2-5",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "用今年獲利算當然便宜，但若改看明年「預期本益比」還算便宜嗎？",
+      "tip": "估值對比：trailing earnings（過去／今年已實現盈餘）vs. forward earnings（未來預期盈餘）",
+      "points": [
+        {
+          "en": "Cheap on trailing earnings makes sense—but with regulatory and funding costs climbing, can tech still look cheap on next year's forward earnings?",
+          "zh": "用今年獲利算便宜很合理——但在監管與資金成本都上升下，改看明年「預期獲利」科技股還算便宜嗎？",
+          "startSec": 75.43,
+          "endSec": 82.75
+        }
+      ],
+      "en": "Cheap on trailing earnings makes sense—but with regulatory and funding costs climbing, can tech still look cheap on next year's forward earnings?",
+      "zh": "用今年獲利算便宜很合理——但在監管與資金成本都上升下，改看明年「預期獲利」科技股還算便宜嗎？",
+      "startSec": 75.43,
+      "endSec": 82.75
+    },
+    {
+      "id": "p2-6",
+      "part": "part2",
+      "speaker": "來賓 胡韡耀 Jeffrey",
+      "role": "guest",
+      "tag": "科技股 22 倍買 40% 成長 vs. Costco/Walmart 40–45 倍買 5% 成長",
+      "tip": "母語對比句型：Compare A with B trading at X for just Y",
+      "points": [
+        {
+          "en": "Remember, P/E multiples show relative value, never exact market timing—cheap stocks rarely bounce overnight, so you need a six-to-twelve-month horizon.",
+          "zh": "記住，本益比只能反映相對划算程度、永遠無法精準抓進場時點；便宜不會立刻漲，必須用半年到一年以上眼光來看。",
+          "startSec": 82.75,
+          "endSec": 91.64
+        },
+        {
+          "en": "Even on forward earnings, tech EPS growth is projected to moderate from roughly 60% this year to around 40% next year, trading near 22 times forward earnings.",
+          "zh": "即使看預期本益比，明年科技股獲利成長由今年近 60% 放緩至約 40%，預期本益比卻僅約 22 倍。",
+          "startSec": 91.64,
+          "endSec": 101.45
+        },
+        {
+          "en": "Compare that with consumer staples like Costco and Walmart trading at 40 to 45 times for just 5% earnings growth—on a medium-to-long-term view, tech is already plenty cheap.",
+          "zh": "對比必需消費如 Costco、Walmart 獲利僅成長 5% 卻享有 40–45 倍本益比，中長期來看科技股其實已經夠便宜。",
+          "startSec": 101.45,
+          "endSec": 112.15
+        }
+      ],
+      "en": "Remember, P/E multiples show relative value, never exact market timing—cheap stocks rarely bounce overnight, so you need a six-to-twelve-month horizon. Even on forward earnings, tech EPS growth is projected to moderate from roughly 60% this year to around 40% next year, trading near 22 times forward earnings. Compare that with consumer staples like Costco and Walmart trading at 40 to 45 times for just 5% earnings growth—on a medium-to-long-term view, tech is already plenty cheap.",
+      "zh": "記住，本益比只能反映相對划算程度、永遠無法精準抓進場時點；便宜不會立刻漲，必須用半年到一年以上眼光來看。即使看預期本益比，明年科技股獲利成長由今年近 60% 放緩至約 40%，預期本益比卻僅約 22 倍。對比必需消費如 Costco、Walmart 獲利僅成長 5% 卻享有 40–45 倍本益比，中長期來看科技股其實已經夠便宜。",
+      "startSec": 82.75,
+      "endSec": 112.15
+    },
+    {
+      "id": "p2-7",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "第二題：AI 需求轉換成真金白銀的路為何突然變得如此崎嶇？",
+      "tip": "生動比喻：a bumpy road（崎嶇顛簸之路）",
+      "points": [
+        {
+          "en": "That leads straight into question two.",
+          "zh": "這正好銜接到第二個問題。",
+          "startSec": 112.75,
+          "endSec": 114.63
+        },
+        {
+          "en": "Why has turning huge AI demand into real cash flow suddenly become such a bumpy road?",
+          "zh": "為什麼把龐大 AI 需求轉換成真金白銀的路，突然變得這麼崎嶇？",
+          "startSec": 114.63,
+          "endSec": 120.47
+        }
+      ],
+      "en": "That leads straight into question two. Why has turning huge AI demand into real cash flow suddenly become such a bumpy road?",
+      "zh": "這正好銜接到第二個問題。為什麼把龐大 AI 需求轉換成真金白銀的路，突然變得這麼崎嶇？",
+      "startSec": 112.75,
+      "endSec": 120.47
+    },
+    {
+      "id": "p2-8",
+      "part": "part2",
+      "speaker": "來賓 胡韡耀 Jeffrey",
+      "role": "guest",
+      "tag": "AI 核心在「胃納量」：英國 Nscale 因資金卡關暫停建廠，像餵小孩不能一次塞爆",
+      "tip": "關鍵詞：absorption capacity（胃納量／消化能力）、space the meals out（分餐慢慢餵）",
+      "points": [
+        {
+          "en": "It really comes down to absorption capacity.",
+          "zh": "簡化來講就是一件事：「胃納量（消化能力）」。",
+          "startSec": 120.47,
+          "endSec": 123.82
+        },
+        {
+          "en": "Last year we assumed compute demand instantly equaled money.",
+          "zh": "去年我們做夢以為算力需求馬上就等於現金進帳。",
+          "startSec": 123.82,
+          "endSec": 127.93
+        },
+        {
+          "en": "Today demand hasn't disappeared—the bottleneck is land, power, GPU supply, funding costs, and regulation delaying monetization.",
+          "zh": "現在需求並沒消失，瓶頸在於土地、電力、GPU 產能、資金成本與監管，把整體獲利實現往後遞延了。",
+          "startSec": 127.93,
+          "endSec": 136.88
+        },
+        {
+          "en": "Look at UK neocloud Nscale pausing its West Virginia data center for Anthropic—even with signed contracts and massive demand—purely over financing costs.",
+          "zh": "像英國新興雲端 Nscale 明明手握 Anthropic 大單合約，卻因資金成本籌不到錢而暫停西維吉尼亞州資料中心資本支出。",
+          "startSec": 136.88,
+          "endSec": 146.28
+        },
+        {
+          "en": "It's like feeding a growing child: you can't stuff everything into one meal; you space the meals out over tomorrow and the day after.",
+          "zh": "這就像餵小孩長大：不能一餐硬塞到吃不下，今天吃不完的留到明天、後天慢慢餵。",
+          "startSec": 146.28,
+          "endSec": 154.34
+        }
+      ],
+      "en": "It really comes down to absorption capacity. Last year we assumed compute demand instantly equaled money. Today demand hasn't disappeared—the bottleneck is land, power, GPU supply, funding costs, and regulation delaying monetization. Look at UK neocloud Nscale pausing its West Virginia data center for Anthropic—even with signed contracts and massive demand—purely over financing costs. It's like feeding a growing child: you can't stuff everything into one meal; you space the meals out over tomorrow and the day after.",
+      "zh": "簡化來講就是一件事：「胃納量（消化能力）」。去年我們做夢以為算力需求馬上就等於現金進帳。現在需求並沒消失，瓶頸在於土地、電力、GPU 產能、資金成本與監管，把整體獲利實現往後遞延了。像英國新興雲端 Nscale 明明手握 Anthropic 大單合約，卻因資金成本籌不到錢而暫停西維吉尼亞州資料中心資本支出。這就像餵小孩長大：不能一餐硬塞到吃不下，今天吃不完的留到明天、後天慢慢餵。",
+      "startSec": 120.47,
+      "endSec": 154.34
+    },
+    {
+      "id": "p2-9",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "蒙格名言「前提是先活下來」：這如何重塑 2027 年贏家與輸家？",
+      "tip": "條件句型：provided you survive the ride（前提是你能撐過震盪活下來）",
+      "points": [
+        {
+          "en": "That reminds me of Charlie Munger's famous line: technology lifts long-term productivity and stocks over time, provided you survive the ride.",
+          "zh": "這讓我想起查理蒙格的名言：長期科技會提升生產力並推升股市，前提是你得先活下來。",
+          "startSec": 154.34,
+          "endSec": 161.92
+        },
+        {
+          "en": "How does that separate winners from losers in 2027?",
+          "zh": "這會如何拉開 2027 年贏家與輸家的差距？",
+          "startSec": 161.92,
+          "endSec": 165.07
+        }
+      ],
+      "en": "That reminds me of Charlie Munger's famous line: technology lifts long-term productivity and stocks over time, provided you survive the ride. How does that separate winners from losers in 2027?",
+      "zh": "這讓我想起查理蒙格的名言：長期科技會提升生產力並推升股市，前提是你得先活下來。這會如何拉開 2027 年贏家與輸家的差距？",
+      "startSec": 154.34,
+      "endSec": 165.07
+    },
+    {
+      "id": "p2-10",
+      "part": "part2",
+      "speaker": "來賓 胡韡耀 Jeffrey",
+      "role": "guest",
+      "tag": "2027 是「資本紀律」考驗：科技巨頭發債仍超額認購 2–4 倍，適度降速反而防泡沫",
+      "tip": "信用詞彙：two to four times oversubscribed（超額認購 2 至 4 倍）、scrutinize your balance sheet（嚴格檢視資產負債表）",
+      "points": [
+        {
+          "en": "Next year is a test of capital discipline—for both companies and leveraged investors.",
+          "zh": "明年是「資本紀律」的終極考驗——不只是企業，也是對我們投資人自己槓桿控管的考驗。",
+          "startSec": 165.07,
+          "endSec": 170.19
+        },
+        {
+          "en": "Big Tech bond issuances are still two to four times oversubscribed, proving capital is willing to flow, just far more selectively.",
+          "zh": "大科技公司發債認購倍數仍有 2 到 4 倍，證明市場資金依然願意注入，只是變得極度挑剔。",
+          "startSec": 170.19,
+          "endSec": 178.2
+        },
+        {
+          "en": "After Nscale, lenders no longer hand out money simply because you won an Anthropic contract—they scrutinize your balance sheet.",
+          "zh": "經歷 Nscale 事件後，債權人不再看你接到 Anthropic 訂單就給錢，而是嚴審你的財務體質。",
+          "startSec": 178.2,
+          "endSec": 185.2
+        },
+        {
+          "en": "Deep-pocketed hyperscalers and NVIDIA can weather higher rates and slower timelines, whereas capital-intensive names like Oracle and CoreWeave face much tougher scrutiny—and honestly, a controlled slowdown helps prevent a full-blown AI bubble.",
+          "zh": "口袋深的超大規模雲端與輝達撐得過高利率與遞延，但像甲骨文、CoreWeave 等資本密集型公司會面臨嚴格檢視——而適度降速其實正有助防止 AI 泡沫失控。",
+          "startSec": 185.2,
+          "endSec": 199.03
+        }
+      ],
+      "en": "Next year is a test of capital discipline—for both companies and leveraged investors. Big Tech bond issuances are still two to four times oversubscribed, proving capital is willing to flow, just far more selectively. After Nscale, lenders no longer hand out money simply because you won an Anthropic contract—they scrutinize your balance sheet. Deep-pocketed hyperscalers and NVIDIA can weather higher rates and slower timelines, whereas capital-intensive names like Oracle and CoreWeave face much tougher scrutiny—and honestly, a controlled slowdown helps prevent a full-blown AI bubble.",
+      "zh": "明年是「資本紀律」的終極考驗——不只是企業，也是對我們投資人自己槓桿控管的考驗。大科技公司發債認購倍數仍有 2 到 4 倍，證明市場資金依然願意注入，只是變得極度挑剔。經歷 Nscale 事件後，債權人不再看你接到 Anthropic 訂單就給錢，而是嚴審你的財務體質。口袋深的超大規模雲端與輝達撐得過高利率與遞延，但像甲骨文、CoreWeave 等資本密集型公司會面臨嚴格檢視——而適度降速其實正有助防止 AI 泡沫失控。",
+      "startSec": 165.07,
+      "endSec": 199.03
+    },
+    {
+      "id": "p2-11",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "第三題：如何解讀聯準會才不會被每次通膨數據與紀要標題洗盤？",
+      "tip": "市場動詞：getting whipsawed（被來回洗盤巴臉）",
+      "points": [
+        {
+          "en": "And that brings us to question three: how should investors read the Federal Reserve without getting whipsawed by every single inflation print and FOMC headline?",
+          "zh": "最後來到第三題：投資人該怎麼看聯準會，才不會每次一公布通膨數據或會議紀要就被來回洗盤？",
+          "startSec": 199.03,
+          "endSec": 207.13
+        }
+      ],
+      "en": "And that brings us to question three: how should investors read the Federal Reserve without getting whipsawed by every single inflation print and FOMC headline?",
+      "zh": "最後來到第三題：投資人該怎麼看聯準會，才不會每次一公布通膨數據或會議紀要就被來回洗盤？",
+      "startSec": 199.03,
+      "endSec": 207.13
+    },
+    {
+      "id": "p2-12",
+      "part": "part2",
+      "speaker": "來賓 胡韡耀 Jeffrey",
+      "role": "guest",
+      "tag": "別糾結升兩碼還是三碼！緊盯點陣圖「首次降息」是否由 2028 延到 2029",
+      "tip": "央行用語：stamp out inflation（徹底壓制通膨）、tail risk（尾部風險）、higher-for-longer（高利率維持更久）",
+      "points": [
+        {
+          "en": "Core PCE inflation is around 3.4% right now and projected to cool by 0.7 to 0.8 percentage points next year toward 2.5% or 2.6%—still above target.",
+          "zh": "目前核心 PCE 年增約 3.4%，明年預估降溫 0.7–0.8 個百分點至 2.5%–2.6%，但仍在聯準會 2% 目標之上。",
+          "startSec": 207.73,
+          "endSec": 221.39
+        },
+        {
+          "en": "The Fed wants to use a still-solid economy and equity market to stamp out inflation while keeping market liquidity intact, without rewarding speculative leverage.",
+          "zh": "聯準會想趁經濟與股市位置還不錯時徹底壓下通膨，維持市場流動性但絕不護航投機賭性。",
+          "startSec": 221.39,
+          "endSec": 231.33
+        },
+        {
+          "en": "So don't obsess over whether the Fed hikes two or three times next year—watch the dot plot for the one true tail risk: whether the first rate cut gets pushed back from 2028 to 2029, locking in higher-for-longer rates.",
+          "zh": "所以別太糾結明年升兩碼還三碼，真正該盯緊點陣圖的尾部風險是：「首次降息」會不會從 2028 年被往後推到 2029 年，鎖死高利率更久格局。",
+          "startSec": 231.33,
+          "endSec": 245.58
+        }
+      ],
+      "en": "Core PCE inflation is around 3.4% right now and projected to cool by 0.7 to 0.8 percentage points next year toward 2.5% or 2.6%—still above target. The Fed wants to use a still-solid economy and equity market to stamp out inflation while keeping market liquidity intact, without rewarding speculative leverage. So don't obsess over whether the Fed hikes two or three times next year—watch the dot plot for the one true tail risk: whether the first rate cut gets pushed back from 2028 to 2029, locking in higher-for-longer rates.",
+      "zh": "目前核心 PCE 年增約 3.4%，明年預估降溫 0.7–0.8 個百分點至 2.5%–2.6%，但仍在聯準會 2% 目標之上。聯準會想趁經濟與股市位置還不錯時徹底壓下通膨，維持市場流動性但絕不護航投機賭性。所以別太糾結明年升兩碼還三碼，真正該盯緊點陣圖的尾部風險是：「首次降息」會不會從 2028 年被往後推到 2029 年，鎖死高利率更久格局。",
+      "startSec": 207.73,
+      "endSec": 245.58
+    },
+    {
+      "id": "p2-13",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "除了這三大核心問題，2027 年還有哪些市場忽略的潛在風險？",
+      "tip": "精準形容詞：underappreciated risks（被市場低估／忽略的風險）",
+      "points": [
+        {
+          "en": "Beyond those three big questions, are there any underappreciated risks you think markets aren't paying enough attention to for 2027?",
+          "zh": "在這三大核心問題之外，你覺得 2027 年還有哪些市場目前沒特別留意、但你很擔心的隱藏風險？",
+          "startSec": 245.58,
+          "endSec": 253.45
+        }
+      ],
+      "en": "Beyond those three big questions, are there any underappreciated risks you think markets aren't paying enough attention to for 2027?",
+      "zh": "在這三大核心問題之外，你覺得 2027 年還有哪些市場目前沒特別留意、但你很擔心的隱藏風險？",
+      "startSec": 245.58,
+      "endSec": 253.45
+    },
+    {
+      "id": "p2-14",
+      "part": "part2",
+      "speaker": "來賓 胡韡耀 Jeffrey",
+      "role": "guest",
+      "tag": "隱藏風險一：美國終端消費在 K 型分化與高利率下是否出現裂縫",
+      "tip": "總經詞彙：K-shaped consumption（K 型消費分化）、crack the consumer（擊垮消費者需求）",
+      "points": [
+        {
+          "en": "Yes, two sleeper risks.",
+          "zh": "有，兩個潛伏的風險。",
+          "startSec": 253.45,
+          "endSec": 255.83
+        },
+        {
+          "en": "First is U.S. consumer spending: end demand looks resilient today, but K-shaped consumption, widening wealth gaps, and persistently high borrowing costs could eventually crack the consumer.",
+          "zh": "第一個是美國消費：雖然目前終端需求還強，但 AI 帶來的 K 型消費分化、貧富差距擴大加上高利率，會不會從根本上壓垮美國消費，值得高度警惕。",
+          "startSec": 255.83,
+          "endSec": 268.18
+        }
+      ],
+      "en": "Yes, two sleeper risks. First is U.S. consumer spending: end demand looks resilient today, but K-shaped consumption, widening wealth gaps, and persistently high borrowing costs could eventually crack the consumer.",
+      "zh": "有，兩個潛伏的風險。第一個是美國消費：雖然目前終端需求還強，但 AI 帶來的 K 型消費分化、貧富差距擴大加上高利率，會不會從根本上壓垮美國消費，值得高度警惕。",
+      "startSec": 253.45,
+      "endSec": 268.18
+    },
+    {
+      "id": "p2-15",
+      "part": "part2",
+      "speaker": "來賓 胡韡耀 Jeffrey",
+      "role": "guest",
+      "tag": "隱藏風險二：市場對科技巨頭「削減資本支出」的矛盾解讀恐引爆雜訊",
+      "tip": "財經用語：trim CapEx（縮減資本支出）、fundamental slowdown（基本面放緩）",
+      "points": [
+        {
+          "en": "Second is market confusion over Big Tech capital spending.",
+          "zh": "第二個是市場對科技巨頭資本支出（CapEx）的態度矛盾。",
+          "startSec": 268.18,
+          "endSec": 272.25
+        },
+        {
+          "en": "Just like with the Fed—where bad economic news sometimes gets cheered as good news—Wall Street is currently pushing hyperscalers to trim CapEx as a sign of financial discipline.",
+          "zh": "就像聯準會邏輯裡壞數據有時被當利多慶祝一樣，現在華爾街正施壓五大雲端巨頭節制資本支出，把下修當作財務紀律的利多。",
+          "startSec": 272.25,
+          "endSec": 282.86
+        },
+        {
+          "en": "Yet if they actually cut spending in 2027, markets could suddenly panic and read it as a fundamental slowdown, creating huge short-term noise.",
+          "zh": "但萬一 2027 年他們真的縮減資本支出，市場可能瞬間反轉解讀成基本面衰退，帶來巨大的短期波動雜訊。",
+          "startSec": 282.86,
+          "endSec": 292.34
+        }
+      ],
+      "en": "Second is market confusion over Big Tech capital spending. Just like with the Fed—where bad economic news sometimes gets cheered as good news—Wall Street is currently pushing hyperscalers to trim CapEx as a sign of financial discipline. Yet if they actually cut spending in 2027, markets could suddenly panic and read it as a fundamental slowdown, creating huge short-term noise.",
+      "zh": "第二個是市場對科技巨頭資本支出（CapEx）的態度矛盾。就像聯準會邏輯裡壞數據有時被當利多慶祝一樣，現在華爾街正施壓五大雲端巨頭節制資本支出，把下修當作財務紀律的利多。但萬一 2027 年他們真的縮減資本支出，市場可能瞬間反轉解讀成基本面衰退，帶來巨大的短期波動雜訊。",
+      "startSec": 268.18,
+      "endSec": 292.34
+    },
+    {
+      "id": "p2-16",
+      "part": "part2",
+      "speaker": "主持人 陳鳳馨",
+      "role": "host",
+      "tag": "跨年結語：願 AI 穩健按時吃飯不暴飲暴食，祝大家 2027 新年快樂！",
+      "tip": "道地祝福：neither bingeing nor starving（既不暴飲暴食也不挨餓）",
+      "points": [
+        {
+          "en": "What a sharp warning to close out 2026! We want AI to grow steadily on regular meals—neither bingeing nor starving.",
+          "zh": "多麼精闢的年終提醒！希望 AI 像孩子一樣按時吃飯穩健長大——既別暴飲暴食，也別過度節食。",
+          "startSec": 292.34,
+          "endSec": 299.76
+        },
+        {
+          "en": "Wishing everyone a happy, healthy, and prosperous 2027!",
+          "zh": "祝所有聽眾與觀眾朋友 2027 年平安健康、投資順利、新年快樂！",
+          "startSec": 299.76,
+          "endSec": 303.5
+        }
+      ],
+      "en": "What a sharp warning to close out 2026! We want AI to grow steadily on regular meals—neither bingeing nor starving. Wishing everyone a happy, healthy, and prosperous 2027!",
+      "zh": "多麼精闢的年終提醒！希望 AI 像孩子一樣按時吃飯穩健長大——既別暴飲暴食，也別過度節食。祝所有聽眾與觀眾朋友 2027 年平安健康、投資順利、新年快樂！",
+      "startSec": 292.34,
+      "endSec": 303.5
+    }
+  ],
+  "vocab": [
+    {
+      "word": "hawkish",
+      "ipa": "/ˈhɔː.kɪʃ/",
+      "zh": "鷹派的（偏緊縮升息）",
+      "imagery": "老鷹（hawk）在天空盤旋緊盯通膨獵物，隨時俯衝升息壓制物價。",
+      "pron": "重音在第一音節 HAWK-ish，母音像 law 的長音 /ɔː/。",
+      "example": "The December Fed minutes were decidedly hawkish.",
+      "exampleZh": "十二月聯準會會議紀要的基調明顯偏鷹。",
+      "startSec": 0.0,
+      "endSec": 27.74
+    },
+    {
+      "word": "neutral rate",
+      "ipa": "/ˈnjuː.trəl reɪt/",
+      "zh": "中性利率",
+      "imagery": "想像冷氣調在最剛好的 24 度：不刺激通膨過熱，也不凍傷經濟引發衰退。",
+      "pron": "neutral 唸 NEW-truhl，注意不要把 t 唸太硬。",
+      "example": "Several officials argued for raising estimates of the neutral rate.",
+      "exampleZh": "多位官員主張上調中性利率的預估值。",
+      "startSec": 27.74,
+      "endSec": 46.61
+    },
+    {
+      "word": "gray swan",
+      "ipa": "/ɡreɪ swɑːn/",
+      "zh": "灰天鵝事件",
+      "imagery": "黑天鵝完全無法預測；灰天鵝則是大家已看到影子、但難以算準機率與時機的重擊。",
+      "pron": "swan 的 a 唸 /ɑː/，接近 swahn（不是 swæn）。",
+      "example": "Strategists flagged ten gray swans for investors to watch in 2027.",
+      "exampleZh": "策略師點出 2027 年投資人必看的十大灰天鵝事件。",
+      "startSec": 46.61,
+      "endSec": 64.93
+    },
+    {
+      "word": "fragmentation",
+      "ipa": "/ˌfræɡ.menˈteɪ.ʃən/",
+      "zh": "碎片化／斷鏈",
+      "imagery": "字根 frag = 破片，原本一體成形的全球供應鏈被美、中、歐拆成三大板塊。",
+      "pron": "重音在 -TA-：frag-men-TAY-shun。",
+      "example": "Global economic fragmentation remains a top macro risk.",
+      "exampleZh": "全球經濟斷鏈仍是頭號總體經濟風險。",
+      "startSec": 64.93,
+      "endSec": 83.09
+    },
+    {
+      "word": "mutualized debt",
+      "ipa": "/ˈmjuː.tʃu.ə.laɪzd det/",
+      "zh": "共同債務（共同承擔國債）",
+      "imagery": "mutual 是彼此共同的，想像歐盟成員國把部分國債放進共同大水池一起背書。",
+      "pron": "debt 的 b 完全不發音，直接唸 /det/。",
+      "example": "French turmoil could spark a push for mutualized European Union debt.",
+      "exampleZh": "法國政局動盪可能引發歐盟共同舉債的呼聲。",
+      "startSec": 83.09,
+      "endSec": 100.74
+    },
+    {
+      "word": "bellwether",
+      "ipa": "/ˈbel.weð.ər/",
+      "zh": "風向球／領先指標",
+      "imagery": "源於牧羊人在領頭羊脖子掛鈴鐺（bell），聽鈴聲就知道羊群動向——如華強北之於零組件。",
+      "pron": "重音在 BELL，後半像 weather（天氣），注意不是拼成 weather。",
+      "example": "Huaqiangbei is a global bellwether for electronics and memory prices.",
+      "exampleZh": "深圳華強北是全球電子零組件與記憶體價格的風向球。",
+      "startSec": 100.74,
+      "endSec": 123.86
+    },
+    {
+      "word": "paradox",
+      "ipa": "/ˈpær.ə.dɑːks/",
+      "zh": "悖論／矛盾現象",
+      "imagery": "獲利與 AI 需求都在成長，本益比卻跌破 2022 熊市低點——這種反直覺的畫面就是 paradox。",
+      "pron": "PA-ruh-doks，第一音節張嘴發梅花音 /æ/。",
+      "example": "That is the biggest paradox in U.S. equities this year.",
+      "exampleZh": "那是今年美國股市最大的矛盾悖論。",
+      "startSec": 123.86,
+      "endSec": 143.1
+    },
+    {
+      "word": "oversubscribed",
+      "ipa": "/ˌoʊ.vər.səbˈskraɪbd/",
+      "zh": "超額認購",
+      "imagery": "over（超過）＋ subscribe（訂閱認購），科技巨頭發債時搶購資金達發行額 2–4 倍。",
+      "pron": "重音在 -SCRIBED，結尾 bd 輕輕收音。",
+      "example": "Big Tech bond issuances remain two to four times oversubscribed.",
+      "exampleZh": "大型科技公司發債仍維持二至四倍的超額認購。",
+      "startSec": 143.1,
+      "endSec": 163.46
+    },
+    {
+      "word": "capital discipline",
+      "ipa": "/ˈkæp.ɪ.təl ˈdɪs.ə.plɪn/",
+      "zh": "資本紀律",
+      "imagery": "不再是「有訂單就瘋狂舉債擴張」的作夢行情，企業與投資人都必須嚴守資金紀律。",
+      "pron": "discipline 的 c 不發音，唸 DIS-uh-plin。",
+      "example": "Next year will be a real test of capital discipline for hyperscalers.",
+      "exampleZh": "明年將是雲端巨頭資本紀律的真正考驗。",
+      "startSec": 163.46,
+      "endSec": 182.64
+    },
+    {
+      "word": "dot plot",
+      "ipa": "/dɑːt plɑːt/",
+      "zh": "利率點陣圖",
+      "imagery": "聯準會每位官員在座標圖上點出自己預估的利率落點，用來觀察首次降息是否延後。",
+      "pron": "兩個短促 /ɑː/ 音，連唸清脆有力：DOT-plot。",
+      "example": "Watch the dot plot for any delay in the first rate cut.",
+      "exampleZh": "緊盯利率點陣圖，觀察首次降息是否被推遲。",
+      "startSec": 182.64,
+      "endSec": 203.68
+    }
+  ],
+  "grammar": [
+    {
+      "title": "opened [A] before [V-ing] into the close",
+      "formula": "Index + opened [flat to higher / lower] + before [sliding / rallying] into the close",
+      "native": "華爾街主播描述「開高走低」或「開低走高」時，極少用兩句分開講，而是用 before + V-ing 一口氣把盤中轉折串起來，節奏俐落又畫面感十足。",
+      "example": "All four major U.S. indexes opened flat to higher before sliding into the close.",
+      "exampleZh": "美股四大指數開平高盤後一路走低收黑。",
+      "trap": "避免中式直譯成 'opened high and walked low'（母語人士聽起來像在散步）。",
+      "startSec": 204.28,
+      "endSec": 238.76
+    },
+    {
+      "title": "driven not by [A], but by [B]",
+      "formula": "Outcome — driven not by [temporary factor A], but by [structural factor B]",
+      "native": "在破折號後直接用過去分詞 driven 補充原因，再搭 not by A, but by B 做強烈對比，是 Bloomberg / WSJ 拆解升息或漲跌主因的黃金骨架。",
+      "example": "Further hikes are driven not by temporary tariff spikes, but by persistently strong growth.",
+      "exampleZh": "進一步升息並非由短期關稅衝擊驅動，而是由持續強勁的經濟成長帶動。",
+      "trap": "注意 not by 與 but by 後面的詞性結構要平行（都接名詞片語）。",
+      "startSec": 238.76,
+      "endSec": 263.51
+    },
+    {
+      "title": "warrant [V-ing / Noun]",
+      "formula": "Subject + warrant(s) + [V-ing / Noun phrase]",
+      "native": "warrant 當動詞意為「足以構成……的理由、值得採取……行動」，在央行會議紀要與外資報告中遠比 need to 更精準、更具專業權威感。",
+      "example": "Surging AI investment and productivity gains warrant raising estimates of the neutral rate.",
+      "exampleZh": "飆升的 AI 投資與生產力成長，足以支持上調中性利率的預估值。",
+      "trap": "warrant 後面直接接 V-ing 或名詞，不要加 to（❌ warrant to raise）。",
+      "startSec": 263.51,
+      "endSec": 291.21
+    },
+    {
+      "title": "Compare [A] with [B] trading at [X] for just [Y]",
+      "formula": "Compare [A] with [B] + trading at [multiple] + for just [growth rate]",
+      "native": "用現在分詞 trading at 直接掛在股票或板塊後面交代估值，再以 for just 帶出成長率，一句話就能讓聽眾秒懂「估值錯殺」的荒謬對比。",
+      "example": "Compare tech with consumer staples trading at 40 to 45 times for just 5% earnings growth.",
+      "exampleZh": "把科技股拿去和 40 至 45 倍本益比卻只有 5% 獲利成長的必需消費股做個對比。",
+      "trap": "本益比倍數直接說 '22 times' 或 '22x forward earnings'，不要說 '22 P/E ratio times'。",
+      "startSec": 291.21,
+      "endSec": 314.39
+    },
+    {
+      "title": "provided [Subject + Verb]",
+      "formula": "Main clause, provided (that) + [essential condition]",
+      "native": "provided（前提是、只要）比普通 if 更有「關鍵但書」的份量，非常適合用來講投資紀律、風險控管或策略前提。",
+      "example": "Technology lifts long-term productivity and stocks over time, provided you survive the ride.",
+      "exampleZh": "長期來看科技會提升生產力並推升股市，前提是你能撐過震盪活下來。",
+      "trap": "這裡的 provided 是連接詞（等同 on the condition that），不是動詞「提供」。",
+      "startSec": 314.39,
+      "endSec": 347.05
+    }
+  ],
+  "phrases": [
+    {
+      "cat": "盤面與趨勢",
+      "en": "The index opened flat to higher before sliding into the close.",
+      "zh": "指數開平高盤後一路走低收黑。"
+    },
+    {
+      "cat": "盤面與趨勢",
+      "en": "Markets staged a late-session rally on thin year-end volume.",
+      "zh": "市場在年底清淡量能下拉尾盤收紅。"
+    },
+    {
+      "cat": "總經與央行",
+      "en": "The minutes were decidedly hawkish, pushing yields higher.",
+      "zh": "會議紀要明顯偏鷹，推升殖利率走揚。"
+    },
+    {
+      "cat": "總經與央行",
+      "en": "Don't get whipsawed by every single inflation headline.",
+      "zh": "別被每一則通膨頭條來回洗盤。"
+    },
+    {
+      "cat": "估值與選股",
+      "en": "P/E multiples show relative value, never exact market timing.",
+      "zh": "本益比反映相對價值，但從來不是精準的進場時點。"
+    },
+    {
+      "cat": "估值與選股",
+      "en": "We need to scrutinize their balance sheet before committing capital.",
+      "zh": "在投入資金前，我們必須嚴格檢視他們的資產負債表。"
+    },
+    {
+      "cat": "科技與產業",
+      "en": "Hyperscalers are actively diversifying away from a single chip supplier.",
+      "zh": "超大規模雲端業者正積極分散對單一晶片供應商的依賴。"
+    },
+    {
+      "cat": "科技與產業",
+      "en": "The bottleneck isn't demand—it's absorption capacity and power supply.",
+      "zh": "瓶頸不在需求，而在於胃納量與電力供給。"
+    },
+    {
+      "cat": "開會即用",
+      "en": "Next year will be a real test of our capital discipline.",
+      "zh": "明年將是我們資本紀律的真正考驗。"
+    },
+    {
+      "cat": "開會即用",
+      "en": "A controlled slowdown actually helps prevent a full-blown bubble.",
+      "zh": "適度可控的降速反而有助防止全面性泡沫。"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "Episode Comprehension",
+      "q": "1. According to the December 9 FOMC minutes covered in Part 1, what is the primary driver behind officials' expectation of further rate hikes?",
+      "options": [
+        "A. Temporary spikes in crude oil prices and one-off tariff adjustments",
+        "B. Persistently strong economic growth and productivity gains keeping inflation elevated",
+        "C. A sudden collapse in U.S. commercial crude inventories",
+        "D. A sharp depreciation of the U.S. Dollar Index below 100"
+      ],
+      "answer": 1,
+      "explain": "第一段指出，12/9 聯準會會議紀要明顯偏鷹，官員認為升息主因已非短期油價或關稅，而是過於強勁的經濟成長與投資生產力讓通膨居高不下，甚至多人主張上調中性利率。"
+    },
+    {
+      "type": "Episode Comprehension",
+      "q": "2. Why did crude oil prices drop more than 3% overnight despite geopolitical attacks in the Middle East and Cuba?",
+      "options": [
+        "A. OPEC announced an immediate doubling of daily output",
+        "B. Weekly U.S. commercial crude inventories surged by a surprise 5 million barrels",
+        "C. European refineries shut down for New Year's Eve",
+        "D. China suspended all crude oil imports for January"
+      ],
+      "answer": 1,
+      "explain": "雖然有胡塞攻擊沙烏地能源設施與美軍打擊古巴消息，但美國單週原油庫存意外暴增 500 萬桶、遠超預期，導致 WTI 與布蘭特雙雙大跌逾 3%。"
+    },
+    {
+      "type": "Episode Comprehension",
+      "q": "3. In Part 2, how did Jeffrey Hu illustrate that U.S. tech valuations are already relatively cheap on a medium-to-long-term basis?",
+      "options": [
+        "A. Tech trades near 22x forward earnings for ~40% projected EPS growth, versus staples like Costco/Walmart at 40x–45x for 5% growth",
+        "B. Tech stocks have zero regulatory or funding-cost risks in 2027",
+        "C. The S&P 500 is trading below its 2008 financial crisis trough",
+        "D. Big Tech bond issuances have failed to attract institutional buyers"
+      ],
+      "answer": 0,
+      "explain": "胡韡耀指出，科技股明年獲利成長雖由 60% 放緩至約 40%，但預期本益比僅約 22 倍；對比 Costco、Walmart 等必需消費股僅 5% 成長卻享有 40–45 倍本益比，科技股中長期已相對便宜。"
+    },
+    {
+      "type": "Episode Comprehension",
+      "q": "4. Rather than obsessing over whether the Fed hikes two or three times next year, what single Fed tail risk does Jeffrey Hu urge investors to watch in the dot plot?",
+      "options": [
+        "A. Whether the Fed eliminates its 2% inflation target completely",
+        "B. Whether the first projected rate cut gets pushed back from 2028 to 2029",
+        "C. Whether the Fed immediately cuts rates by 100 bps in January",
+        "D. Whether the Fed stops publishing meeting minutes"
+      ],
+      "answer": 1,
+      "explain": "胡韡耀強調，明年升兩碼或三碼影響有限，真正關鍵的尾部風險在於利率點陣圖上的「首次降息」會不會從 2028 年被往後推延到 2029 年，造成更高更久（higher-for-longer）的壓力。"
+    },
+    {
+      "type": "Financial Grammar",
+      "q": "5. Which sentence most naturally expresses 「美股開平高盤後一路走低收黑」 in Bloomberg / WSJ style?",
+      "options": [
+        "A. U.S. stocks opened flat high and then walked down to the end.",
+        "B. U.S. indexes opened flat to higher before sliding into the close.",
+        "C. U.S. markets were opening flat higher until they dropped the close.",
+        "D. U.S. equities opened up flatly before to slide in closing."
+      ],
+      "answer": 1,
+      "explain": "母語句型 `opened [A] before [V-ing] into the close` 是財經主播最道地的盤中轉折表達，精準又俐落。"
+    },
+    {
+      "type": "Financial Grammar",
+      "q": "6. Choose the grammatically correct Wall Street sentence using the verb 'warrant':",
+      "options": [
+        "A. Strong productivity gains warrant to raise estimates of the neutral rate.",
+        "B. Strong productivity gains warrant raising estimates of the neutral rate.",
+        "C. Strong productivity gains are warranting that raise the neutral rate.",
+        "D. Strong productivity gains warrant for raise estimates of the neutral rate."
+      ],
+      "answer": 1,
+      "explain": "動詞 `warrant`（足以構成……的理由）後面必須直接接動名詞（V-ing）或名詞，不可接不定詞 `to + V`。"
+    },
+    {
+      "type": "Financial Usage",
+      "q": "7. In Charlie Munger's remark 'Stocks rise over time, _____ you survive the ride,' which word best conveys 「前提是」?",
+      "options": [
+        "A. despite",
+        "B. provided",
+        "C. whereas",
+        "D. although"
+      ],
+      "answer": 1,
+      "explain": "`provided (that)` 當連接詞表示「前提是、只要」，比一般 if 更強調不可或缺的生存但書條件。"
+    }
+  ]
+}
